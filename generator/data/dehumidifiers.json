@@ -61,7 +61,7 @@
       "title": "Best Dehumidifiers in Ireland 2026 for Damp Homes",
       "desc": "Ireland's best dehumidifiers compared: extraction, running costs at Irish electricity rates, noise and laundry drying. Compared for 2026.",
       "h1": "The Best Dehumidifiers in Ireland (2026)",
-      "intro": "We compared the dehumidifiers Irish households actually buy — on extraction rates, electricity cost per litre removed, noise, and how fast they dry a winter washing load. The six below cover every budget from €51 to €215. One spoiler: the brand that dominates this market (Meaco) earns its position, but it isn't the right answer for every room.",
+      "intro": "We compared the dehumidifiers Irish households actually buy — on extraction rates, electricity cost per litre removed, noise, and how fast they dry a winter washing load. The five below run from about €130 to €215. One spoiler: the brand that dominates this market (Meaco) earns its position, but it isn't the right answer for every room.",
       "faq_idx": [
         0,
         1,
@@ -92,33 +92,33 @@
             "Premium price for a 10 L unit",
             "2.5 L tank fills fast in severe damp"
           ],
-          "verdict": "The Arete One 10L earns Best Overall because it does the two jobs an Irish home most often needs from one box: it pulls up to 10 litres a day out of the air and pushes that air through a built-in H13 HEPA filter, so damp and airborne dust, pollen and spores are dealt with together. Meaco rates it at 35 dB, quiet enough to run in a bedroom, and it draws 151 W, so it can be left running through a wet winter without a big bill. A 6-hour laundry mode switches itself off, and it is sold and shipped by Meaco Ireland with a 5-year warranty. At around €215 it is the dearest machine on this page and the 2.5-litre tank fills quickly in a genuinely wet house, where the bigger Nyxi below copes better. Best for buyers who want quiet, low-running-cost dehumidifying with air cleaning thrown in."
+          "verdict": "The Arete One 10L earns Best Overall because it does the two jobs an Irish home most often needs from one box: it pulls up to 10 litres a day out of the air and pushes that air through a built-in H13 HEPA filter, so damp and airborne dust, pollen and spores are dealt with together. Meaco rates it at 35 dB, quiet enough to run in a bedroom, and it draws 151 W, so it can be left running through a wet winter without a big bill. A 6-hour laundry mode switches itself off, and it is sold and shipped by Meaco Ireland with a 5-year warranty. At around €215 it is the dearest machine on this page and the 2.5-litre tank fills quickly in a genuinely wet house, where the 20-litre Pro Breeze below copes better. Best for buyers who want quiet, low-running-cost dehumidifying with air cleaning thrown in."
         },
         {
           "id": "deh-002",
-          "asin": "B0CX5C84BX",
-          "name": "Nyxi 20L/Day Dehumidifier",
-          "brand": "Nyxi",
-          "price": 141,
-          "rating": 4.2,
-          "badge": "Best Big-Capacity Value",
+          "asin": "B0CYZYR3NC",
+          "name": "Pro Breeze 20L OmniDry Smart Dehumidifier",
+          "brand": "Pro Breeze",
+          "price": 190,
+          "rating": 4.4,
+          "badge": "Best Big-Capacity Pick",
           "specs": {
             "Extraction": "20 L/day",
-            "Coverage": "3–4 bed house",
-            "Modes": "Laundry, auto",
-            "Drain": "Continuous option",
-            "Power": "320 W"
+            "Type": "Compressor",
+            "Noise": "Under 38 dB",
+            "Laundry mode": "Yes",
+            "Tank": "2 L + drain hose"
           },
           "pros": [
-            "Serious 20L extraction under €140",
-            "Handles whole-floor damp",
-            "Strong laundry mode"
+            "20 L/day extraction with a humidity sensor",
+            "Under 38 dB, fine to run overnight",
+            "Drain hose for continuous running"
           ],
           "cons": [
-            "Less-known brand",
-            "Louder at full fan"
+            "Compressor output drops in cold, unheated rooms",
+            "No HEPA filter, unlike the Meaco"
           ],
-          "verdict": "Twenty litres a day of extraction is enough to cover a 3-4 bedroom house rather than just a single room, and getting that capacity under €140 undercuts what similarly rated units from bigger names charge. A continuous drain option and dedicated laundry mode make it genuinely useful for drying clothes indoors during wet Irish spells, not just managing ambient humidity. Nyxi isn't a widely recognised brand compared with Meaco, so buyers are leaning more on the 4.2-star Amazon.ie score than brand history, and several owners note it gets noticeably louder than the Meaco above when the fan runs at full speed. The clear pick for anyone with a bigger house and a tighter budget than the Meaco allows."
+          "verdict": "Pro Breeze's OmniDry pulls up to 20 litres a day, enough for a whole floor or a house drying laundry indoors, and holds a 4.4-star rating from more than 780 Amazon.ie owners at around €190. It runs under 38 dB, lets you set a target humidity, and a drain hose lets it run continuously. Like every compressor unit it slows in a cold, unheated room, and it has no HEPA filter, which is where the Meaco above earns its place."
         },
         {
           "id": "deh-004",
@@ -144,33 +144,7 @@
             "Mid-size tank",
             "Newer product line"
           ],
-          "verdict": "Three functions in one box — dehumidifying, air purifying and ionising — means this Masterplug can replace more than one appliance, and WiFi app control lets you schedule runs remotely, at €173, about €53 less than our Meaco top pick. Auto-defrost keeps it working properly in colder rooms without manual intervention. Its 12-litre-a-day extraction sits in the middle of this list rather than at the top, and the tank size is unremarkable rather than a strength. As a newer product line, it doesn't yet carry the multi-year reputation that Meaco has built. A good fit for anyone wanting combined purifying and dehumidifying functions with smart scheduling at a mid-range price; those chasing maximum single-function extraction should look at the Nyxi."
-        },
-        {
-          "id": "deh-005",
-          "asin": "B0FGJFK7YD",
-          "name": "EasyAcc 2000ml Dehumidifier (Q22, 85 W)",
-          "brand": "EasyAcc",
-          "price": 51,
-          "rating": 4.2,
-          "badge": "Best Budget",
-          "specs": {
-            "Extraction": "Up to 1 L/day (rated)",
-            "Tank": "2 L",
-            "Power": "85 W",
-            "Modes": "Turbo and sleep",
-            "Safety": "Auto shut-off"
-          },
-          "pros": [
-            "Bargain entry price",
-            "Sleep mode for bedrooms",
-            "Auto shut-off when the 2 L tank is full"
-          ],
-          "cons": [
-            "Semiconductor, not compressor: light damp only",
-            "Best under about 20 m³; slows in cold rooms"
-          ],
-          "verdict": "At about €51 and rated to remove up to a litre a day, this EasyAcc is built for one mildly damp small space rather than whole-house drying: a wardrobe, an ensuite or a small bathroom with condensation. It draws 85 W, has a quiet sleep mode, and auto shut-off stops it overflowing once the 2-litre tank fills. It is a semiconductor (Peltier) unit, not a compressor, and EasyAcc itself says it suits spaces under about 20 m³; extraction slows further in cold rooms. The right pick for light, localised damp on a tight budget; a genuinely damp room or a whole floor needs one of the compressor units on this list."
+          "verdict": "Three functions in one box — dehumidifying, air purifying and ionising — means this Masterplug can replace more than one appliance, and WiFi app control lets you schedule runs remotely, at €173, about €53 less than our Meaco top pick. Auto-defrost keeps it working properly in colder rooms without manual intervention. Its 12-litre-a-day extraction sits in the middle of this list rather than at the top, and the tank size is unremarkable rather than a strength. As a newer product line, it doesn't yet carry the multi-year reputation that Meaco has built. A good fit for anyone wanting combined purifying and dehumidifying functions with smart scheduling at a mid-range price; those chasing maximum single-function extraction should look at the Pro Breeze."
         },
         {
           "id": "deh-028",
@@ -274,7 +248,7 @@
       "title": "Best Small Dehumidifiers for Bedrooms Ireland 2026",
       "desc": "Quiet, compact dehumidifiers for Irish bedrooms, apartments and single rooms — noise levels, size and running costs compared. Our picks for 2026.",
       "h1": "Best Small & Bedroom Dehumidifiers in Ireland",
-      "intro": "Condensation hits bedrooms hardest — we each breathe out half a litre of moisture a night into a cold, closed room. The fix needs to be small enough for a corner and quiet enough to sleep beside. We ranked these four on noise first, then extraction and footprint, because a dehumidifier you switch off at bedtime is a dehumidifier that doesn't work.",
+      "intro": "Condensation hits bedrooms hardest — we each breathe out half a litre of moisture a night into a cold, closed room. The fix needs to be small enough for a corner and quiet enough to sleep beside. We ranked these three on noise first, then extraction and footprint, because a dehumidifier you switch off at bedtime is a dehumidifier that doesn't work.",
       "faq_idx": [
         6,
         5,
@@ -331,32 +305,6 @@
             "Frequent emptying"
           ],
           "verdict": "Brand-name mini for bedrooms and small damp corners."
-        },
-        {
-          "id": "deh-008",
-          "asin": "B0FGJFK7YD",
-          "name": "EasyAcc 2000ml Dehumidifier (Q22, 85 W)",
-          "brand": "EasyAcc",
-          "price": 51,
-          "rating": 4.2,
-          "badge": "Best Value Mini",
-          "specs": {
-            "Extraction": "Up to 1 L/day (rated)",
-            "Tank": "2 L",
-            "Power": "85 W",
-            "Modes": "Turbo and sleep",
-            "Safety": "Auto shut-off"
-          },
-          "pros": [
-            "Bargain entry price",
-            "Sleep mode for bedrooms",
-            "Auto shut-off when the 2 L tank is full"
-          ],
-          "cons": [
-            "Semiconductor, not compressor: light damp only",
-            "Best under about 20 m³; slows in cold rooms"
-          ],
-          "verdict": "The cheap fix for one mildly damp small room, wardrobe or ensuite."
         },
         {
           "id": "deh-010",
@@ -432,14 +380,19 @@
           "q": "How often will I need to empty a small dehumidifier's tank?",
           "a": "In a mildly humid bedroom, a 1–2L tank on a compact unit typically lasts two to three days before needing emptying. In a room with an active condensation problem — steamed-up windows most mornings — expect daily emptying, sometimes twice a day if you run the unit continuously rather than on a timer. Most units have a clear water-level window or an automatic shut-off light, so you're never guessing; if you find yourself emptying it more than once a day consistently, that's a sign the room needs a bigger-capacity unit or better ventilation alongside it."
         }
-      ]
+      ],
+      "stock_note": {
+        "text": "The EasyAcc mini we used to recommend here is out of stock on Amazon.ie, so this guide is down to three picks. For more choice:",
+        "href": "best-dehumidifiers-ireland.html",
+        "label": "The best dehumidifiers in Ireland"
+      }
     },
     {
       "slug": "best-20l-dehumidifiers-large-homes-ireland",
       "title": "Best High-Capacity Dehumidifiers for Large Irish Homes",
       "desc": "High-capacity dehumidifiers for large or very damp Irish houses — extraction rates from 12L to 20L a day, continuous drainage and running costs compared.",
       "h1": "Best High-Capacity Dehumidifiers for Large Irish Homes",
-      "intro": "Older Irish housing stock — solid walls, single glazing, suspect ventilation — can produce damp faster than small machines remove it. For 4+ bedrooms, persistent mould or post-leak drying, you want 20–25L of daily extraction, a big tank or hose drainage, and efficiency that doesn't punish all-day running. These five are the heavy lifters.",
+      "intro": "Older Irish housing stock — solid walls, single glazing, suspect ventilation — can produce damp faster than small machines remove it. For 4+ bedrooms, persistent mould or post-leak drying, you want 20–25L of daily extraction, a big tank or hose drainage, and efficiency that doesn't punish all-day running. These four are the heavy lifters we could confirm in stock.",
       "faq_idx": [
         0,
         4,
@@ -448,29 +401,29 @@
       "products": [
         {
           "id": "deh-011",
-          "asin": "B0CX5C84BX",
-          "name": "Nyxi 20L/Day Dehumidifier",
-          "brand": "Nyxi",
-          "price": 141,
-          "rating": 4.2,
+          "asin": "B0CYZYR3NC",
+          "name": "Pro Breeze 20L OmniDry Smart Dehumidifier",
+          "brand": "Pro Breeze",
+          "price": 190,
+          "rating": 4.4,
           "badge": "Best 20L Overall",
           "specs": {
             "Extraction": "20 L/day",
-            "Coverage": "3–4 bed house",
-            "Modes": "Laundry, auto",
-            "Drain": "Continuous option",
-            "Power": "320 W"
+            "Type": "Compressor",
+            "Noise": "Under 38 dB",
+            "Laundry mode": "Yes",
+            "Tank": "2 L + drain hose"
           },
           "pros": [
-            "Serious 20L extraction under €140",
-            "Handles whole-floor damp",
-            "Strong laundry mode"
+            "20 L/day extraction with a humidity sensor",
+            "Under 38 dB, fine to run overnight",
+            "Drain hose for continuous running"
           ],
           "cons": [
-            "Less-known brand",
-            "Louder at full fan"
+            "Compressor output drops in cold, unheated rooms",
+            "No HEPA filter for airborne spores"
           ],
-          "verdict": "The most litres per euro on Amazon.ie — a big-house workhorse at a small-house price."
+          "verdict": "The 20-litre pick for a large or damp house: Pro Breeze's OmniDry pulls up to 20 litres a day, runs under 38 dB, lets you set a target humidity and takes a drain hose for continuous running. More than 780 Amazon.ie owners rate it 4.4 stars, at around €190. Compressor units lose output in cold rooms, so run it where the heating is on."
         },
         {
           "id": "deh-012",
@@ -496,7 +449,7 @@
             "Dearest machine on this page",
             "Heavier than the 12 L units at 15 kg"
           ],
-          "verdict": "The quiet premium choice for a whole house: Meaco rates the 20-litre Arete One at 38 dB, it pulls up to 20 litres a day, pushes the air through a built-in H13 HEPA filter and has a 4.8-litre tank, so it can run longer between emptying. It draws 204 W and is sold by Meaco Ireland with a 5-year warranty. At around €307 it costs clearly more than the Nyxi, which matches its extraction for less; pay the difference for the lower noise and the air purifier."
+          "verdict": "The quiet premium choice for a whole house: Meaco rates the 20-litre Arete One at 38 dB, it pulls up to 20 litres a day, pushes the air through a built-in H13 HEPA filter and has a 4.8-litre tank, so it can run longer between emptying. It draws 204 W and is sold by Meaco Ireland with a 5-year warranty. At around €307 it costs clearly more than the Pro Breeze, which matches its extraction for less; pay the difference for the lower noise and the air purifier."
         },
         {
           "id": "deh-013",
@@ -525,37 +478,11 @@
           "verdict": "The smart all-rounder: three appliances in one box, scheduled from your phone."
         },
         {
-          "id": "deh-015",
-          "asin": "B0FGJFK7YD",
-          "name": "EasyAcc 2000ml Dehumidifier (Q22, 85 W)",
-          "brand": "EasyAcc",
-          "price": 51,
-          "rating": 4.2,
-          "badge": "Secondary-Room Support",
-          "specs": {
-            "Extraction": "Up to 1 L/day (rated)",
-            "Tank": "2 L",
-            "Power": "85 W",
-            "Modes": "Turbo and sleep",
-            "Safety": "Auto shut-off"
-          },
-          "pros": [
-            "Bargain entry price",
-            "Sleep mode for bedrooms",
-            "Auto shut-off when the 2 L tank is full"
-          ],
-          "cons": [
-            "Semiconductor, not compressor: light damp only",
-            "Best under about 20 m³; slows in cold rooms"
-          ],
-          "verdict": "The cheap fix for one mildly damp small room, wardrobe or ensuite."
-        },
-        {
           "id": "deh-031",
           "asin": "B0D94461VJ",
           "name": "Devology 12L/Day Digital Dehumidifier (2.5L Tank)",
           "brand": "Devology",
-          "price": 98,
+          "price": 86,
           "rating": 4.3,
           "badge": "Reader Favourite",
           "specs": {
@@ -564,15 +491,15 @@
             "Display": "Digital humidity"
           },
           "pros": [
-            "€43 less than our top pick",
+            "€104 less than our top pick",
             "12 L/day extraction",
             "2.5 L tank"
           ],
           "cons": [
-            "2 of the 5 picks here are better rated by owners",
-            "Not our category winner — compare against the Nyxi 20L/Day Dehumidifier"
+            "3 of the 4 picks here are better rated by owners",
+            "Not our category winner — compare against the Pro Breeze 20L OmniDry"
           ],
-          "verdict": "Devology's 12L/day unit is €98 against our €141 Nyxi pick and rates a little higher with owners, 4.3 stars against 4.2. The reason it isn't first on a page about large, damp homes is extraction: 12 litres a day against the Nyxi's 20 is a meaningful gap once you're covering a whole house rather than one floor, and its 2.5-litre tank needs emptying more often. Good value for a single damp room; undersized for the job this page is about."
+          "verdict": "Devology's 12L/day unit costs about €86, far less than our €190 Pro Breeze pick, and owners rate it 4.3 stars. The reason it isn't first on a page about large, damp homes is extraction: 12 litres a day against 20 is a meaningful gap once you're covering a whole house rather than one floor, and its 2.5-litre tank needs emptying more often. Good value for a single damp room; undersized for the job this page is about."
         }
       ],
       "guide": [
@@ -629,7 +556,7 @@
       "title": "Best Dehumidifiers for Drying Clothes Indoors Ireland 2026",
       "desc": "Dry washing indoors overnight for cents: the best laundry-mode dehumidifiers in Ireland vs tumble dryer costs. Compared for 2026.",
       "h1": "Best Dehumidifiers for Drying Clothes in Ireland",
-      "intro": "Eight months a year, the Irish washing line is theoretical. A tumble dryer costs roughly €1.30–1.80 per load at current rates; a dehumidifier in laundry mode dries the same load overnight for about 6–10 cents — gentler on clothes, with zero condensation soaking your walls. These seven have the strongest dedicated laundry performance we compared.",
+      "intro": "Eight months a year, the Irish washing line is theoretical. A tumble dryer costs roughly €1.30–1.80 per load at current rates; a dehumidifier in laundry mode dries the same load overnight for about 6–10 cents — gentler on clothes, with zero condensation soaking your walls. These six have the strongest dedicated laundry performance we compared.",
       "faq_idx": [
         3,
         1,
@@ -642,7 +569,7 @@
           "name": "Pro Breeze 20L OmniDry Smart Dehumidifier",
           "brand": "Pro Breeze",
           "price": 190,
-          "rating": 4.5,
+          "rating": 4.4,
           "badge": "Best Laundry Performance",
           "specs": {
             "Extraction": "20 L/day",
@@ -661,32 +588,6 @@
             "€190: the Masterplug and Pro Breeze 12 L picks cost less"
           ],
           "verdict": "The big-load laundry pick: 20 litres a day, a laundry setting and quiet enough to run overnight — best in a heated room."
-        },
-        {
-          "id": "deh-017",
-          "asin": "B0CX5C84BX",
-          "name": "Nyxi 20L/Day Dehumidifier",
-          "brand": "Nyxi",
-          "price": 141,
-          "rating": 4.2,
-          "badge": "Best Big-Load Capacity",
-          "specs": {
-            "Extraction": "20 L/day",
-            "Coverage": "3–4 bed house",
-            "Modes": "Laundry, auto",
-            "Drain": "Continuous option",
-            "Power": "320 W"
-          },
-          "pros": [
-            "Serious 20L extraction under €140",
-            "Handles whole-floor damp",
-            "Strong laundry mode"
-          ],
-          "cons": [
-            "Less-known brand",
-            "Louder at full fan"
-          ],
-          "verdict": "The most litres per euro on Amazon.ie — a big-house workhorse at a small-house price."
         },
         {
           "id": "deh-018",
@@ -784,9 +685,9 @@
           ],
           "cons": [
             "Extracts 8 L/day less than our top pick",
-            "Matches our top pick's 4.5★ owner rating"
+            "Rated 4.5★ by owners, a touch above our top pick's 4.4★"
           ],
-          "verdict": "Pro Breeze's 12-litre OmniDry is the smaller sibling of our 20-litre laundry pick, and at €131 against €190 it's the cheaper way into the same brand. It extracts 12 litres a day rather than 20, so a full family wash takes longer to dry, though owners rate it 4.5 stars, the same as the bigger model. Both are compressor units, which lose output below about 15°C, so either works best in a heated utility room. A good fit for couples or smaller loads; larger households should take the 20-litre model."
+          "verdict": "Pro Breeze's 12-litre OmniDry is the smaller sibling of our 20-litre laundry pick, and at €131 against €190 it's the cheaper way into the same brand. It extracts 12 litres a day rather than 20, so a full family wash takes longer to dry, though owners rate it 4.5 stars, a touch above the bigger model. Both are compressor units, which lose output below about 15°C, so either works best in a heated utility room. A good fit for couples or smaller loads; larger households should take the 20-litre model."
         },
         {
           "id": "deh-034",
@@ -803,14 +704,14 @@
             "Power": "165 W"
           },
           "pros": [
-            "€199 — 6th-cheapest of the 7 picks here",
+            "€199 — 5th-cheapest of the 6 picks here",
             "12 L/day extraction",
             "36–40 dB noise"
           ],
           "cons": [
             "€9 more than our top pick, and extracts 12 L/day rather than 20"
           ],
-          "verdict": "The MeacoDry ABC comes from a brand with a genuine track record in Ireland, and its 4.7-star owner rating is higher than our top pick's 4.5. It extracts 12 litres a day against the Pro Breeze's 20, so big family loads take longer, but at 36–40 dB it is just as easy to live beside. Like the Pro Breeze it's a compressor unit, so it slows down in a cold room. At €199 against €230, pick it if you value Meaco's record over raw extraction."
+          "verdict": "The MeacoDry ABC comes from a brand with a genuine track record in Ireland, and its 4.7-star owner rating is higher than our top pick's 4.4. It extracts 12 litres a day against the Pro Breeze's 20, so big family loads take longer, but at 36–40 dB it is just as easy to live beside. Like the Pro Breeze it's a compressor unit, so it slows down in a cold room. At €199 against €190, pick it if you value Meaco's record over raw extraction."
         }
       ],
       "guide": [
@@ -867,7 +768,7 @@
       "title": "Best Dehumidifiers for Mould & Serious Damp Ireland 2026",
       "desc": "Fighting black mould or persistent damp in an Irish home? The best dehumidifiers with HEPA/UV air treatment and high extraction, compared.",
       "h1": "Best Dehumidifiers for Mould & Serious Damp in Ireland",
-      "intro": "Black mould on walls is a humidity problem wearing a scary costume: keep a room under 60% RH and mould physically cannot grow. For homes already showing spots — window reveals, cold corners, behind wardrobes — you want strong extraction plus air filtration to catch spores. These five pair the muscle with the filters, ranked by how fast they make mould's life impossible.",
+      "intro": "Black mould on walls is a humidity problem wearing a scary costume: keep a room under 60% RH and mould physically cannot grow. For homes already showing spots — window reveals, cold corners, behind wardrobes — you want strong extraction plus air filtration to catch spores. These four pair the muscle with the filters, ranked by how fast they make mould's life impossible.",
       "faq_idx": [
         2,
         7,
@@ -927,56 +828,29 @@
           "verdict": "The smart all-rounder: three appliances in one box, scheduled from your phone."
         },
         {
-          "id": "deh-023",
-          "asin": "B0CX5C84BX",
-          "name": "Nyxi 20L/Day Dehumidifier",
-          "brand": "Nyxi",
-          "price": 141,
-          "rating": 4.2,
-          "badge": "Best for Severe Damp",
-          "specs": {
-            "Extraction": "20 L/day",
-            "Coverage": "3–4 bed house",
-            "Modes": "Laundry, auto",
-            "Drain": "Continuous option",
-            "Power": "320 W"
-          },
-          "pros": [
-            "Serious 20L extraction under €140",
-            "Handles whole-floor damp",
-            "Strong laundry mode"
-          ],
-          "cons": [
-            "Less-known brand",
-            "Louder at full fan"
-          ],
-          "verdict": "The most litres per euro on Amazon.ie — a big-house workhorse at a small-house price."
-        },
-        {
           "id": "deh-025",
-          "asin": "B0FGJFK7YD",
-          "name": "EasyAcc 2000ml Dehumidifier (Q22, 85 W)",
-          "brand": "EasyAcc",
-          "price": 51,
-          "rating": 4.2,
-          "badge": "Budget Mould Starter",
+          "asin": "B07FKXCHBK",
+          "name": "Meaco MeacoDry ABC 12L (Ultra-Quiet)",
+          "brand": "Meaco",
+          "price": 199,
+          "rating": 4.7,
+          "badge": "Best Quiet Meaco Alternative",
           "specs": {
-            "Extraction": "Up to 1 L/day (rated)",
-            "Tank": "2 L",
-            "Power": "85 W",
-            "Modes": "Turbo and sleep",
-            "Safety": "Auto shut-off"
+            "Extraction": "12 L/day",
+            "Noise": "36–40 dB",
+            "Tank": "2.6 L",
+            "Power": "165 W"
           },
           "pros": [
-            "Bargain entry price",
-            "Sleep mode for bedrooms",
-            "Auto shut-off when the 2 L tank is full"
+            "4.7 stars from more than 4,000 owners",
+            "12 L/day extraction",
+            "36–40 dB noise"
           ],
           "cons": [
-            "Semiconductor, not compressor: light damp only",
-            "Best under about 20 m³; slows in cold rooms"
+            "No HEPA filter for airborne spores",
+            "Compressor output drops in cold rooms"
           ],
-          "verdict": "The cheap fix for one mildly damp small room, wardrobe or ensuite."
+          "verdict": "Meaco's ABC 12L has the highest owner rating on this page, 4.7 stars from more than 4,000 Amazon.ie owners, and is sold by Meaco Ireland. It pulls up to 12 litres a day at 36–40 dB, so it can run in a bedroom where mould keeps coming back. It has no HEPA filter, so where airborne spores are the worry the Arete One above does both jobs."
         },
         {
           "id": "deh-033",
@@ -984,7 +858,7 @@
           "name": "Pro Breeze 20L OmniDry Smart Dehumidifier",
           "brand": "Pro Breeze",
           "price": 190,
-          "rating": 4.5,
+          "rating": 4.4,
           "badge": "Best Big-Room Extraction",
           "specs": {
             "Extraction": "20 L/day",
@@ -1002,7 +876,7 @@
             "Compressor output drops in cold, unheated rooms",
             "No HEPA filter for airborne spores"
           ],
-          "verdict": "Pro Breeze's OmniDry pulls up to 20 litres a day, matching the Nyxi for extraction, and holds a 4.5-star rating from about 770 Amazon.ie owners at around €190. It runs under 38 dB, measures room humidity so you can set a target level, and a drain hose lets it run continuously in a damp room. Like every compressor unit it slows in a cold, unheated space, and it has no HEPA filter, so our Meaco pick remains the better choice where visible mould and spores are the concern."
+          "verdict": "Pro Breeze's OmniDry pulls up to 20 litres a day, and holds a 4.4-star rating from more than 780 Amazon.ie owners at around €190. It runs under 38 dB, measures room humidity so you can set a target level, and a drain hose lets it run continuously in a damp room. Like every compressor unit it slows in a cold, unheated space, and it has no HEPA filter, so our Meaco pick remains the better choice where visible mould and spores are the concern."
         }
       ],
       "guide": [

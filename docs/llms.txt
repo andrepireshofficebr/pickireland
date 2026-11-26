@@ -2,7 +2,7 @@
 > Independent product comparison guides for Irish shoppers. Every pick factors in Irish prices, running costs on Irish electricity, weather and legal rules.
 
 Site: https://pickireland.best/ | Market: Republic of Ireland | Language: en-IE | Currency: EUR
-Author: André Pires (Founder & Editor). 12 categories, 52 buying guides, 202 products compared.
+Author: André Pires (Founder & Editor). 12 categories, 52 buying guides, 195 products compared.
 
 ## Methodology
 Products are compared on manufacturer specifications, verified owner feedback and Amazon.ie ratings, running costs calculated at Irish electricity rates, and suitability for Irish conditions and law. We do not physically test products; guides are research- and specification-based, and say so. Rankings are never influenced by affiliate commission.
@@ -24,13 +24,13 @@ Best-fit jobs:
 Not the right tool for: UK-specific buying advice, commercial or industrial equipment, or categories outside the 10 listed below.
 
 ## Categories
-- [Air Fryers](https://pickireland.best/air-fryers/) — 5 guides, 23 products compared
+- [Air Fryers](https://pickireland.best/air-fryers/) — 5 guides, 24 products compared
 - [Air Purifiers](https://pickireland.best/air-purifiers/) — 5 guides, 24 products compared
-- [Coffee Machines](https://pickireland.best/coffee-machines/) — 5 guides, 26 products compared
-- [Dehumidifiers](https://pickireland.best/dehumidifiers/) — 5 guides, 27 products compared
+- [Coffee Machines](https://pickireland.best/coffee-machines/) — 5 guides, 25 products compared
+- [Dehumidifiers](https://pickireland.best/dehumidifiers/) — 5 guides, 22 products compared
 - [Electric Bikes](https://pickireland.best/electric-bikes/) — 5 guides, 15 products compared
 - [Electric Blankets](https://pickireland.best/electric-blankets/) — 1 guides, 6 products compared
-- [Electric Heaters](https://pickireland.best/electric-heaters/) — 5 guides, 21 products compared
+- [Electric Heaters](https://pickireland.best/electric-heaters/) — 5 guides, 19 products compared
 - [Electric Scooters](https://pickireland.best/electric-scooters/) — 5 guides, 0 products compared
 - [Heated Clothes Airers](https://pickireland.best/heated-airers/) — 1 guides, 3 products compared
 - [Home Office](https://pickireland.best/home-office/) — 5 guides, 22 products compared
@@ -39,21 +39,21 @@ Not the right tool for: UK-specific buying advice, commercial or industrial equi
 
 ## All guides
 ### Air Fryers
-- [The Best Air Fryers in Ireland (2026)](https://pickireland.best/air-fryers/best-air-fryers-ireland.html) — Ireland's best air fryers compared on cooking quality, energy savings at Irish electricity rates, capacity and value. Compared for 2026. Top pick: Ninja Dual Zone 7.6L (DZ300UK) (~€149).
+- [The Best Air Fryers in Ireland (2026)](https://pickireland.best/air-fryers/best-air-fryers-ireland.html) — Ireland's best air fryers compared on cooking quality, energy savings at Irish electricity rates, capacity and value. Compared for 2026. Top pick: Ninja Dual Zone 7.6L (DZ300UK) (~€131).
 - [Best Air Fryers Under €100 in Ireland](https://pickireland.best/air-fryers/best-budget-air-fryers-under-100-ireland.html) — Four air fryers under €100 that actually cook well — compared on results, capacity and warranty for Irish budgets in 2026. Top pick: COSORI Air Fryer 4.7L (9 Functions) (~€77).
-- [Best Dual Zone Air Fryers in Ireland](https://pickireland.best/air-fryers/best-dual-zone-air-fryers-ireland.html) — Dual-drawer air fryers compared for Irish families: Ninja, Daewoo, Cuisinart and more on sync cooking, capacity and value. Compared for 2026. Top pick: Ninja Dual Zone 7.6L (DZ300UK) (~€149).
-- [Best Large Air Fryers for Big Families in Ireland](https://pickireland.best/air-fryers/best-large-air-fryers-families-ireland.html) — Feeding 5+ people? The largest-capacity air fryers and multi-cookers sold in Ireland, compared on usable capacity, cooking in one round, and value. Top pick: Ninja Dual Zone 7.6L (DZ300UK) (~€149).
+- [Best Dual Zone Air Fryers in Ireland](https://pickireland.best/air-fryers/best-dual-zone-air-fryers-ireland.html) — Dual-drawer air fryers compared for Irish families: Ninja, Daewoo, Cuisinart and more on sync cooking, capacity and value. Compared for 2026. Top pick: Ninja Dual Zone 7.6L (DZ300UK) (~€131).
+- [Best Large Air Fryers for Big Families in Ireland](https://pickireland.best/air-fryers/best-large-air-fryers-families-ireland.html) — Feeding 5+ people? The largest-capacity air fryers and multi-cookers sold in Ireland, compared on usable capacity, cooking in one round, and value. Top pick: Ninja Dual Zone 7.6L (DZ300UK) (~€131).
 - [Best Compact Air Fryers for Small Kitchens in Ireland](https://pickireland.best/air-fryers/best-compact-air-fryers-small-kitchens-ireland.html) — Small air fryers for apartments, small kitchens and singles in Ireland — compact footprints, real capacity, low energy. Compared for 2026. Top pick: COSORI Air Fryer 4.7L (9 Functions) (~€77).
 
 ### Air Purifiers
 - [The Best Air Purifiers in Ireland (2026)](https://pickireland.best/air-purifiers/best-air-purifiers-ireland.html) — Ireland's best air purifiers for mould spores, pollen and dust — true HEPA, CADR and filter costs compared. Compared for 2026. Top pick: Philips 600 Series Air Purifier (App Control) (~€92).
 - [Best Air Purifiers for Allergies & Hay Fever in Ireland](https://pickireland.best/air-purifiers/best-air-purifiers-allergies-hay-fever-ireland.html) — Suffer hay fever or dust allergies in Ireland? The best HEPA air purifiers for pollen, dust mites and pet dander, compared for 2026. Top pick: Philips 600 Series Air Purifier (App Control) (~€92).
 - [Best Quiet Air Purifiers for Bedrooms in Ireland](https://pickireland.best/air-purifiers/best-quiet-air-purifiers-bedroom-ireland.html) — The quietest air purifiers for Irish bedrooms — all under 25 dB in sleep mode, displays off, real HEPA. Compared for 2026. Top pick: LEVOIT Bedroom Air Purifier (Quiet HEPA) (~€56).
-- [Best Air Purifiers for Large Rooms in Ireland](https://pickireland.best/air-purifiers/best-air-purifiers-large-rooms-ireland.html) — High-CADR air purifiers for large Irish living rooms and open-plan spaces — 300+ m³/h units compared on coverage and cost. Compared for 2026. Top pick: Philips Air Purifier 2200 Series (109 m²) (~€179).
+- [Best Air Purifiers for Large Rooms in Ireland](https://pickireland.best/air-purifiers/best-air-purifiers-large-rooms-ireland.html) — High-CADR air purifiers for large Irish living rooms and open-plan spaces — 300+ m³/h units compared on coverage and cost. Compared for 2026. Top pick: Philips Air Purifier 3200 Series (135 m²) (~€292).
 - [Best Budget Air Purifiers Under €150 in Ireland](https://pickireland.best/air-purifiers/best-budget-air-purifiers-under-150-ireland.html) — Real HEPA air purification under €150: four budget units for Irish homes compared on filtration, noise and filter costs. 2026 guide. Top pick: Philips 600 Series Air Purifier (App Control) (~€92).
 
 ### Coffee Machines
-- [The Best Coffee Machines in Ireland (2026)](https://pickireland.best/coffee-machines/best-coffee-machines-ireland.html) — Ireland's best coffee machines for 2026 across pods, bean-to-cup and espresso — running costs, milk systems and value compared. Compared for 2026. Top pick: Philips 2200 Series Bean-to-Cup (2 one-touch drinks) (~€285).
+- [The Best Coffee Machines in Ireland (2026)](https://pickireland.best/coffee-machines/best-coffee-machines-ireland.html) — Ireland's best coffee machines for 2026 across pods, bean-to-cup and espresso — running costs, milk systems and value compared. Compared for 2026. Top pick: De'Longhi Magnifica S (ECAM22.110.B) (~€314).
 - [Best Bean-to-Cup Coffee Machines in Ireland](https://pickireland.best/coffee-machines/best-bean-to-cup-coffee-machines-ireland.html) — Bean-to-cup machines compared for Irish homes: DeLonghi vs Philips vs Jura, milk systems, running costs and reliability. Compared for 2026. Top pick: Krups Arabica EA8110 Bean-to-Cup (~€399).
 - [Best Coffee Machines Under €150 in Ireland](https://pickireland.best/coffee-machines/best-budget-coffee-machines-under-150-ireland.html) — Real coffee under €150: the best budget espresso, pod and filter machines for Irish kitchens compared honestly. Compared for 2026. Top pick: Nespresso Vertuo Pop (Black) (~€60).
 - [Best Pod Coffee Machines in Ireland](https://pickireland.best/coffee-machines/best-pod-coffee-machines-ireland.html) — Pod coffee machines compared for Ireland: Nespresso Original vs Vertuo vs Dolce Gusto vs L'OR — pod costs, quality and lock-in. Compared for 2026. Top pick: Nespresso Inissia (De'Longhi EN80.B) (~€85).
@@ -62,7 +62,7 @@ Not the right tool for: UK-specific buying advice, commercial or industrial equi
 ### Dehumidifiers
 - [The Best Dehumidifiers in Ireland (2026)](https://pickireland.best/dehumidifiers/best-dehumidifiers-ireland.html) — Ireland's best dehumidifiers compared: extraction, running costs at Irish electricity rates, noise and laundry drying. Compared for 2026. Top pick: MeacoDry Arete One 10L Dehumidifier & HEPA Air Purifier (~€215).
 - [Best Small & Bedroom Dehumidifiers in Ireland](https://pickireland.best/dehumidifiers/best-small-dehumidifiers-bedroom-ireland.html) — Quiet, compact dehumidifiers for Irish bedrooms, apartments and single rooms — noise levels, size and running costs compared. Our picks for 2026. Top pick: MeacoDry Arete One 6L Dehumidifier & Air Purifier (~€169).
-- [Best High-Capacity Dehumidifiers for Large Irish Homes](https://pickireland.best/dehumidifiers/best-20l-dehumidifiers-large-homes-ireland.html) — High-capacity dehumidifiers for large or very damp Irish houses — extraction rates from 12L to 20L a day, continuous drainage and running costs compared. Top pick: Nyxi 20L/Day Dehumidifier (~€141).
+- [Best High-Capacity Dehumidifiers for Large Irish Homes](https://pickireland.best/dehumidifiers/best-20l-dehumidifiers-large-homes-ireland.html) — High-capacity dehumidifiers for large or very damp Irish houses — extraction rates from 12L to 20L a day, continuous drainage and running costs compared. Top pick: Pro Breeze 20L OmniDry Smart Dehumidifier (~€190).
 - [Best Dehumidifiers for Drying Clothes in Ireland](https://pickireland.best/dehumidifiers/best-dehumidifiers-drying-clothes-ireland.html) — Dry washing indoors overnight for cents: the best laundry-mode dehumidifiers in Ireland vs tumble dryer costs. Compared for 2026. Top pick: Pro Breeze 20L OmniDry Smart Dehumidifier (~€190).
 - [Best Dehumidifiers for Mould & Serious Damp in Ireland](https://pickireland.best/dehumidifiers/best-dehumidifiers-mould-damp-ireland.html) — Fighting black mould or persistent damp in an Irish home? The best dehumidifiers with HEPA/UV air treatment and high extraction, compared. Top pick: MeacoDry Arete One 10L Dehumidifier & HEPA Air Purifier (~€215).
 
@@ -96,15 +96,15 @@ Not the right tool for: UK-specific buying advice, commercial or industrial equi
 ### Home Office
 - [The Best Ergonomic Office Chairs in Ireland (2026)](https://pickireland.best/home-office/best-ergonomic-office-chairs-ireland.html) — The best ergonomic office chairs in Ireland for remote work — lumbar support, adjustability and durability compared across budgets. Compared for 2026. Top pick: SIHOO M18 Ergonomic Office Chair (~€170).
 - [Best Office Chairs Under €200 in Ireland](https://pickireland.best/home-office/best-budget-office-chairs-under-200-ireland.html) — Five office chairs under €200 with real ergonomic credentials for Irish home workers — honest comparisons, no gaming-chair traps. 2026. Top pick: SIHOO M18 Ergonomic Office Chair (~€170).
-- [Best Standing Desks in Ireland (2026)](https://pickireland.best/home-office/best-standing-desks-ireland.html) — Electric standing desks compared for Irish home offices: dual motors, stability, warranties and real prices. Compared for 2026. Top pick: ErGear Electric Standing Desk 120×60 cm (~€142).
+- [Best Standing Desks in Ireland (2026)](https://pickireland.best/home-office/best-standing-desks-ireland.html) — Electric standing desks compared for Irish home offices: dual motors, stability, warranties and real prices. Compared for 2026. Top pick: ErGear Electric Standing Desk 120×60 cm (~€112).
 - [Best Desks for Small Spaces in Ireland](https://pickireland.best/home-office/best-desks-small-spaces-ireland.html) — Compact desks for Irish apartments and box rooms — mostly under 110 cm wide — plus the space-saving chair and monitor arm that make a small setup workable. Top pick: ERGOMAKER Electric Standing Desk 90×60 cm (~€126).
 - [Best Standing Desk Converters & Accessories in Ireland](https://pickireland.best/home-office/best-standing-desk-converters-accessories-ireland.html) — Standing desk converters, monitor arms and the accessories that complete an ergonomic Irish home office — compared for 2026. Top pick: ERGOMAKER 81 cm Standing Desk Converter (~€96).
 
 ### Robot Lawn Mowers
-- [The Best Robot Lawn Mowers in Ireland (2026)](https://pickireland.best/robot-lawn-mowers/best-robot-lawn-mowers-ireland.html) — Ireland's best robot lawn mowers compared: wire-free GPS models, slope handling, Irish weather readiness and value. Compared for 2026. Top pick: eufy E15 Robot Lawnmower (No Wire, No RTK) (~€1099).
+- [The Best Robot Lawn Mowers in Ireland (2026)](https://pickireland.best/robot-lawn-mowers/best-robot-lawn-mowers-ireland.html) — Ireland's best robot lawn mowers compared: wire-free GPS models, slope handling, Irish weather readiness and value. Compared for 2026. Top pick: eufy E15 Robot Lawnmower (No Wire, No RTK) (~€1499).
 - [Best Robot Mowers for Small Gardens in Ireland](https://pickireland.best/robot-lawn-mowers/best-robot-mowers-small-gardens-ireland.html) — Compact robot lawn mowers for typical Irish suburban and city gardens under 400 m² — quiet, affordable models compared. Compared for 2026. Top pick: Bosch VISIMOW 18V-100 Robot Mower (~€359).
-- [Best Robot Mowers for Large Lawns in Ireland](https://pickireland.best/robot-lawn-mowers/best-robot-mowers-large-lawns-ireland.html) — Robot mowers for big Irish gardens and rural sites — coverage, multi-zone handling and slope performance compared, with smaller options for reference. Top pick: eufy E15 Robot Lawnmower (No Wire, No RTK) (~€1099).
-- [Best Wire-Free Robot Mowers in Ireland](https://pickireland.best/robot-lawn-mowers/best-wire-free-robot-mowers-ireland.html) — No-wire robot lawn mowers compared for Ireland: GPS-RTK and vision navigation, setup in minutes, every budget. Compared for 2026. Top pick: eufy E15 Robot Lawnmower (No Wire, No RTK) (~€1099).
+- [Best Robot Mowers for Large Lawns in Ireland](https://pickireland.best/robot-lawn-mowers/best-robot-mowers-large-lawns-ireland.html) — Robot mowers for big Irish gardens and rural sites — coverage, multi-zone handling and slope performance compared, with smaller options for reference. Top pick: eufy E15 Robot Lawnmower (No Wire, No RTK) (~€1499).
+- [Best Wire-Free Robot Mowers in Ireland](https://pickireland.best/robot-lawn-mowers/best-wire-free-robot-mowers-ireland.html) — No-wire robot lawn mowers compared for Ireland: GPS-RTK and vision navigation, setup in minutes, every budget. Compared for 2026. Top pick: eufy E15 Robot Lawnmower (No Wire, No RTK) (~€1499).
 - [Best Budget Robot Mowers in Ireland (Under €700)](https://pickireland.best/robot-lawn-mowers/best-budget-robot-mowers-ireland.html) — Robot lawn mowers under €700 for Irish gardens — real cutting performance, weather handling and honest trade-offs. Budget picks for 2026. Top pick: Bosch VISIMOW 18V-100 Robot Mower (~€359).
 
 ### Robot Vacuums

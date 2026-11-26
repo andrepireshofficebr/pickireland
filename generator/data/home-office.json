@@ -172,7 +172,7 @@
      "name": "Mesh Desk Chair with Flip-Up Armrests & Headrest",
      "brand": "Generic",
      "price": 80,
-     "rating": 4.1,
+     "rating": 4.0,
      "badge": "Best Compact",
      "specs": {
       "Back": "Mesh + headrest",
@@ -358,7 +358,7 @@
      "name": "Mesh Desk Chair with Flip-Up Armrests & Headrest",
      "brand": "Generic",
      "price": 80,
-     "rating": 4.1,
+     "rating": 4.0,
      "badge": "Best Space Saver",
      "specs": {
       "Back": "Mesh + headrest",
@@ -462,7 +462,7 @@
      "asin": "B0D9MGDDHD",
      "name": "ErGear Electric Standing Desk 120×60 cm",
      "brand": "ErGear",
-     "price": 142,
+     "price": 112,
      "rating": 4.6,
      "badge": "Best Value Electric",
      "specs": {
@@ -472,7 +472,7 @@
       "Range": "Sit to stand"
      },
      "pros": [
-      "Electric sit-stand for around €142",
+      "Electric sit-stand for around €112",
       "Memory height presets",
       "Solid for the price"
      ],
@@ -480,7 +480,7 @@
       "Single motor",
       "60 cm depth is snug"
      ],
-     "verdict": "A real electric standing desk with memory presets for around €117, rated 4.5 stars by owners."
+     "verdict": "A real electric standing desk with memory presets for around €112, rated 4.5 stars by owners."
     },
     {
      "id": "ofc-012",
@@ -674,7 +674,7 @@
      "name": "Mesh Desk Chair with Flip-Up Armrests & Headrest",
      "brand": "Generic",
      "price": 80,
-     "rating": 4.1,
+     "rating": 4.0,
      "badge": "Not a desk — space-saving chair",
      "specs": {
       "Back": "Mesh + headrest",

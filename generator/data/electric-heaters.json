@@ -274,28 +274,28 @@
         },
         {
           "id": "eht-009",
-          "asin": "B018EQ1E5G",
-          "name": "Daewoo 2000W Oil Filled Radiator",
-          "brand": "Daewoo",
-          "price": 44,
-          "rating": 4.0,
-          "badge": "Cheapest Room Oil",
+          "asin": "B07YCRCQQW",
+          "name": "MYLEK 2000W Oil Filled Radiator (3 Settings)",
+          "brand": "MYLEK",
+          "price": 80,
+          "rating": 4.4,
+          "badge": "Best Budget Oil Radiator",
           "specs": {
-            "Power": "2,000 W",
+            "Power": "800 / 1,200 / 2,000 W",
             "Thermostat": "Adjustable",
-            "Portable": "Castors",
-            "Settings": "3"
+            "Safety": "Tip-over + overheat cut-off",
+            "Size": "55 x 39 x 24 cm"
           },
           "pros": [
-            "2 kW oil for €44",
-            "Portable on castors",
-            "Simple and silent"
+            "800 W low setting for smaller rooms",
+            "Tip-over and overheat cut-off",
+            "Rounded fins, carry handle"
           ],
           "cons": [
-            "Basic thermostat",
-            "Fins run hot"
+            "No timer",
+            "Dial thermostat"
           ],
-          "verdict": "The cheapest real oil radiator on the site — all-evening warmth, pocket-money price."
+          "verdict": "An oil radiator with an 800 W setting, which makes it cheaper to run than most 2 kW boxes when the room is small: about €0.30 an hour at €0.38/kWh. Tip-over and overheat cut-offs, 4.4 stars from owners, around €80. No timer, so pair it with a plug-in timer if you want the room warm before you get up."
         },
         {
           "id": "eht-010",
@@ -324,11 +324,11 @@
         },
         {
           "id": "eht-025",
-          "asin": "B09512XD1T",
+          "asin": "B089M8R6ZJ",
           "name": "Pro Breeze 2000W Mini Ceramic Fan Heater",
           "brand": "Pro Breeze",
           "price": 40,
-          "rating": 4.4,
+          "rating": 4.3,
           "badge": "Strong Alternative",
           "specs": {
             "Power": "900 / 1,300 / 2,000 W",
@@ -341,10 +341,10 @@
             "Fan-only mode for summer"
           ],
           "cons": [
-            "1 of the 4 picks here is better rated by owners",
+            "3 of the 4 picks here are better rated by owners",
             "Draws 2,000 W on its top setting"
           ],
-          "verdict": "A €40 mini ceramic heater with three power levels — 900, 1,300 and 2,000 W — plus a fan-only mode, an adjustable thermostat and tip-over protection, rated 4.4 stars by more than 1,000 owners. Ceramic heats fast and aims warmth at a person, which is the right principle for this page, and the 900 W setting costs about €0.34 an hour at €0.38/kWh. It sits below our Dreo top pick, which owners rate higher at 4.7 stars and which tops out at 1,500 W rather than 2,000 W. Strong choice if you want a thermostat and a low setting in a heater small enough for a desk."
+          "verdict": "A €40 mini ceramic heater with three power levels — 900, 1,300 and 2,000 W — plus a fan-only mode, an adjustable thermostat and tip-over protection, rated 4.3 stars by more than 2,500 owners. Ceramic heats fast and aims warmth at a person, which is the right principle for this page, and the 900 W setting costs about €0.34 an hour at €0.38/kWh. It sits below our Dreo top pick, which owners rate higher at 4.7 stars and which tops out at 1,500 W rather than 2,000 W. Strong choice if you want a thermostat and a low setting in a heater small enough for a desk."
         }
       ],
       "guide": [
@@ -405,7 +405,7 @@
       "title": "Best Oil-Filled Radiators in Ireland 2026",
       "desc": "The best oil-filled radiators in Ireland for 2026, compared on heat retention, thermostat and safety, with the running cost of each at Irish rates.",
       "h1": "Best Oil-Filled Radiators in Ireland",
-      "intro": "For hours-long heating of a closed room, nothing plug-in beats an oil-filled radiator: the oil holds heat, so the element cycles off while warmth keeps coming. They're silent, safe enough for long unattended stretches (with the right features), and kindest to all-evening bills. We compared thermal mass, thermostat quality and €-per-warm-evening across the six best.",
+      "intro": "For hours-long heating of a closed room, nothing plug-in beats an oil-filled radiator: the oil holds heat, so the element cycles off while warmth keeps coming. They're silent, safe enough for long unattended stretches (with the right features), and kindest to all-evening bills. We compared thermal mass, thermostat quality and €-per-warm-evening across the four we could confirm in stock.",
       "faq_idx": [
         2,
         4,
@@ -488,79 +488,28 @@
           "verdict": "An oil radiator with an 800 W setting, which makes it cheaper to run than most 2 kW boxes when the room is small: about €0.30 an hour at €0.38/kWh. Tip-over and overheat cut-offs, 4.4 stars from owners, around €80. No timer, so pair it with a plug-in timer if you want the room warm before you get up."
         },
         {
-          "id": "eht-014",
-          "asin": "B018EQ1E5G",
-          "name": "Daewoo 2000W Oil Filled Radiator",
-          "brand": "Daewoo",
-          "price": 44,
-          "rating": 4.0,
-          "badge": "Best Budget 2kW",
-          "specs": {
-            "Power": "2,000 W",
-            "Thermostat": "Adjustable",
-            "Portable": "Castors",
-            "Settings": "3"
-          },
-          "pros": [
-            "2 kW oil for €44",
-            "Portable on castors",
-            "Simple and silent"
-          ],
-          "cons": [
-            "Basic thermostat",
-            "Fins run hot"
-          ],
-          "verdict": "The cheapest real oil radiator on the site — all-evening warmth, pocket-money price."
-        },
-        {
           "id": "eht-031",
-          "asin": "B096ZZS5HL",
-          "name": "Dreo 25\" Oscillating Tower Heater (70°)",
-          "brand": "Dreo",
-          "price": 108,
+          "asin": "B09FTLX149",
+          "name": "Zanussi 2300W Oil Filled Radiator (11 Fin, Remote)",
+          "brand": "Zanussi",
+          "price": 96,
           "rating": 4.4,
-          "badge": "Solid Backup Choice",
+          "badge": "Best With Remote & Timer",
           "specs": {
-            "Power": "700–1500 W",
-            "Oscillation": "70°",
-            "Noise": "From 25 dB",
-            "Timer": "1–12 h"
+            "Power": "1,000 / 1,300 / 2,300 W",
+            "Fins": "11",
+            "Thermostat": "Adjustable, 24 h timer",
+            "Safety": "Tip-over + overheat cut-off"
           },
           "pros": [
-            "€103 less than our top pick",
-            "700–1500 W power",
-            "70° oscillation"
+            "€115 less than our top pick",
+            "Remote control and 24-hour timer",
+            "Rated for rooms up to 20 m²"
           ],
           "cons": [
-            "Fan heater, not oil-filled",
-            "Stops warming when it switches off"
+            "Rated for 20 m², against 25 m² for our top pick"
           ],
-          "verdict": "Dreo's oscillating tower is a ceramic fan heater rather than an oil-filled radiator, so it belongs on this page as a contrast rather than a like-for-like rival. It's cheaper than our pick at €108 against €211, and owners rate the two the same, 4.4 stars. What it won't do is hold heat after the thermostat cuts, which is the entire reason to buy oil-filled. Right for fast warmth in a room you occupy briefly; wrong if you want the steady all-evening heat this page is about."
-        },
-        {
-          "id": "eht-034",
-          "asin": "B07TKMPXKX",
-          "name": "De'Longhi TRDX40820E Oil-Filled Radiator (2000W, Programmable)",
-          "brand": "De'Longhi",
-          "price": 167,
-          "rating": 4.5,
-          "badge": "Worth Considering",
-          "specs": {
-            "Power": "2,000 W",
-            "Type": "Oil-filled",
-            "Timer": "Daily & weekly programming",
-            "Modes": "Night, Comfort, Antifreeze, Chrono"
-          },
-          "pros": [
-            "Daily and weekly programming, with remote",
-            "Child-safety mode lowers the surface temperature",
-            "Highest owner rating on this page at 4.5★"
-          ],
-          "cons": [
-            "Dearer than the Midea, MYLEK and Daewoo picks",
-            "€44 less than our top pick for the same 2,000 W"
-          ],
-          "verdict": "De'Longhi's TRDX40820E is a true oil-filled radiator, and at about €167 it costs €44 less than the Rowenta. What it adds is control rather than heat: it runs at 2,000 W like the Rowenta, but adds daily and weekly programming, a remote, and night, comfort, antifreeze and Chrono modes, so it can warm the room before you get in without running all day. A child-safety setting lowers the surface temperature. Owners rate it 4.5 stars against the Rowenta's 4.4. Choose it if scheduled heating matters; for plain all-evening warmth, the Midea at €68 does the job for much less."
+          "verdict": "Zanussi's 11-fin radiator is the one to pick if you want to set the heat from the sofa: it has a touch display, a remote and a 24-hour timer, three power levels (1,000, 1,300 and 2,300 W), an adjustable thermostat and tip-over and overheat protection, for about €96 against €211 for our Rowenta pick. Owners rate it 4.4 stars from nearly 600 reviews. Zanussi rates it for rooms up to 20 m², so it suits a sitting room or bedroom; the Rowenta keeps the top spot on its eco mode and build."
         }
       ],
       "guide": [
@@ -679,7 +628,7 @@
           "asin": "B073RKV8G1",
           "name": "De'Longhi Bend Line Ceramic Heater (Remote)",
           "brand": "De'Longhi",
-          "price": 106,
+          "price": 117,
           "rating": 4.4,
           "badge": "Challenger Pick",
           "specs": {
@@ -697,7 +646,7 @@
             "1 of the 3 picks here is better rated by owners",
             "A ceramic fan heater, not a true panel"
           ],
-          "verdict": "De'Longhi's Bend Line costs around €106, a little less than our €124 Devola panel, and carries a good 4.4-star rating from a brand with real service presence in Ireland. It's a ceramic fan heater rather than a panel, so it heats quickly and stops just as quickly, with none of the silent wall-mounted discretion a panel heater is bought for. Worth it if you'd rather have De'Longhi's build and fast heat than a true panel."
+          "verdict": "De'Longhi's Bend Line costs around €117, a little less than our €124 Devola panel, and carries a good 4.4-star rating from a brand with real service presence in Ireland. It's a ceramic fan heater rather than a panel, so it heats quickly and stops just as quickly, with none of the silent wall-mounted discretion a panel heater is bought for. Worth it if you'd rather have De'Longhi's build and fast heat than a true panel."
         }
       ],
       "guide": [

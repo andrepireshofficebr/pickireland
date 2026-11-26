@@ -70,30 +70,30 @@
       ],
       "products": [
         {
-          "id": "cfm-001",
-          "asin": "B09MD69Z35",
-          "name": "Philips 2200 Series Bean-to-Cup (2 one-touch drinks)",
-          "brand": "Philips",
-          "price": 285,
-          "rating": 4.2,
+          "id": "cfm-004",
+          "asin": "B00400OMU0",
+          "name": "De'Longhi Magnifica S (ECAM22.110.B)",
+          "brand": "De'Longhi",
+          "price": 314,
+          "rating": 4.4,
           "badge": "Best Bean-to-Cup Value",
           "specs": {
             "Type": "Bean-to-cup",
-            "Drinks": "2 one-touch (espresso, coffee)",
-            "Milk": "Classic manual milk frother",
-            "Adjustable": "Grind, strength, quantity, temperature",
-            "Limescale": "AquaClean filter compatible (not included)"
+            "Grinder": "13 settings",
+            "Milk": "Manual steam wand",
+            "Water tank": "1.8 L",
+            "Pressure": "15 bar"
           },
           "pros": [
-            "Cheapest bean-to-cup machine on this page",
-            "Grind, strength, quantity and temperature all adjustable",
-            "Milk frother has just two dishwasher-safe parts"
+            "The proven Magnifica S platform, rated by tens of thousands of owners",
+            "13 grind settings and two cups at once",
+            "Also takes pre-ground coffee (handy for decaf)"
           ],
           "cons": [
-            "Only two one-touch drinks; you froth the milk yourself",
-            "4.2★ owner rating trails the Magnifica S's 4.4★"
+            "Simple buttons, no display menu",
+            "You froth milk yourself with the steam wand"
           ],
-          "verdict": "The Philips 2200 is the cheapest way into fresh-bean coffee on this page at about €285, well below the De'Longhi Magnifica S. It makes espresso and a longer coffee at a touch, lets you adjust grind, strength, quantity and temperature, and its classic frother comes apart into two dishwasher-safe pieces. Milk drinks are manual and its 4.2-star owner rating sits below the Magnifica S's 4.4, so spend more on the De'Longhi if a longer track record and finer grind control matter."
+          "verdict": "The Magnifica S is the bean-to-cup machine De'Longhi has sold across Europe for years, which keeps spare parts, descaling kits and repair know-how easy to find. Its grinder has 13 settings, it can brew two cups at once and it also takes pre-ground coffee, and owners rate it 4.4 stars across tens of thousands of reviews. Controls are simple buttons rather than a screen, and milk drinks rely on the manual steam wand. At about €314 it is the cheapest bean-to-cup machine in our coffee guides and the easiest way into fresh-bean coffee every morning."
         },
         {
           "id": "cfm-002",
@@ -148,32 +148,6 @@
           "verdict": "Every cup comes out the same way in about 30 seconds with zero technique required, and five different cup-size formats — including a full mug — cover more than the usual single-shot pod machine. At about €60 it's one of the cheaper entries here, and the compact design suits a small kitchen or office desk. The catch is ongoing cost: Vertuo pods aren't cheap and you're locked into Nespresso's closed capsule system, so the per-cup price climbs well above a bean-to-cup machine's roughly 28-cent shot over time. Right for someone who drinks one or two consistent cups a day and values zero-hassle simplicity; heavy daily drinkers will find the pod spend adds up faster than a grinder-based machine."
         },
         {
-          "id": "cfm-004",
-          "asin": "B00919Z2ZY",
-          "name": "De'Longhi Magnifica S (ECAM21.117.SB)",
-          "brand": "De'Longhi",
-          "price": 414,
-          "rating": 4.4,
-          "badge": "Best Proven Automatic",
-          "specs": {
-            "Type": "Bean-to-cup",
-            "Grinder": "13-setting burr",
-            "Milk": "Manual wand",
-            "Pedigree": "Europe's bestseller",
-            "Power": "1450 W"
-          },
-          "pros": [
-            "The proven Magnifica S platform",
-            "Parts and service everywhere",
-            "Espresso quality above its price"
-          ],
-          "cons": [
-            "Dated display",
-            "Wand learning curve"
-          ],
-          "verdict": "This is the platform De'Longhi has sold across Europe for years, which means spare parts, descaling kits and repair know-how are easy to find compared with newer or less common machines. The 13-setting burr grinder gives real control over grind fineness, and reviewers consistently rate the espresso quality above what the price alone would suggest. Its main dated element is the display — basic rather than the touchscreen interfaces on some newer rivals — and milk still relies on a manual wand rather than automation. At €414 it suits buyers who want a long-term daily machine backed by widespread service support; anyone on a tighter budget should look at the Philips 2200 instead."
-        },
-        {
           "id": "cfm-031",
           "asin": "B0DP56SQH4",
           "name": "Tassimo by Bosch Finesse",
@@ -214,7 +188,7 @@
             "Grinder": "Built-in, 250 g hopper"
           },
           "pros": [
-            "€115 less than our top pick",
+            "€144 less than our top pick",
             "15 bar pressure",
             "1080 W power"
           ],
@@ -279,7 +253,7 @@
       "title": "Best Bean-to-Cup Coffee Machines Ireland 2026 — Automatics",
       "desc": "Bean-to-cup machines compared for Irish homes: DeLonghi vs Philips vs Jura, milk systems, running costs and reliability. Compared for 2026.",
       "h1": "Best Bean-to-Cup Coffee Machines in Ireland",
-      "intro": "Bean-to-cup is the Irish household sweet spot: café-adjacent coffee from fresh beans, no barista cosplay at 7am, running costs ~20c per cup below pods. The tier ladder runs €285 to €500, mostly buying milk automation, quietness and longevity. We compared grind quality, milk systems and the cleaning reality nobody mentions across every price point.",
+      "intro": "Bean-to-cup is the Irish household sweet spot: café-adjacent coffee from fresh beans, no barista cosplay at 7am, running costs ~20c per cup below pods. The tier ladder runs from about €314 to €485, mostly buying milk automation, quietness and longevity. We compared grind quality, milk systems and the cleaning reality nobody mentions across every price point.",
       "faq_idx": [
         0,
         7,
@@ -308,35 +282,35 @@
           ],
           "cons": [
             "Only 3 grind settings vs 13 on the Magnifica S",
-            "Dearest machine on this page at the moment"
+            "Costs more than the Magnifica S"
           ],
-          "verdict": "Krups' Arabica grinds fresh beans for every cup through a 15-bar pump and is 38 cm wide, which is its reason to be here: it fits where the other machines on this page may not. At about €399 when we last checked it is also the dearest machine on this page, with only three grind settings against the Magnifica S's thirteen, so buy it for the footprint; otherwise the Magnifica S or the Philips 2200 cost less."
+          "verdict": "Krups' Arabica grinds fresh beans for every cup through a 15-bar pump and is 38 cm wide, which is its reason to be here: it fits where the other machines on this page may not. At about €399 when we last checked it costs more than the Magnifica S and has only three grind settings against the Magnifica S's thirteen, so buy it for the footprint; otherwise the Magnifica S costs less."
         },
         {
           "id": "cfm-007",
-          "asin": "B00919Z2ZY",
-          "name": "De'Longhi Magnifica S (ECAM21.117.SB)",
+          "asin": "B00400OMU0",
+          "name": "De'Longhi Magnifica S (ECAM22.110.B)",
           "brand": "De'Longhi",
-          "price": 414,
+          "price": 314,
           "rating": 4.4,
-          "badge": "Best Proven Platform",
+          "badge": "Best Value Bean-to-Cup",
           "specs": {
             "Type": "Bean-to-cup",
-            "Grinder": "13-setting burr",
-            "Milk": "Manual wand",
-            "Pedigree": "Europe's bestseller",
-            "Power": "1450 W"
+            "Grinder": "13 settings",
+            "Milk": "Manual steam wand",
+            "Water tank": "1.8 L",
+            "Pressure": "15 bar"
           },
           "pros": [
-            "The proven Magnifica S platform",
-            "Parts and service everywhere",
-            "Espresso quality above its price"
+            "The proven Magnifica S platform, rated by tens of thousands of owners",
+            "13 grind settings and two cups at once",
+            "Cheapest machine on this page"
           ],
           "cons": [
-            "Dated display",
-            "Wand learning curve"
+            "Simple buttons, no display menu",
+            "You froth milk yourself with the steam wand"
           ],
-          "verdict": "Europe's bestselling automatic for a reason — the default answer for daily coffee."
+          "verdict": "Europe's bestselling automatic for a reason: 13 grind settings, two cups at once and a 4.4-star rating across tens of thousands of owners. At about €314 it is also the cheapest machine on this page; milk is frothed by hand with the steam wand."
         },
         {
           "id": "cfm-010",
@@ -366,29 +340,29 @@
         },
         {
           "id": "cfm-030",
-          "asin": "B09MD69Z35",
-          "name": "Philips 2200 Series Bean-to-Cup (2 one-touch drinks)",
-          "brand": "Philips",
-          "price": 285,
-          "rating": 4.2,
-          "badge": "Cheapest Bean-to-Cup Here",
+          "asin": "B0FBRSF4JC",
+          "name": "De'Longhi Magnifica Evo Next (ECAM312.80.TB)",
+          "brand": "De'Longhi",
+          "price": 484,
+          "rating": 4.3,
+          "badge": "Best De'Longhi Milk Automatic",
           "specs": {
             "Type": "Bean-to-cup",
-            "Drinks": "2 one-touch (espresso, coffee)",
-            "Milk": "Classic manual milk frother",
-            "Adjustable": "Grind, strength, quantity, temperature",
-            "Limescale": "AquaClean filter compatible (not included)"
+            "Drinks": "13 one-touch",
+            "Milk": "LatteCrema Hot automatic jug (280 ml)",
+            "Display": "2.4\" colour TFT",
+            "Profiles": "3 users"
           },
           "pros": [
-            "Cheapest bean-to-cup on this page",
-            "Grind, strength, quantity and temperature all adjustable",
-            "Milk frother has just two dishwasher-safe parts"
+            "Automatic milk jug: cappuccino and latte at one touch",
+            "13 drinks, 5 intensity levels, 4 sizes and 3 temperatures",
+            "Milk jug and other removable parts are dishwasher-safe"
           ],
           "cons": [
-            "Only two one-touch drinks; you froth the milk yourself",
-            "Lowest owner rating on this page"
+            "Dearest machine on this page",
+            "Rated by a few hundred owners, far fewer than the Magnifica S"
           ],
-          "verdict": "The Philips 2200 is the cheapest way into fresh-bean coffee on this page. It makes espresso and a longer coffee at a touch, lets you adjust grind, strength, quantity and temperature, and its classic frother comes apart into two dishwasher-safe pieces. Milk drinks are manual, and its owner rating is the lowest here, so pay more for the Krups or the Magnifica S if you want a longer track record."
+          "verdict": "The Evo Next is the Magnifica for milk drinkers: its LatteCrema Hot jug froths and pours the milk itself, so a cappuccino or latte is one touch instead of a session with a steam wand. A 2.4-inch colour display handles 13 drinks, five intensity levels, four sizes and three temperatures, with three user profiles, and the 280 ml jug goes in the dishwasher. At about €484 it is the dearest machine here and has far fewer owner reviews than the Magnifica S, so buy it for the milk system."
         }
       ],
       "guide": [
@@ -959,29 +933,29 @@
         },
         {
           "id": "cfm-025",
-          "asin": "B09MD69Z35",
-          "name": "Philips 2200 Series Bean-to-Cup (2 one-touch drinks)",
-          "brand": "Philips",
-          "price": 285,
-          "rating": 4.2,
+          "asin": "B00400OMU0",
+          "name": "De'Longhi Magnifica S (ECAM22.110.B)",
+          "brand": "De'Longhi",
+          "price": 314,
+          "rating": 4.4,
           "badge": "Skip-the-Learning Automatic",
           "specs": {
             "Type": "Bean-to-cup",
-            "Drinks": "2 one-touch (espresso, coffee)",
-            "Milk": "Classic manual milk frother",
-            "Adjustable": "Grind, strength, quantity, temperature",
-            "Limescale": "AquaClean filter compatible (not included)"
+            "Grinder": "13 settings",
+            "Milk": "Manual steam wand",
+            "Water tank": "1.8 L",
+            "Pressure": "15 bar"
           },
           "pros": [
             "Grinds and brews at a touch: no tamping or dosing to learn",
-            "Grind, strength, quantity and temperature adjustable",
-            "Milk frother has just two dishwasher-safe parts"
+            "13 grind settings, and it also takes pre-ground coffee",
+            "Rated 4.4★ by tens of thousands of owners"
           ],
           "cons": [
             "Costs more than any manual machine here",
-            "You still froth milk yourself"
+            "You still froth milk yourself with the wand"
           ],
-          "verdict": "If the learning curve is the problem, skip it: the Philips 2200 grinds the beans and pulls the shot at a touch, with no tamping or dosing. At about €285 it costs more than the manual machines on this page, but there is no separate grinder to buy. Milk is still frothed by hand with its two-piece frother."
+          "verdict": "If the learning curve is the problem, skip it: the De'Longhi Magnifica S grinds the beans and brews at a touch, with no tamping or dosing. At about €314 it costs more than the manual machines on this page, but there is no separate grinder to buy. Milk is still frothed by hand with its steam wand."
         }
       ],
       "guide": [

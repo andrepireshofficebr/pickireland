@@ -2091,6 +2091,25 @@ def _guide_price_faq(ck, slug, q, noun, tail):
 _guide_price_faq("home-office", "best-ergonomic-office-chairs-ireland", "How much does an ergonomic office chair cost in Ireland?",
                  "ergonomic chairs", "If your budget is fixed, our guide to the best office chairs under \u20ac200 compares the cheaper options.")
 
+# FAQ "qual a melhor" no hub de cafeteiras (23/11/2026): GSC "best espresso machine" (pos. ~11) e
+# "best coffee maker 2025" (pos. ~5) caem no hub. Resposta montada dos cards EM ESTOQUE do guia principal
+# (nome, badge e preco exibidos), entao acompanha cada troca sem nome ou preco escrito a mao.
+def _hub_best_faq(ck, slug, q, tail):
+    c = CATS_BY_SLUG.get(ck)
+    pg = next((x for x in (c or {}).get("pages", []) if x["slug"] == slug), None)
+    if not pg:
+        return
+    ps = [p for p in pg["products"] if not stock_state(p)][:5]
+    if len(ps) < 3:
+        return
+    parts = [f"{p['name']} ({p.get('badge', '').lower()}, about \u20ac{product_price(p)})" for p in ps]
+    c["faqs"].append({"q": q, "a": (f"It depends on how you drink coffee. In our main guide, the top pick is the {parts[0]}. "
+                                        "The other picks by type: " + "; ".join(parts[1:]) + ". Prices are what Amazon.ie showed "
+                                        "when we last checked. " + tail)})
+_hub_best_faq("coffee-machines", "best-coffee-machines-ireland", "What is the best coffee machine to buy in Ireland?",
+              "Pick the type first (pods for convenience, bean-to-cup for fresh coffee at a touch, a pump espresso machine "
+              "if you want to learn), then compare running costs per cup in our guides.")
+
 STOCK_MOVED = []   # (pagina, produto) que desceram por estoque nesta execucao
 if STOCK_ON:
     for _c in CATS:
@@ -3948,7 +3967,7 @@ GIFT_PAGES = [
         ("ebl-006", "A fully fitted double electric blanket with a control for each side, so two people can choose their own heat."),
         ("eht-001", "The best-rated heater in our guides: a 1,500 W ceramic heater with a digital thermostat for a bedroom or home office."),
         ("apr-003", "Levoit's compact HEPA purifier is quiet enough for a bedroom and draws little power, a thoughtful gift for an allergy sufferer."),
-        ("afr-028", "An 8-litre air fryer with a viewing window, for a family that cooks bigger batches."),
+        ("afr-028", "An 8-litre XL air fryer with ten preset programmes, for a family that cooks bigger batches."),
         ("eht-012", "An oil-filled radiator gives steady, quiet heat all evening: a practical gift for a cold room."),
      ]},
     {"slug": "christmas-gifts-under-300-ireland-2026", "cap": 300,
