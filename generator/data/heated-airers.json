@@ -45,7 +45,7 @@
    "title": "Best Heated Clothes Airers Ireland 2026 (Running Cost)",
    "desc": "Heated clothes airers on Amazon.ie for drying laundry indoors in Ireland: wattage, cost per hour at Irish rates, capacity and owner ratings.",
    "h1": "Best Heated Clothes Airers in Ireland",
-   "intro": "Irish laundry spends half the year drying indoors. A heated airer does it faster than a plain clothes horse for about 9 cent an hour, a fraction of a tumble dryer. We compared three heated airers on Amazon.ie on wattage, capacity, size and verified owner ratings — and we say plainly where a listing does not publish its wattage.",
+   "intro": "Irish laundry spends half the year drying indoors. A heated airer does it faster than a plain clothes horse, and a low-wattage one costs a fraction of a tumble dryer to run. We compared three heated airers on Amazon.ie on wattage, capacity, size and verified owner ratings — and we say plainly where a listing does not publish its wattage.",
    "faq_idx": [
     0,
     1,
@@ -77,32 +77,33 @@
       "Wattage not published on the listing",
       "Expensive"
      ],
-     "verdict": "The BLACK+DECKER 63091 holds up to 15 kg of washing on 21 metres of rail across three tiers, so a full family load fits in a small footprint, and this version comes with a cover that traps the heat to speed drying, plus wheels to move it between rooms. Owners rate it 4.1 stars, which in this category is near the top. The listing does not publish its wattage, so we do not quote a running cost. At around €174 it is the dearest airer here; the Daewoo below costs about a third as much if you have floor space for a single level."
+     "verdict": "The BLACK+DECKER 63091 holds up to 15 kg of washing on 21 metres of rail across three tiers, so a full family load fits in a small footprint, and this version comes with a cover that traps the heat to speed drying, plus wheels to move it between rooms. Owners rate it 4.1 stars, which in this category is near the top. The listing does not publish its wattage, so we do not quote a running cost. At around €174 it is the dearest airer here; the same airer without the cover, below, costs about €57 less."
     },
     {
      "id": "hta-002",
-     "asin": "B01MCXGNEF",
-     "name": "Daewoo HEA1874 Foldable Heated Clothes Airer (230W)",
-     "brand": "Daewoo",
-     "price": 58,
-     "rating": 3.9,
-     "badge": "Best Value",
+     "asin": "B07PL763M9",
+     "name": "BLACK+DECKER 3-Tier Heated Clothes Airer (63099)",
+     "brand": "BLACK+DECKER",
+     "price": 117,
+     "rating": 4.2,
+     "badge": "Best Value Three-Tier",
      "specs": {
-      "Power": "230 W",
-      "Max load": "15 kg (per title)",
-      "Size": "146 x 54 x 94 cm",
-      "Cable": "1.4 m"
+      "Type": "3-tier heated airer",
+      "Size": "140 x 73 x 68 cm",
+      "Max load": "15 kg",
+      "Drying space": "21 m",
+      "Cover": "Not included"
      },
      "pros": [
-      "Published 230 W rating",
-      "Half the price of three-tier models",
-      "Folds for storage"
+      "Same 15 kg, 21 m three-tier frame as our top pick",
+      "About €57 less than the version with a cover",
+      "4.2★ from over 1,500 owners, the best-rated airer here"
      ],
      "cons": [
-      "Short 1.4 m cable",
-      "Single level takes more floor space"
+      "Wattage not published on the listing",
+      "No cover or wheels"
      ],
-     "verdict": "Daewoo's foldable airer is the value pick and one of the few with a published wattage: 230 W, which is €0.087 an hour at €0.38/kWh, or about €0.52 for a six-hour load. Around 590 owners give it a 4.0-star average on Amazon.ie. It is a single level with wings, so it needs more floor space than a tower, and the 1.4 m cable means planning where it goes. Buy it for low-cost indoor drying; choose a three-tier airer if floor space is tight."
+     "verdict": "This is the same BLACK+DECKER three-tier airer as our top pick, 15 kg of washing on 21 metres of rail, without the cover and wheels, and at about €117 it costs roughly €57 less. More than 1,500 owners rate it 4.2 stars, the best score of any airer here. It arrives assembled and folds flat. Like the covered version, the listing does not publish its wattage, so we do not quote a running cost. Buy it if you want the tower format and can do without the cover."
     },
     {
      "id": "hta-005",
@@ -126,7 +127,7 @@
       "1,000 W: €0.380 an hour",
       "Lowest owner rating here (3.9)"
      ],
-     "verdict": "This covered dryer uses a 1,000 W PTC ceramic heater and a fan inside a cover, so it dries faster than any open airer here — but at €0.380 an hour at €0.38/kWh it costs over four times as much to run as the 230 W Daewoo. Around 120 owners give it 3.9 stars, the lowest here. Buy it only if speed matters more than running cost; for most households a low-wattage airer, ideally with a dehumidifier in the room, is the cheaper way to dry clothes."
+     "verdict": "This covered dryer uses a 1,000 W PTC ceramic heater and a fan inside a cover, so it dries faster than any open airer here — but at €0.380 an hour at €0.38/kWh it costs over four times as much to run as a typical 220–230 W airer. Around 120 owners give it 3.9 stars, the lowest here. Buy it only if speed matters more than running cost; for most households a low-wattage airer, ideally with a dehumidifier in the room, is the cheaper way to dry clothes."
     }
    ],
    "stock_note": {

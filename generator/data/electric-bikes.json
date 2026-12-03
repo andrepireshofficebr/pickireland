@@ -165,35 +165,10 @@
       "Very heavy"
      ],
      "verdict": "At 1440Wh, the battery on this Fafrees is roughly double the capacity of most other e-bikes on this list, translating into range built for a full week of commuting between charges rather than the usual few days. Components across the board are pitched at flagship level to match that battery size. All of that pushes the price into the €2,000 range, the highest here, and the bike itself is very heavy — even more so than the already-substantial ENGWE fat folders — a real factor if you need to carry it up steps or into storage regularly. Suited to riders who want to charge as rarely as possible and don't mind the weight; most commuters will find the ENGWE models cover their needs for considerably less money."
-    },
-    {
-     "id": "ebk-004",
-     "asin": "B0DWFJCJZ3",
-     "name": "ENGWE 20\"×4.0 Fat Step-Through E-Bike (7-Speed)",
-     "brand": "ENGWE",
-     "price": 1149,
-     "rating": 4.5,
-     "badge": "Best Step-Through",
-     "specs": {
-      "Frame": "Low step-through",
-      "Tyres": "20×4.0 fat",
-      "Gears": "7-speed",
-      "Fit": "Skirts, coats, easy mount"
-     },
-     "pros": [
-      "Step-through — easiest mounting",
-      "Fat tyres smooth Irish roads",
-      "7 gears for hills"
-     ],
-     "cons": [
-      "Smaller wheels feel speed bumps",
-      "Style splits opinion"
-     ],
-     "verdict": "The low step-through frame is the reason to pick this over the other ENGWE models: mounting and dismounting is far easier in a skirt, a long coat, or if bending a leg over a high crossbar is uncomfortable. Fat 20x4.0 tyres smooth out rough Irish road surfaces, and 7 gears give enough range to manage hills without a motor doing all the work. The trade-off with smaller 20-inch wheels is that they transmit speed bumps and potholes more directly than the bigger wheels on other models, and the fat-tyre, step-through look is distinctive enough that it won't suit everyone's taste. Ideal for riders who prioritise easy mounting and comfort over top-spec range or a conventional bike silhouette."
     }
    ],
    "stock_note": {
-    "text": "One of the e-bikes we recommended here ships only in 3–5 weeks on Amazon.ie, so this guide lists three until stock returns in spring. For more e-bikes in stock, see",
+    "text": "Some of the e-bikes we recommended here are out of stock or only sold by resellers on Amazon.ie, so this guide lists two until stock returns in spring. For more e-bikes in stock, see",
     "href": "best-electric-bikes-under-1000-ireland.html",
     "label": "Best electric bikes under €1,000"
    }
@@ -629,7 +604,7 @@
    "title": "Best Commuter Electric Bikes Ireland 2026",
    "desc": "The best commuter e-bikes in Ireland for daily, year-round riding: integrated lights, mudguards, racks and real range. 2026 comparison.",
    "h1": "Best Commuter Electric Bikes in Ireland",
-   "intro": "A proper commuter e-bike earns its keep every single weekday: integrated lights you never charge, mudguards that keep work clothes dry, a rack for the laptop bag, and a lock-friendly frame. We compared three commute-ready machines on the boring details that decide whether you're still riding in February — not just the spec-sheet heroes.",
+   "intro": "A proper commuter e-bike earns its keep every single weekday: integrated lights you never charge, mudguards that keep work clothes dry, a rack for the laptop bag, and a lock-friendly frame. We compared two commute-ready machines on the boring details that decide whether you're still riding in February — not just the spec-sheet heroes.",
    "faq_idx": [
     4,
     1,
@@ -685,31 +660,6 @@
    ],
    "products": [
     {
-     "id": "ebk-021",
-     "asin": "B0DWFJCJZ3",
-     "name": "ENGWE 20\"×4.0 Fat Step-Through E-Bike (7-Speed)",
-     "brand": "ENGWE",
-     "price": 1149,
-     "rating": 4.5,
-     "badge": "Best Comfort Commuter",
-     "specs": {
-      "Frame": "Low step-through",
-      "Tyres": "20×4.0 fat",
-      "Gears": "7-speed",
-      "Fit": "Skirts, coats, easy mount"
-     },
-     "pros": [
-      "Step-through — easiest mounting",
-      "Fat tyres smooth Irish roads",
-      "7 gears for hills"
-     ],
-     "cons": [
-      "Smaller wheels feel speed bumps",
-      "Style splits opinion"
-     ],
-     "verdict": "The accessibility champion: swing a leg through, not over — comfort-first fat-tyre riding."
-    },
-    {
      "id": "ebk-023",
      "asin": "B0DW8LNFT7",
      "name": "Fafrees 26\" Hailong-One E-Bike",
@@ -740,7 +690,7 @@
      "name": "Fafrees F20 Mate Electric Tricycle (873 Wh)",
      "brand": "Fafrees",
      "price": 1800,
-     "rating": 4.6,
+     "rating": 4.8,
      "badge": "Best Stability/Cargo Trike",
      "specs": {
       "Wheels": "3 — self-standing",
@@ -761,7 +711,7 @@
     }
    ],
    "stock_note": {
-    "text": "One of the e-bikes we recommended here ships only in 3–5 weeks on Amazon.ie, so this guide lists three until stock returns in spring. For more e-bikes in stock, see",
+    "text": "Some of the e-bikes we recommended here are out of stock or only sold by resellers on Amazon.ie, so this guide lists two until stock returns in spring. For more e-bikes in stock, see",
     "href": "best-electric-bikes-ireland.html",
     "label": "Best electric bikes in Ireland"
    }

@@ -717,6 +717,58 @@ quickly they warm a room and in what they are good for.
            + lead + html_ + json.dumps(faqs, ensure_ascii=False))
     return {"lead": lead, "html": html_, "faqs": faqs, "links": links, "hash": hsh}
 
+# ---------------------------------------------------------------- comparacoes "X vs Y" (02/12/2026)
+# Escolhidas pelo GA4 (paginas com mais sessoes/eventos em nov/2026: cadeiras ergonomicas,
+# aquecedores, desumidificadores). Precos, notas, specs e custo/hora vem SEMPRE dos cards
+# (mesmo id) no momento do build; o texto fixo abaixo nao cita preco nem nota.
+VS_PAGES = [
+    {"cat": "home-office", "slug": "sihoo-m18-vs-sihoo-m57-ireland", "a": "ofc-003", "b": "ofc-026",
+     "guide": "best-ergonomic-office-chairs-ireland",
+     "title": "SIHOO M18 vs M57: Which Ergonomic Chair? (Ireland 2026)",
+     "h1": "SIHOO M18 vs SIHOO M57: which ergonomic chair should you buy?",
+     "crumb": "SIHOO M18 vs M57",
+     "desc": "SIHOO M18 vs SIHOO M57 for Irish home offices: arms, lumbar, recline, load rating, owner ratings and Amazon.ie prices side by side.",
+     "lead": "Both are mesh chairs from SIHOO, sold by SIHOO on Amazon.ie, rated for 150 kg and holding the same owner rating. The difference is in the arms: the M57 has 3D adjustable armrests and a stated 90° to 126° recline, while the M18 has 2D arms and adds an adjustable headrest.",
+     "pick_a": ["You want an adjustable headrest", "You want the lower price of the two", "2D arms (up/down) are enough for your desk"],
+     "pick_b": ["You want armrests that also move in and out or pivot (3D)", "You want a stated recline range (90° to 126°)", "You want lumbar support that adjusts in height as well as depth"],
+     "faqs": [
+        ("Is the SIHOO M57 better than the M18?", "Not across the board. The M57 has more adjustable arms and lumbar support that moves in height and depth; the M18 has an adjustable headrest. Both are rated for 150 kg and owners rate them the same on Amazon.ie, so choose by the adjustment you will actually use."),
+        ("Which SIHOO chair is better for a small home office?", "Neither is small, so measure the space. If the chair goes under a desk with low arms, the M57's 3D arms are easier to move out of the way; if you lean back and want head support, the M18's headrest is the feature to have."),
+        ("Who sells these chairs on Amazon.ie?", "When we last checked, both were sold by SIHOO's own store on Amazon.ie. Delivery dates and returns terms are shown on each product page for your Eircode."),
+     ]},
+    {"cat": "dehumidifiers", "slug": "meaco-arete-one-10l-vs-pro-breeze-20l-ireland", "a": "deh-001", "b": "deh-002",
+     "guide": "best-dehumidifiers-ireland",
+     "title": "Meaco Arete One 10L vs Pro Breeze 20L: Which? (Ireland)",
+     "h1": "Meaco Arete One 10L vs Pro Breeze 20L OmniDry: which dehumidifier?",
+     "crumb": "Meaco Arete One 10L vs Pro Breeze 20L",
+     "desc": "Meaco Arete One 10L vs Pro Breeze 20L OmniDry for Irish homes: extraction, noise, HEPA filter, running cost per hour at Irish rates and prices.",
+     "lead": "These are the top two dehumidifiers in our guides and they solve different problems. The Meaco Arete One 10L is the quieter machine, rated at 151 W, with an H13 HEPA filter built in; the Pro Breeze 20L OmniDry removes twice as much water a day and has a drain hose for continuous running, but no HEPA filter.",
+     "pick_a": ["It will run in a bedroom or living room and noise matters", "You also want air cleaning (H13 HEPA) for dust, pollen or spores", "The damp is in one or two rooms rather than the whole house"],
+     "pick_b": ["The whole house is damp, or you dry laundry indoors every week", "You want to run it continuously into a drain", "Extraction per day matters more than a HEPA filter"],
+     "faqs": [
+        ("Is 10 litres a day enough for an Irish house?", "For one or two damp rooms, usually yes. For a whole house, persistent condensation or drying a family's washing indoors, a 20-litre machine such as the Pro Breeze clears the air faster."),
+        ("Which costs less to run?", "The Meaco is rated at 151 W, and its running cost per hour at Irish rates is in the table above. The rated power of the Pro Breeze is not in the specifications we hold, so we do not estimate its cost; check the wattage on its Amazon.ie page and multiply by your unit rate."),
+        ("Do both work in a cold room?", "Both are compressor dehumidifiers, which lose output in cold, unheated rooms (below about 15°C). In a cold garage or shed, a desiccant model suits better."),
+     ]},
+    {"cat": "electric-heaters", "slug": "dreo-1500w-vs-russell-hobbs-tower-heater-ireland", "a": "eht-001", "b": "eht-004",
+     "guide": "best-electric-heaters-ireland",
+     "title": "Dreo 1500W vs Russell Hobbs Tower Heater (Ireland 2026)",
+     "h1": "Dreo 1500W ceramic heater vs Russell Hobbs 1500W tower heater",
+     "crumb": "Dreo 1500W vs Russell Hobbs tower",
+     "desc": "Dreo 1500W ceramic heater vs Russell Hobbs 1500W oscillating tower: thermostat, oscillation, safety, running cost per hour in Ireland and prices.",
+     "lead": "Both are 1,500 W portable electric heaters, so at full power they cost exactly the same per hour on Irish electricity. The Dreo is a ceramic heater with an accurate digital thermostat and tip-over and overheat protection; the Russell Hobbs is an oscillating tower that spreads warm air across a room and has tip-over protection.",
+     "pick_a": ["You want a digital thermostat that holds a set temperature", "It is for a bedroom or home office where quiet matters", "You want overheat as well as tip-over protection listed"],
+     "pick_b": ["You want warm air swept across a wider room (oscillation)", "You prefer a tall tower that sits on the floor", "You want the lower price of the two"],
+     "faqs": [
+        ("Which costs less to run, the Dreo or the Russell Hobbs?", "Neither: both are rated at 1,500 W, so at full power each costs the same per hour at Irish electricity prices (shown in the table above). A thermostat that cycles the heater off once the room is warm is what lowers the real bill."),
+        ("Is a 1,500 W heater enough for a bedroom?", "For a typical Irish bedroom, yes. For a large or draughty living room, look at a 2 kW oil-filled radiator or panel heater in our heater guides."),
+        ("Are these heaters safe to leave on?", "Both have tip-over protection, and the Dreo also lists overheat protection. No portable heater should be left running unattended or overnight near bedding or curtains."),
+     ]},
+]
+VS_BY_GUIDE = {}
+for _v in VS_PAGES:
+    VS_BY_GUIDE.setdefault((_v["cat"], _v["guide"]), []).append(_v)
+
 HEATER_TOPICS = [
     {"slug": "oil-filled-radiator-vs-panel-heater-vs-fan-heater-ireland", "kind": "types",
      "title": "Oil vs Panel vs Fan Heater: Cheapest to Run in Ireland?",
@@ -2043,6 +2095,15 @@ BF_CATS = {
 }
 BF_START, BF_END = datetime.date(2026, 11, 18), datetime.date(2026, 12, 1)
 BF_WINDOW = BF_START <= datetime.date.today() <= BF_END
+# aviso de Natal no topo das guias e nos hubs (29/11/2026): de 02/12 a 24/12, depois da BF_WINDOW.
+# Mesmas paginas de GIFT_PAGES (slugs repetidos aqui porque GIFT_PAGES e definido mais abaixo).
+# Sem promessa de prazo de entrega. Fora do hash de page_dates (navegacao temporaria).
+XMAS_START, XMAS_END = datetime.date(2026, 12, 2), datetime.date(2026, 12, 24)
+XMAS_WINDOW = XMAS_START <= datetime.date.today() <= XMAS_END
+XMAS_LINKS = [("christmas-gifts-under-50-ireland-2026", 50), ("christmas-gifts-under-100-ireland-2026", 100),
+              ("christmas-gifts-under-300-ireland-2026", 300)]
+def xmas_links_html(prefix):
+    return " · ".join(f'<a href="{prefix}{sl}.html"><strong>under €{cap}</strong></a>' for sl, cap in XMAS_LINKS)
 BF_SLUG = "black-friday-ireland-2026.html"  # tambem definido mais abaixo (mesmo valor); usado no aviso das guias
 def bf_cat_slug(ck):
     return f"black-friday-{ck}-ireland-2026"
@@ -2109,6 +2170,22 @@ def _hub_best_faq(ck, slug, q, tail):
 _hub_best_faq("coffee-machines", "best-coffee-machines-ireland", "What is the best coffee machine to buy in Ireland?",
               "Pick the type first (pods for convenience, bean-to-cup for fresh coffee at a touch, a pump espresso machine "
               "if you want to learn), then compare running costs per cup in our guides.")
+# 28/11/2026: GSC "best espresso machine" (pos 9,5) e "best espresso machine for home" (pos 7,3) caem no hub de
+# cafeteiras. Resposta direta calculada do guia de espresso (so produtos em estoque; preco do mesmo build).
+def _hub_espresso_faq():
+    c = CATS_BY_SLUG.get("coffee-machines")
+    pg = next((x for x in (c or {}).get("pages", []) if x["slug"] == "best-espresso-machines-beginners-ireland"), None)
+    if not pg:
+        return
+    ps = [p for p in pg["products"] if not stock_state(p)][:4]
+    if len(ps) < 3:
+        return
+    parts = [f"{p['name']} ({p.get('badge', '').lower()}, about \u20ac{product_price(p)})" for p in ps]
+    c["faqs"].append({"q": "What is the best espresso machine for home use in Ireland?",
+                      "a": (f"For most homes, our top espresso pick is the {parts[0]}. Also worth a look: " + "; ".join(parts[1:]) +
+                            ". Prices are what Amazon.ie showed when we last checked. A pump espresso machine with a steam wand "
+                            "teaches you to make café drinks; if you want espresso at one touch, a pod or bean-to-cup machine is easier.")})
+_hub_espresso_faq()
 
 STOCK_MOVED = []   # (pagina, produto) que desceram por estoque nesta execucao
 if STOCK_ON:
@@ -2526,9 +2603,20 @@ for cat in CATS:
             _ck = cat["category"]
             _bfh, _bfl = ((f"{bf_cat_slug(_ck)}.html", f"Black Friday {BF_CATS[_ck][0]}: our in-stock shortlist")
                           if _ck in BF_CATS else (f"../{BF_SLUG}", "Black Friday 2026: our in-stock picks"))
-            bf_html = (f'<div class="guide-note bf-note"><p><strong>Black Friday 2026</strong> is on Friday 27 November, and Cyber Monday on 30 November. '
+            _td = datetime.date.today()
+            # 28/11/2026: o aviso acompanha a data (o workflow reconstroi o site todo dia)
+            _bfw = ("<strong>Black Friday 2026</strong> is on Friday 27 November, and Cyber Monday on 30 November. " if _td < datetime.date(2026, 11, 27) else
+                    "<strong>Black Friday 2026</strong> is today, Friday 27 November, and Cyber Monday is on 30 November. " if _td == datetime.date(2026, 11, 27) else
+                    "<strong>Black Friday 2026</strong> was on 27 November; <strong>Cyber Monday</strong> is on 30 November. " if _td < datetime.date(2026, 11, 30) else
+                    "<strong>Cyber Monday 2026</strong> is today, 30 November. " if _td == datetime.date(2026, 11, 30) else
+                    "<strong>Cyber Monday 2026</strong> was on 30 November. ")
+            bf_html = (f'<div class="guide-note bf-note"><p>{_bfw}'
                        f'Amazon.ie prices change often during the sale, so every button below opens the product with its current price. '
                        f'<a href="{_bfh}"><strong>{esc(_bfl)}</strong> {ARROW}</a></p></div>')
+        elif XMAS_WINDOW and page["products"]:
+            bf_html = ('<div class="guide-note bf-note"><p><strong>Christmas 2026:</strong> '
+                       'our gift guides pick in-stock products from all our buying guides, by budget: '
+                       f'{xmas_links_html("../")}. Amazon.ie shows the delivery date for your address before you order.</p></div>')
         else:
             bf_html = ""
         # Buying guide: prefere o unico da pagina; cai pro da categoria se ainda nao escrito
@@ -2544,6 +2632,8 @@ for cat in CATS:
         # {related}, mesma licao de 29/08: vazio nas outras categorias, sem mudar o HTML delas.
         heat_rel = ("".join(f'<a href="{t["slug"]}.html">{esc(t["hub_text"])} {ARROW}</a>' for t in HEATER_TOPICS)
                     if cat["category"] == "electric-heaters" else "")
+        heat_rel += "".join(f'<a href="{v["slug"]}.html">Compare: {esc(v["crumb"])} {ARROW}</a>'
+                            for v in VS_BY_GUIDE.get((cat["category"], page["slug"]), []))
         body = f"""
 <nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">{esc(cat['name'])}</a> › {esc(page['h1'])}</nav>
 <h1>{esc(page['h1'])}</h1>
@@ -2584,11 +2674,17 @@ for cat in CATS:
     hub_ref = ('<div class="related"><h2>Running costs, in one table</h2>'
                f'<a href="{_hr["slug"]}.html">{esc(_hr["h1"])} {ARROW}</a>'
                f'{hub_art}{hub_heat}</div>') if _hr else ""
+    _hvs = "".join(f'<a href="{v["slug"]}.html">{esc(v["crumb"])} {ARROW}</a>' for v in VS_PAGES if v["cat"] == cat["category"])
+    hub_ref += (f'<div class="related"><h2>Head-to-head comparisons</h2>{_hvs}</div>') if _hvs else ""
     _hl = LAW_ARTICLES.get(cat["category"])
     hub_law = ('<div class="related"><h2>The law, in plain English</h2>'
                f'<a href="{_hl["slug"]}.html">{esc(_hl["hub_text"])} {ARROW}</a></div>') if _hl else ""
     hub_bf = (f'<div class="related"><h2>Black Friday 2026</h2><a href="{bf_cat_slug(cat["category"])}.html">Black Friday {esc(BF_CATS[cat["category"]][0])}: our in-stock picks {ARROW}</a></div>'
               if (BF_WINDOW and cat["category"] in BF_CATS) else "")
+    if XMAS_WINDOW and not hub_bf:
+        hub_bf = (f'<div class="related"><h2>Christmas gifts 2026</h2>'
+                  + "".join(f'<a href="../{sl}.html">Christmas gifts under €{cap} {ARROW}</a>' for sl, cap in XMAS_LINKS)
+                  + '</div>')
     body = f"""
 <nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a> › {esc(cat['name'])}</nav>
 <h1>Best {esc(cat['name'])} in Ireland — All Guides</h1>
@@ -3944,13 +4040,13 @@ GIFT_PAGES = [
      "desc": "Practical Christmas gifts under €50 from Amazon.ie, picked from our Irish buying guides: warm, useful and in stock.",
      "intro": "The best cheap gifts are the ones that get used every day of an Irish winter. Everything here comes from one of our buying guides, was in stock on Amazon.ie when we last checked, and costs under €50.",
      "items": [
-        ("ebl-001", "A double underblanket that warms the bed before you get in, for a lot less than heating the bedroom. A safe bet for anyone who complains about the cold."),
+        ("ebl-005", "A double underblanket for under €30 that warms the bed before you get in, for a lot less than heating the bedroom."),
         ("ebl-007", "A heated fleece throw for the sofa: the person who always has a blanket over their knees will use this every evening."),
         ("cfm-031", "A pod machine for under €50, and the Tassimo range covers hot chocolate and tea as well as coffee."),
         ("eht-004", "A 1.5 kW tower heater that oscillates to spread warmth across a room, with tip-over protection. Handy for a cold bedroom or a spare room that never quite heats up."),
         ("eht-025", "A small 2,000 W fan heater that warms a cold box room or home office quickly. A practical present for someone working from a chilly spare room."),
         ("apr-010", "A quiet H13 HEPA purifier for a bedroom, useful for anyone with dust or pet allergies."),
-        ("deh-007", "A compact dehumidifier for a damp bedroom or wardrobe, the kind of gift that solves a problem people put up with for years."),
+        ("afr-010", "Chefman's 2-litre digital mini air fryer fits a studio flat or a student kitchen: a useful first air fryer for someone cooking for one."),
         ("ofc-019", "A monitor arm that frees up desk space and lifts the screen to eye level. Cheap and noticed every working day."),
         ("cfm-015", "A 1.5-litre digital filter coffee machine for a house that drinks coffee by the pot rather than by the pod, with no capsules to keep buying."),
      ]},
@@ -3963,11 +4059,11 @@ GIFT_PAGES = [
         ("afr-002", "Ninja's 4.7-litre single-drawer air fryer is one of the best-rated in our guides and a gift that gets used several times a week."),
         ("cfm-003", "Nespresso's Vertuo Pop makes a mug or an espresso from a barcoded pod with one button. Easy for anyone, and it looks good on a counter."),
         ("cfm-033", "A Dolce Gusto pod machine that also does hot chocolate, tea and iced drinks, so it suits households where not everyone drinks coffee."),
-        ("afr-004", "COSORI's 4.7-litre air fryer has nine one-touch functions and a 4.7-star rating from more than 34,000 owners, enough for a couple or a small family."),
+        ("afr-008", "Philips' 1000 Series dual-basket fryer cooks in two 3.5-litre baskets that can finish together, or in one 7.1-litre basket for a big batch. Enough for a family."),
         ("ebl-006", "A fully fitted double electric blanket with a control for each side, so two people can choose their own heat."),
         ("eht-001", "The best-rated heater in our guides: a 1,500 W ceramic heater with a digital thermostat for a bedroom or home office."),
         ("apr-003", "Levoit's compact HEPA purifier is quiet enough for a bedroom and draws little power, a thoughtful gift for an allergy sufferer."),
-        ("afr-028", "An 8-litre XL air fryer with ten preset programmes, for a family that cooks bigger batches."),
+        ("ebl-003", "A double electric blanket with separate left and right zones and nine heat settings each, so two people can set their own heat."),
         ("eht-012", "An oil-filled radiator gives steady, quiet heat all evening: a practical gift for a cold room."),
      ]},
     {"slug": "christmas-gifts-under-300-ireland-2026", "cap": 300,
@@ -4060,6 +4156,94 @@ def gift_page(cfg):
 
 for _g in GIFT_PAGES:
     gift_page(_g)
+
+# ---------------------------------------------------------------- paginas "X vs Y" (02/12/2026)
+def vs_page(cfg):
+    cat = CATS_BY_SLUG[cfg["cat"]]
+    ck = cat["category"]
+    pa = next((p for pg in cat["pages"] for p in pg["products"] if p["id"] == cfg["a"]), None)
+    pb = next((p for pg in cat["pages"] for p in pg["products"] if p["id"] == cfg["b"]), None)
+    guide_pg = next(pg for pg in cat["pages"] if pg["slug"] == cfg["guide"])
+    gl = f'<a href="{guide_pg["slug"]}.html">{esc(guide_pg["h1"])}</a>'
+    if not pa or not pb or stock_state(pa) or stock_state(pb):
+        # produto saiu do guia: a URL continua no ar (nunca apagar URL), com aviso honesto
+        print(f"  [vs] {cfg['slug']}: produto fora do guia — pagina com aviso")
+        inner = (f'<div class="guide-note"><p>One of the two products compared here is no longer in stock on Amazon.ie, '
+                 f'so we have taken this comparison down until it is. Our current picks are in {gl}.</p></div>')
+        hashsrc = ["unavailable", cfg["a"], cfg["b"]]
+        faqs = []
+    else:
+        def cell(p, k):
+            return esc(p["specs"].get(k, "—"))
+        keys = list(dict.fromkeys(list(pa["specs"].keys()) + list(pb["specs"].keys())))
+        rows = (f'<tr><th scope="row">Price when we last checked</th><td>€{product_price(pa)}</td><td>€{product_price(pb)}</td></tr>'
+                f'<tr><th scope="row">Owner rating (Amazon.ie)</th><td>{pa["rating"]}/5</td><td>{pb["rating"]}/5</td></tr>')
+        rca, rcb = running_cost_line(pa["specs"], ck), running_cost_line(pb["specs"], ck)
+        if rca or rcb:
+            rows += f'<tr><th scope="row">Running cost at full power</th><td>{esc(rca or "—")}</td><td>{esc(rcb or "—")}</td></tr>'
+        rows += "".join(f'<tr><th scope="row">{esc(k)}</th><td>{cell(pa, k)}</td><td>{cell(pb, k)}</td></tr>' for k in keys)
+        rows += (f'<tr><th scope="row">Our badge</th><td>{esc(pa["badge"])}</td><td>{esc(pb["badge"])}</td></tr>')
+        table = (f'<div class="tbl-scroll"><table class="cmp"><thead><tr><th scope="col"></th>'
+                 f'<th scope="col">{esc(pa["name"])}</th><th scope="col">{esc(pb["name"])}</th></tr></thead><tbody>{rows}</tbody></table></div>')
+        pd = product_price(pb) - product_price(pa)
+        cheaper = (f'the {esc(pa["name"])} costs €{abs(pd)} less' if pd > 0 else
+                   f'the {esc(pb["name"])} costs €{abs(pd)} less' if pd < 0 else 'both cost the same')
+        qa = (f'<div class="quick-answer"><p><strong>Quick answer:</strong> {esc(cfg["lead"])} '
+              f'When we last checked on Amazon.ie, {cheaper} (€{product_price(pa)} vs €{product_price(pb)}).</p></div>')
+        def side(p, picks):
+            url, has_aff = product_url(p)
+            rel = "sponsored noopener" if has_aff else "nofollow noopener"
+            pros = "".join(f"<li>{esc(x)}</li>" for x in p["pros"])
+            cons = "".join(f"<li>{esc(x)}</li>" for x in p["cons"])
+            why = "".join(f"<li>{esc(x)}</li>" for x in picks)
+            return (f'<div class="insight" style="margin:18px 0"><h3 style="margin:0 0 8px">Choose the {esc(p["name"])} if…</h3><ul>{why}</ul>'
+                    f'<p style="margin:10px 0 4px"><strong>Pros</strong></p><ul>{pros}</ul><p style="margin:10px 0 4px"><strong>Cons</strong></p><ul>{cons}</ul>'
+                    f'<p style="margin:10px 0"><small>€{product_price(p)} when we last checked · {p["rating"]}/5 owner rating</small></p>'
+                    f'<a class="btn" href="{esc(url)}" target="_blank" rel="{rel}">Check today\'s price on Amazon.ie {ARROW}</a></div>')
+        inner = (qa + "<h2>Side by side</h2>" + table + "<h2>Which one should you buy?</h2>"
+                 + side(pa, cfg["pick_a"]) + side(pb, cfg["pick_b"])
+                 + f'<p>Both are in our guide {gl}, compared against the other picks on specifications, owner ratings and Irish running costs.</p>')
+        hashsrc = [pa["name"], product_price(pa), pa["rating"], pa["specs"], pa["pros"], pa["cons"],
+                   pb["name"], product_price(pb), pb["rating"], pb["specs"], pb["pros"], pb["cons"]]
+        faqs = cfg["faqs"]
+    faq_block = "".join(f"<h3 style='margin-top:22px'>{esc(q)}</h3><p>{esc(a)}</p>" for q, a in faqs)
+    key = f"{ck}/{cfg['slug']}"
+    pub, mod = page_dates(key, [cfg["title"], cfg["h1"], cfg["desc"], cfg["lead"], json.dumps(cfg["pick_a"] + cfg["pick_b"], ensure_ascii=False),
+                                json.dumps(hashsrc, ensure_ascii=False), json.dumps(faqs, ensure_ascii=False)])
+    others = "".join(f'<a href="{v["slug"]}.html">{esc(v["crumb"])} {ARROW}</a>' for v in VS_PAGES
+                     if v["cat"] == ck and v["slug"] != cfg["slug"])
+    canonical = f"{DOMAIN}/{ck}/{cfg['slug']}.html"
+    body = f"""
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">{esc(cat['name'])}</a> › {esc(cfg['crumb'])}</nav>
+<h1>{esc(cfg['h1'])}</h1>
+<div class="updated"><span>By <a href="../about.html" rel="author">{esc(AUTHOR['name'])}</a></span><span class="dot"></span><span>Updated <time datetime="{mod}">{datetime.date.fromisoformat(mod).strftime('%d %B %Y')}</time></span><span class="dot"></span><a href="../affiliate-disclosure.html">How we make money</a></div>
+{inner}
+{('<h2 style="margin-top:34px">Common questions</h2>' + faq_block) if faqs else ''}
+<div class="related"><h2>Keep comparing</h2><a href="{guide_pg['slug']}.html">{esc(guide_pg['h1'])} {ARROW}</a>{others}<a href="index.html">All {esc(cat['name'].lower())} guides {ARROW}</a></div>
+{cross_links_html(ck, CATS_BY_SLUG)}
+<p class="notice">{SITE_NAME} is reader-supported. When you buy through links on our site, we may earn an affiliate commission at no extra cost to you. Prices are the ones we last checked on Amazon.ie and change often; each button opens the product with today's price. Running costs are calculated from the rated power at €{KWH_RATE:.2f}/kWh and are indicative, not measured.</p>
+"""
+    page_ld = {"@context": "https://schema.org", "@type": "WebPage", "@id": canonical, "url": canonical,
+               "name": cfg["title"], "description": cfg["desc"], "inLanguage": "en-IE",
+               "datePublished": pub, "dateModified": mod,
+               "isPartOf": {"@type": "WebSite", "name": SITE_NAME, "url": DOMAIN + "/"}}
+    crumb = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": DOMAIN + "/"},
+        {"@type": "ListItem", "position": 2, "name": cat["name"], "item": f"{DOMAIN}/{ck}/"},
+        {"@type": "ListItem", "position": 3, "name": cfg["crumb"], "item": canonical}]}
+    lds = [page_ld, crumb]
+    if faqs:
+        lds.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs]})
+    jsonld = "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in lds)
+    with open(os.path.join(OUT, ck, cfg["slug"] + ".html"), "w", encoding="utf-8") as f:
+        f.write(page_shell(cfg["title"], cfg["desc"], canonical, body, depth=1, jsonld=jsonld, og_image=cat_og_image(ck)))
+    all_pages.append(f"{ck}/{cfg['slug']}.html")
+    print(f"  [vs] {canonical}")
+
+for _vs in VS_PAGES:
+    vs_page(_vs)
+
 
 # ---------------------------------------------------------------- homepage
 GIFT_HOME_LINKS = ("".join(f'<a href="{g["slug"]}.html"><span style="display:flex;align-items:center;gap:10px"><b>Christmas:</b>&nbsp;gifts under €{g["cap"]}</span> {ARROW}</a>'

@@ -71,36 +71,36 @@
       "products": [
         {
           "id": "cfm-004",
-          "asin": "B00400OMU0",
-          "name": "De'Longhi Magnifica S (ECAM22.110.B)",
-          "brand": "De'Longhi",
-          "price": 314,
-          "rating": 4.4,
-          "badge": "Best Bean-to-Cup Value",
+          "asin": "B0CDCLC3KJ",
+          "name": "Philips 3300 Series LatteGo Bean-to-Cup (EP3347/90)",
+          "brand": "Philips",
+          "price": 419,
+          "rating": 4.2,
+          "badge": "Best Bean-to-Cup",
           "specs": {
             "Type": "Bean-to-cup",
-            "Grinder": "13 settings",
-            "Milk": "Manual steam wand",
+            "Milk": "LatteGo, fully automatic",
+            "Drinks": "6 hot and iced",
             "Water tank": "1.8 L",
-            "Pressure": "15 bar"
+            "Display": "Touch"
           },
           "pros": [
-            "The proven Magnifica S platform, rated by tens of thousands of owners",
-            "13 grind settings and two cups at once",
-            "Also takes pre-ground coffee (handy for decaf)"
+            "LatteGo froths milk automatically: two parts, no tubes",
+            "Hot and iced coffees from a touch display",
+            "AquaClean filter cuts descaling (up to 5,000 cups, per Philips)"
           ],
           "cons": [
-            "Simple buttons, no display menu",
-            "You froth milk yourself with the steam wand"
+            "Owner rating 4.2★ from about 230 ratings",
+            "Costs more than any pod or manual machine here"
           ],
-          "verdict": "The Magnifica S is the bean-to-cup machine De'Longhi has sold across Europe for years, which keeps spare parts, descaling kits and repair know-how easy to find. Its grinder has 13 settings, it can brew two cups at once and it also takes pre-ground coffee, and owners rate it 4.4 stars across tens of thousands of reviews. Controls are simple buttons rather than a screen, and milk drinks rely on the manual steam wand. At about €314 it is the cheapest bean-to-cup machine in our coffee guides and the easiest way into fresh-bean coffee every morning."
+          "verdict": "The bean-to-cup pick: Philips' 3300 grinds fresh beans for every cup and its LatteGo jug froths the milk itself, so a cappuccino or latte is one touch, cleaned in two parts with no tubes. It makes six hot and iced drinks from a touch display, and an AquaClean filter means far less descaling. At about €419, sold and shipped by Amazon.ie, it is the most expensive machine on this page, so it suits households that drink several milk coffees a day."
         },
         {
           "id": "cfm-002",
           "asin": "B0DKPH19SD",
           "name": "Krups Virtuoso+ Pump Espresso Machine (15 Bar)",
           "brand": "Krups",
-          "price": 190,
+          "price": 142,
           "rating": 4.4,
           "badge": "Best Manual Entry",
           "specs": {
@@ -188,7 +188,7 @@
             "Grinder": "Built-in, 250 g hopper"
           },
           "pros": [
-            "€144 less than our top pick",
+            "€249 less than our top pick",
             "15 bar pressure",
             "1080 W power"
           ],
@@ -196,7 +196,7 @@
             "Lowest owner rating of the picks here at 3.6★",
             "3.6★ owner rating is only average for this price bracket"
           ],
-          "verdict": "Ariete's retro-styled Moderna brings 15-bar pump pressure into a similar price bracket as the Nespresso Vertuo, positioning it as a manual-espresso alternative for buyers who like the styling. Its 3.6-star owner rating is the lowest of any machine on this page, which is worth weighing honestly against the €170 asking price — it's a noticeably softer score than the Krups Virtuoso+ or the Magnifica S achieve. Buying via Amazon.ie still gives full standard returns cover, and it hasn't built up the multi-year track record that De'Longhi's proven platforms have, with owners reporting inconsistent seller support. Only worth considering if the retro design is a genuine priority; buyers focused purely on reliability and score should choose the Krups Virtuoso+ at a lower price instead."
+          "verdict": "Ariete's retro-styled Moderna brings 15-bar pump pressure into a similar price bracket as the Nespresso Vertuo, positioning it as a manual-espresso alternative for buyers who like the styling. Its 3.6-star owner rating is the lowest of any machine on this page, which is worth weighing honestly against the €170 asking price — it's a noticeably softer score than the Krups Virtuoso+ or the Philips 3300 achieve. Buying via Amazon.ie still gives full standard returns cover, and it hasn't built up the multi-year track record that De'Longhi's proven platforms have, with owners reporting inconsistent seller support. Only worth considering if the retro design is a genuine priority; buyers focused purely on reliability and score should choose the Krups Virtuoso+ at a lower price instead."
         }
       ],
       "guide": [
@@ -253,7 +253,7 @@
       "title": "Best Bean-to-Cup Coffee Machines Ireland 2026 — Automatics",
       "desc": "Bean-to-cup machines compared for Irish homes: DeLonghi vs Philips vs Jura, milk systems, running costs and reliability. Compared for 2026.",
       "h1": "Best Bean-to-Cup Coffee Machines in Ireland",
-      "intro": "Bean-to-cup is the Irish household sweet spot: café-adjacent coffee from fresh beans, no barista cosplay at 7am, running costs ~20c per cup below pods. The tier ladder runs from about €314 to €485, mostly buying milk automation, quietness and longevity. We compared grind quality, milk systems and the cleaning reality nobody mentions across every price point.",
+      "intro": "Bean-to-cup is the Irish household sweet spot: café-adjacent coffee from fresh beans, no barista cosplay at 7am, running costs ~20c per cup below pods. The tier ladder runs from about €419 to €464, mostly buying milk automation, quietness and longevity. We compared grind quality, milk systems and the cleaning reality nobody mentions across every price point.",
       "faq_idx": [
         0,
         7,
@@ -261,11 +261,37 @@
       ],
       "products": [
         {
+          "id": "cfm-010",
+          "asin": "B0CDCLC3KJ",
+          "name": "Philips 3300 Series LatteGo Bean-to-Cup (EP3347/90)",
+          "brand": "Philips",
+          "price": 419,
+          "rating": 4.2,
+          "badge": "Best Overall Automatic",
+          "specs": {
+            "Type": "Bean-to-cup",
+            "Milk": "LatteGo, fully automatic",
+            "Drinks": "6 hot and iced",
+            "Water tank": "1.8 L",
+            "Display": "Touch"
+          },
+          "pros": [
+            "LatteGo froths milk automatically: two parts, no tubes",
+            "Hot and iced coffees from a touch display",
+            "AquaClean filter cuts descaling (up to 5,000 cups, per Philips)"
+          ],
+          "cons": [
+            "Owner rating 4.2★ from about 230 ratings, fewer than the Magnifica S",
+            "A bigger outlay than a pod or manual machine"
+          ],
+          "verdict": "The pick for most homes and especially for milk drinkers: Philips' LatteGo jug froths the milk itself, so a cappuccino or latte is one touch, and it cleans in two parts with no tubes. The 3300 makes six hot and iced drinks from a touch display, lets you set strength, length and froth level, and an AquaClean filter means far less descaling. At about €419 it is the cheapest automatic on this page, sold and shipped by Amazon.ie, though it has far fewer owner reviews than the Magnifica S."
+        },
+        {
           "id": "cfm-006",
           "asin": "B079QZQ5KG",
           "name": "Krups Arabica EA8110 Bean-to-Cup",
           "brand": "Krups",
-          "price": 399,
+          "price": 429,
           "rating": 4.3,
           "badge": "Most Compact Bean-to-Cup",
           "specs": {
@@ -282,18 +308,18 @@
           ],
           "cons": [
             "Only 3 grind settings vs 13 on the Magnifica S",
-            "Costs more than the Magnifica S"
+            "Sold by a third-party seller at about €429"
           ],
-          "verdict": "Krups' Arabica grinds fresh beans for every cup through a 15-bar pump and is 38 cm wide, which is its reason to be here: it fits where the other machines on this page may not. At about €399 when we last checked it costs more than the Magnifica S and has only three grind settings against the Magnifica S's thirteen, so buy it for the footprint; otherwise the Magnifica S costs less."
+          "verdict": "Krups' Arabica grinds fresh beans for every cup through a 15-bar pump and is 38 cm wide, which is its reason to be here: it fits where the other machines on this page may not. At about €429 when we last checked it sits between the Philips 3300 and the Magnifica S on price, but it has only three grind settings against the Magnifica S's thirteen and no automatic milk, so buy it for the footprint."
         },
         {
           "id": "cfm-007",
-          "asin": "B00400OMU0",
-          "name": "De'Longhi Magnifica S (ECAM22.110.B)",
+          "asin": "B00400OMUK",
+          "name": "De'Longhi Magnifica S (ECAM22.110.SB, silver)",
           "brand": "De'Longhi",
-          "price": 314,
+          "price": 464,
           "rating": 4.4,
-          "badge": "Best Value Bean-to-Cup",
+          "badge": "Most Proven Platform",
           "specs": {
             "Type": "Bean-to-cup",
             "Grinder": "13 settings",
@@ -302,67 +328,15 @@
             "Pressure": "15 bar"
           },
           "pros": [
-            "The proven Magnifica S platform, rated by tens of thousands of owners",
+            "The long-running Magnifica S platform, with parts and descaling kits easy to find",
             "13 grind settings and two cups at once",
-            "Cheapest machine on this page"
+            "Also takes pre-ground coffee (handy for decaf)"
           ],
           "cons": [
-            "Simple buttons, no display menu",
+            "Dearest machine on this page at around €464, from a third-party seller",
             "You froth milk yourself with the steam wand"
           ],
-          "verdict": "Europe's bestselling automatic for a reason: 13 grind settings, two cups at once and a 4.4-star rating across tens of thousands of owners. At about €314 it is also the cheapest machine on this page; milk is frothed by hand with the steam wand."
-        },
-        {
-          "id": "cfm-010",
-          "asin": "B09NH4RQ9S",
-          "name": "Philips 5400 Series LatteGo Bean-to-Cup (EP5446/70)",
-          "brand": "Philips",
-          "price": 419,
-          "rating": 4.4,
-          "badge": "Best Flagship",
-          "specs": {
-            "Type": "Bean-to-cup",
-            "Milk": "LatteGo, fully automatic",
-            "Drinks": "12 one-touch",
-            "Grinder": "Ceramic, 12 steps",
-            "Display": "Touch"
-          },
-          "pros": [
-            "12 one-touch coffees incl. milk drinks",
-            "LatteGo milk system: two parts, no tubes",
-            "Ceramic grinder with 12 settings"
-          ],
-          "cons": [
-            "Dearest machine on this page at around €419",
-            "Owner rating 4.4★, level with the Magnifica S"
-          ],
-          "verdict": "The automatic flagship: twelve drinks at a touch, and a milk system that rinses clean in seconds."
-        },
-        {
-          "id": "cfm-030",
-          "asin": "B0FBRSF4JC",
-          "name": "De'Longhi Magnifica Evo Next (ECAM312.80.TB)",
-          "brand": "De'Longhi",
-          "price": 484,
-          "rating": 4.3,
-          "badge": "Best De'Longhi Milk Automatic",
-          "specs": {
-            "Type": "Bean-to-cup",
-            "Drinks": "13 one-touch",
-            "Milk": "LatteCrema Hot automatic jug (280 ml)",
-            "Display": "2.4\" colour TFT",
-            "Profiles": "3 users"
-          },
-          "pros": [
-            "Automatic milk jug: cappuccino and latte at one touch",
-            "13 drinks, 5 intensity levels, 4 sizes and 3 temperatures",
-            "Milk jug and other removable parts are dishwasher-safe"
-          ],
-          "cons": [
-            "Dearest machine on this page",
-            "Rated by a few hundred owners, far fewer than the Magnifica S"
-          ],
-          "verdict": "The Evo Next is the Magnifica for milk drinkers: its LatteCrema Hot jug froths and pours the milk itself, so a cappuccino or latte is one touch instead of a session with a steam wand. A 2.4-inch colour display handles 13 drinks, five intensity levels, four sizes and three temperatures, with three user profiles, and the 280 ml jug goes in the dishwasher. At about €484 it is the dearest machine here and has far fewer owner reviews than the Magnifica S, so buy it for the milk system."
+          "verdict": "The black Magnifica S we used to recommend is no longer offered by Amazon.ie, but the same machine in silver is: 13 grind settings, two cups at once, a manual steam wand and a 4.4-star owner rating. At about €464 from a third-party seller it now costs more than the other two automatics here, so buy it if you want De'Longhi's proven platform and are happy to froth milk by hand."
         }
       ],
       "guide": [
@@ -412,7 +386,12 @@
           "q": "Do bean-to-cup machines work well with dark roast supermarket beans?",
           "a": "Yes, generally, though dark roasts are oilier and can clog the grinder's chute somewhat faster than medium roasts do, so the hopper and grind path need slightly more frequent attention as a result. Most Irish supermarket own-brand espresso blends sit in the medium-dark range and work fine in these machines without needing adjustment beyond the usual grind-size dial most models include. Very oily specialty dark roasts are the ones genuinely worth watching closely, since they're considerably more likely to cause the grinder to jam over weeks of continuous household use."
         }
-      ]
+      ],
+      "stock_note": {
+        "text": "One of the automatics we recommended is currently unavailable on Amazon.ie, so this guide lists three. For pod and espresso machines in stock, see",
+        "href": "best-coffee-machines-ireland.html",
+        "label": "Best coffee machines in Ireland"
+      }
     },
     {
       "slug": "best-budget-coffee-machines-under-150-ireland",
@@ -535,7 +514,7 @@
           "asin": "B0DKY7TXXJ",
           "name": "Cuisinart Coffee Burr Grinder",
           "brand": "Cuisinart",
-          "price": 60,
+          "price": 69,
           "rating": 4.0,
           "badge": "Strong Alternative",
           "specs": {},
@@ -546,14 +525,14 @@
             "5 of the 6 picks here are better rated by owners",
             "Full specs not confirmed — check the current listing before buying"
           ],
-          "verdict": "This is a grinder, not a coffee machine — which is exactly why it's on a budget page. Pairing a €60 Cuisinart burr grinder with one of the cheaper espresso machines above gets you fresher coffee than spending the same total on a single all-in-one, though its 4.0-star owner rating is the lowest on this page. Buy it as the second half of a two-part setup rather than as a machine in its own right."
+          "verdict": "This is a grinder, not a coffee machine — which is exactly why it's on a budget page. Pairing a €69 Cuisinart burr grinder with one of the cheaper espresso machines above gets you fresher coffee than spending the same total on a single all-in-one, though its 4.0-star owner rating is the lowest on this page. Buy it as the second half of a two-part setup rather than as a machine in its own right."
         },
         {
           "id": "cfm-029",
           "asin": "B08MXR7T7D",
           "name": "Breville Barista Max Espresso Machine (Grinder)",
           "brand": "Breville",
-          "price": 325,
+          "price": 394,
           "rating": 4.2,
           "badge": "Above budget — upgrade path",
           "specs": {
@@ -570,9 +549,9 @@
           ],
           "cons": [
             "3 of the 6 picks here are better rated by owners",
-            "€265 more than our top pick"
+            "€334 more than our top pick"
           ],
-          "verdict": "At €325 the Barista Max sits far outside this page's under-€150 remit, and we've kept it here only as the obvious upgrade path: it's an espresso machine with an integrated grinder, which is the thing no genuine sub-€150 machine can offer. Its 4.2-star owner rating is middling for the money. Relevant if the budget cap is soft and you'd rather buy once; ignore it entirely if €150 is a hard ceiling."
+          "verdict": "At €394 the Barista Max sits far outside this page's under-€150 remit, and we've kept it here only as the obvious upgrade path: it's an espresso machine with an integrated grinder, which is the thing no genuine sub-€150 machine can offer. Its 4.2-star owner rating is middling for the money. Relevant if the budget cap is soft and you'd rather buy once; ignore it entirely if €150 is a hard ceiling."
         }
       ],
       "guide": [
@@ -833,7 +812,7 @@
           "asin": "B0DKPH19SD",
           "name": "Krups Virtuoso+ Pump Espresso Machine (15 Bar)",
           "brand": "Krups",
-          "price": 190,
+          "price": 142,
           "rating": 4.4,
           "badge": "Best First Espresso",
           "specs": {
@@ -859,7 +838,7 @@
           "asin": "B0FX33V398",
           "name": "Chefman CraftBrew 15-Bar Espresso Machine",
           "brand": "Chefman",
-          "price": 96,
+          "price": 111,
           "rating": 4.2,
           "badge": "Best Guided Starter",
           "specs": {
@@ -870,7 +849,7 @@
           },
           "pros": [
             "Touchscreen guides beginners",
-            "15-bar pump + wand under €100",
+            "15-bar pump + steam wand",
             "Modern looks"
           ],
           "cons": [
@@ -885,7 +864,7 @@
           "name": "Quest 15-Bar Espresso Machine",
           "brand": "Quest",
           "price": 78,
-          "rating": 4.1,
+          "rating": 4.2,
           "badge": "Cheapest Full Kit",
           "specs": {
             "Type": "Manual espresso",
@@ -933,29 +912,29 @@
         },
         {
           "id": "cfm-025",
-          "asin": "B00400OMU0",
-          "name": "De'Longhi Magnifica S (ECAM22.110.B)",
-          "brand": "De'Longhi",
-          "price": 314,
-          "rating": 4.4,
+          "asin": "B0CDCLC3KJ",
+          "name": "Philips 3300 Series LatteGo Bean-to-Cup (EP3347/90)",
+          "brand": "Philips",
+          "price": 419,
+          "rating": 4.2,
           "badge": "Skip-the-Learning Automatic",
           "specs": {
             "Type": "Bean-to-cup",
-            "Grinder": "13 settings",
-            "Milk": "Manual steam wand",
+            "Milk": "LatteGo, fully automatic",
+            "Drinks": "6 hot and iced",
             "Water tank": "1.8 L",
-            "Pressure": "15 bar"
+            "Display": "Touch"
           },
           "pros": [
             "Grinds and brews at a touch: no tamping or dosing to learn",
-            "13 grind settings, and it also takes pre-ground coffee",
-            "Rated 4.4★ by tens of thousands of owners"
+            "LatteGo froths milk automatically, so no steam wand to master",
+            "Sold and shipped by Amazon.ie"
           ],
           "cons": [
             "Costs more than any manual machine here",
-            "You still froth milk yourself with the wand"
+            "Owner rating 4.2★ from about 230 ratings"
           ],
-          "verdict": "If the learning curve is the problem, skip it: the De'Longhi Magnifica S grinds the beans and brews at a touch, with no tamping or dosing. At about €314 it costs more than the manual machines on this page, but there is no separate grinder to buy. Milk is still frothed by hand with its steam wand."
+          "verdict": "If the learning curve is the problem, skip it: the Philips 3300 grinds the beans and brews at a touch, with no tamping or dosing, and its LatteGo jug froths the milk for you too. At about €419 it costs more than the manual machines on this page, but there is no separate grinder to buy."
         }
       ],
       "guide": [

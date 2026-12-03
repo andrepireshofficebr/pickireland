@@ -4,7 +4,7 @@
 
 Site: https://pickireland.best/ | Market: Republic of Ireland | Language: en-IE | Currency: EUR
 Author: André Pires (Founder & Editor).
-Generated: 2026-11-26 | 12 categories | 52 guides | 195 product entries
+Generated: 2026-12-03 | 12 categories | 52 guides | 184 product entries
 
 ## Methodology
 Products are compared on manufacturer specifications, verified owner feedback and Amazon.ie ratings, running costs calculated at Irish electricity rates, and suitability for Irish conditions and law. We do not physically test products; guides are research- and specification-based, and say so. Rankings are never influenced by affiliate commission.
@@ -26,7 +26,7 @@ Cost of one full charge = battery capacity in Wh ÷ 1,000 × €0.38 per kWh, at
 ==============================================================================
 # CATEGORY: Air Fryers
 URL: https://pickireland.best/air-fryers/
-5 guides, 24 product entries
+5 guides, 23 product entries
 ==============================================================================
 
 The air fryer conquered the Irish kitchen for one simple reason: with electricity prices among Europe's highest, heating a whole oven to cook for two people stopped making sense. A typical air fryer uses 50–70% less energy than a conventional oven for everyday meals — and does chips better. We compare every size and budget, from compact singles to dual-drawer family machines.
@@ -52,11 +52,11 @@ URL: https://pickireland.best/air-fryers/best-air-fryers-ireland.html
 Summary: Ireland's best air fryers compared on cooking quality, energy savings at Irish electricity rates, capacity and value. Compared for 2026.
 ------------------------------------------------------------------------------
 
-Half of Irish kitchens now have an air fryer; the other half are deciding which one. We compared the bestsellers on the things that matter after the honeymoon: even cooking without constant shaking, drawers that survive the dishwasher, capacity honesty, and energy use at Irish rates. Six machines stood out, across budgets from €77 to €131.
+Half of Irish kitchens now have an air fryer; the other half are deciding which one. We compared the bestsellers on the things that matter after the honeymoon: even cooking without constant shaking, drawers that survive the dishwasher, capacity honesty, and energy use at Irish rates. Six machines stood out, across budgets from €80 to €235.
 
 ### 1. Ninja Dual Zone 7.6L (DZ300UK)  [Best Overall for Families]
 Brand: Ninja
-Price: ~€131
+Price: ~€235
 Rating: 4.8/5 (Amazon.ie)
 Running cost: €0.91/hour at €0.38/kWh
 Capacity: 7.6 L (2× 3.8 L drawers)
@@ -66,11 +66,11 @@ Dishwasher safe: Yes
 Power: 2400 W
 Pros: Mains and sides cook simultaneously; Both drawers can finish at the same time; 4.8★ from over 17,000 owners
 Cons: Wide on the counter (38 cm); Push-button controls, no app
-Verdict: Two independent 3.8-litre drawers, 7.6 litres in all, that can be set to finish at the same time is the whole pitch, and for anyone cooking for more than one person it's a genuinely different way to run a kitchen than a single-basket fryer: chips in one drawer, chicken in the other, both ready together. The DZ300UK is the current version of Ninja's best-known dual-zone fryer, with six functions from Max Crisp to Dehydrate and dishwasher-safe drawers, and more than 17,000 Amazon owners rate it 4.8 stars. It draws up to 2400 W and is 38 cm wide, so it needs a proper slot on the counter, and at around €131 it is not the cheapest way into two drawers. Best for families and anyone who cooks a main and a side most evenings.
+Verdict: Two independent 3.8-litre drawers, 7.6 litres in all, that can be set to finish at the same time is the whole pitch, and for anyone cooking for more than one person it's a genuinely different way to run a kitchen than a single-basket fryer: chips in one drawer, chicken in the other, both ready together. The DZ300UK is the current version of Ninja's best-known dual-zone fryer, with six functions from Max Crisp to Dehydrate and dishwasher-safe drawers, and more than 17,000 Amazon owners rate it 4.8 stars. It draws up to 2400 W and is 38 cm wide, so it needs a proper slot on the counter, and at around €235 it is the dearest fryer on this page and not the cheapest way into two drawers. Best for families and anyone who cooks a main and a side most evenings.
 
 ### 2. Ninja Air Fryer PRO 4.7L (4-in-1)  [Best Single Drawer]
 Brand: Ninja
-Price: ~€100
+Price: ~€90
 Rating: 4.8/5 (Amazon.ie)
 Running cost: €0.67/hour at €0.38/kWh
 Capacity: 4.7 L
@@ -79,56 +79,43 @@ Power: 1,750 W
 Dishwasher safe: Yes
 Pros: Ninja crisping quality under €100; 4.7L suits couples and small families; Compact for its capacity
 Cons: Single drawer; No window
-Verdict: At €100 this is the cheapest way into Ninja's crisping performance, and the 4.7-litre single drawer is sized right for couples or a small family rather than batch-cooking for a crowd. Four functions — fry, roast, reheat, dehydrate — cover most weeknight needs, and the 1,750W element plus dishwasher-safe parts keep it low-maintenance. What you don't get is a viewing window, so checking progress means pulling the drawer, and because it's single-basket, mains and sides still need separate timing rather than finishing together like the dual-zone models. Anyone who wants Ninja results without paying dual-zone prices, and doesn't mind one drawer at a time, should shortlist this one first.
+Verdict: At €90 this is the cheapest way into Ninja's crisping performance, and the 4.7-litre single drawer is sized right for couples or a small family rather than batch-cooking for a crowd. Four functions — fry, roast, reheat, dehydrate — cover most weeknight needs, and the 1,750W element plus dishwasher-safe parts keep it low-maintenance. What you don't get is a viewing window, so checking progress means pulling the drawer, and because it's single-basket, mains and sides still need separate timing rather than finishing together like the dual-zone models. Anyone who wants Ninja results without paying dual-zone prices, and doesn't mind one drawer at a time, should shortlist this one first.
 
-### 3. COSORI Air Fryer 4.7L (9 Functions)  [Best Mid-Range Value]
-Brand: COSORI
-Price: ~€77
-Rating: 4.7/5 (Amazon.ie)
-Running cost: €0.57/hour at €0.38/kWh
-Capacity: 4.7 L
-Functions: 9 one-touch
-Max temp: 230 °C
-Serves: 1–4 people
-Power: 1500 W
-Pros: 4.7/5 from over 34,000 owner ratings; Nine one-touch functions plus manual time and temperature; Non-stick basket is dishwasher-safe
-Cons: Single basket, no dual-zone cooking; Recipes beyond the printed cookbook live in the VeSync app
-Verdict: COSORI's 4.7-litre single-drawer fryer is the best-rated budget model we found on Amazon.ie, at 4.7 stars from more than 34,000 owner ratings, and it costs about €77, well below the two Ninja picks above. Nine one-touch functions cover chips, chicken, frozen food and reheating, the maximum is 230 °C and the basket goes in the dishwasher. COSORI says it feeds one to four people. It is a single basket, so for cooking two foods at different settings at once look at the dual-zone picks.
+### 3. Tower Vortx Dual Basket 9L (T17088)  [Best Mid-Range Value]
+Brand: Tower
+Price: ~€161
+Rating: 4.6/5 (Amazon.ie)
+Running cost: €0.99/hour at €0.38/kWh
+Capacity: 9 L (2× 4.5 L baskets)
+Sync: Smart Finish + Match Cook
+Presets: 10
+Power: 2600 W
+Width: 38.5 cm
+Pros: Two 4.5 L baskets that can finish together (Smart Finish); Two baskets for about €74 less than the Ninja Dual Zone; 4.6★ from over 9,000 owners
+Cons: Draws up to 2600 W; Wide on the counter (38.5 cm)
+Verdict: Tower's T17088 puts two 4.5-litre baskets, 9 litres in all, into a fryer that costs about €161, and its Smart Finish button times the two baskets so chips and chicken come out together, the same trick as the Ninja above for noticeably less. Match Cook sets both baskets to the same programme in one press, there are ten presets, and more than 9,000 Amazon owners rate it 4.6 stars. It draws up to 2600 W and is 38.5 cm wide, so it needs counter space. Best for families who want two drawers without paying Ninja prices.
 
 ### 4. Daewoo 9L Dual Air Fryer (2× 4.5L Drawers)  [Notable Mention]
 Brand: Daewoo
 Price: ~€80
-Rating: 4.2/5 (Amazon.ie)
+Rating: 4.1/5 (Amazon.ie)
 Capacity: 9 L (2× 4.5 L)
 Sync: Both drawers finish together
 Timer: 60 min
 Functions: Air fry, bake, roast, grill
-Pros: €51 less than our top pick; 9 L across two synced 4.5 L drawers
+Pros: €155 less than our top pick; 9 L across two synced 4.5 L drawers
 Cons: Our top pick still rates higher with owners at 4.8★; Timer tops out at 60 minutes
 Verdict: Daewoo's dual fryer splits 9 litres across two 4.5-litre drawers and can sync them so mains and sides finish together, which is the core reason to buy a dual-zone machine. At €80 it undercuts the Ninja Dual Zone above by a clear margin and carries a 4.2-star owner rating on Amazon.ie, though from a smaller review base than Ninja's. The 60-minute timer and four core functions — air fry, bake, roast, grill — cover everyday cooking rather than long dehydrating jobs. A good fit for families who want two drawers without paying Ninja prices; buyers who value the longest owner track record should still lean Ninja.
 
-### 5. Swan Retro Dual Basket Air Fryer  [Worth Considering]
-Brand: Swan
-Price: ~€115
-Rating: 4.6/5 (Amazon.ie)
-Running cost: €0.65/hour at €0.38/kWh
-Capacity: 8 L (2× 4 L)
-Power: 1700 W
-Presets: 8
-Temp range: 40–200 °C
-Pros: €16 less than our top pick; 8 L (2× 4 L) capacity; 1700 W power
-Cons: 3 of the 6 picks here are better rated by owners; Our top pick still rates higher with owners at 4.8★
-Verdict: Swan's retro-styled dual basket fryer carries a 4.6-star owner rating on Amazon.ie, which puts it on par with several of the established names on this list, at a mid-range €102 price point. The dual-basket layout gives some of the same simultaneous-cooking convenience as the category leaders, wrapped in a design-forward look that plainer digital fryers don't offer. As with any newer entrant, though, it hasn't accumulated the years of owner history that Philips or Ninja have, so it's worth reading current reviews and checking the exact specs match your household before committing. Buyers who care about kitchen aesthetics alongside function are a good fit; those wanting the single safest bet should stick with a longer-proven brand.
-
-### 6. Cuisinart XXL 10.4L Dual Air Fryer (2×5.2L)  [Challenger Pick]
+### 5. Cuisinart XXL 10.4L Dual Air Fryer (2×5.2L)  [Challenger Pick]
 Brand: Cuisinart
 Price: ~€110
 Rating: 4.3/5 (Amazon.ie)
 Running cost: €0.91/hour at €0.38/kWh
 Capacity: 10.4 L
 Power: 2400 W
-Pros: €21 less than our top pick; 10.4 L capacity
-Cons: 4 of the 6 picks here are better rated by owners; Our top pick still rates higher with owners at 4.8★
+Pros: €125 less than our top pick; 10.4 L capacity
+Cons: 3 of the 5 picks here are better rated by owners; Our top pick still rates higher with owners at 4.8★
 Verdict: Two 5.2-litre baskets add up to 10.4 litres total, more combined capacity than the Ninja Dual Zone above, and at €110 it undercuts that market leader by a real margin while still holding a 4.4-star owner score. Buying through Amazon.ie also means full standard returns cover if the unit doesn't suit. Cuisinart is a recognisable name in kitchen appliances generally, but this particular model is newer to our comparison than the established air-fryer specialists, and buyers have reported that support quality can vary depending on which seller fulfils the order. Large households wanting maximum dual-basket volume for less money are the target buyer; anyone prioritising a single proven seller relationship may prefer the Ninja.
 
 #### What actually makes an air fryer's air circulation work?
@@ -169,37 +156,37 @@ A: A shake reminder paired with an accurately proportioned basket, not a screen 
 ------------------------------------------------------------------------------
 ## GUIDE: Best Air Fryers Under €100 in Ireland
 URL: https://pickireland.best/air-fryers/best-budget-air-fryers-under-100-ireland.html
-Summary: Four air fryers under €100 that actually cook well — compared on results, capacity and warranty for Irish budgets in 2026.
+Summary: Three air fryers under €100 that actually cook well — compared on results, capacity and warranty for Irish budgets in 2026.
 ------------------------------------------------------------------------------
 
 Under €100 is where most first air fryers are bought — and where the gap between 'cheap and good' and 'cheap and disposable' is widest. The four below all crisp properly and carry real warranties; the differences are capacity, controls and how much shaking the basket demands. One of them embarrasses machines twice its price.
 
-### 1. COSORI Air Fryer 4.7L (9 Functions)  [Best Under €100 Overall]
-Brand: COSORI
-Price: ~€77
-Rating: 4.7/5 (Amazon.ie)
-Running cost: €0.57/hour at €0.38/kWh
-Capacity: 4.7 L
-Functions: 9 one-touch
-Max temp: 230 °C
-Serves: 1–4 people
-Power: 1500 W
-Pros: 4.7/5 from over 34,000 owner ratings; Nine one-touch functions plus manual time and temperature; Non-stick basket is dishwasher-safe
-Cons: Single basket, no dual-zone cooking; Recipes beyond the printed cookbook live in the VeSync app
-Verdict: About €77 buys a 4.7-litre basket, nine one-touch functions and a 230 °C maximum, with 4.7 stars from more than 34,000 owner ratings. It is the pick here for two to four people who want a bigger basket than the minis without paying Ninja money.
+### 1. Philips Airfryer 1000 Series Dual Basket 7.1L (NA150)  [Best Under €100 Overall]
+Brand: Philips
+Price: ~€90
+Rating: 4.5/5 (Amazon.ie)
+Running cost: €0.93/hour at €0.38/kWh
+Capacity: 7.1 L (2 × 3.5 L or one 7.1 L)
+Functions: 10
+Power: 2450 W
+Max temp: 200 °C
+Size: 43.8 × 29.5 × 30.1 cm
+Pros: Two 3.5 L baskets or one 7.1 L basket; Synchronised cooking so both baskets finish together; Dishwasher-safe, non-stick baskets
+Cons: Rated by about 250 owners, far fewer than the Ninja; Tops out at 200 °C; 1-year manufacturer warranty listed
+Verdict: The most air fryer €100 buys on Amazon.ie right now: Philips' 1000 Series dual basket cooks in two 3.5-litre baskets that can be synchronised so a main and a side finish together, or the divider comes out for one 7.1-litre basket when you're doing a whole chicken or a big batch of chips. At about €90 it has ten cooking functions and dishwasher-safe baskets, and owners rate it 4.5 stars from about 250 ratings. It is 44 cm wide, so check your counter, and it draws up to 2450 W. Pick it if you cook for three or more and want two zones without paying Ninja prices.
 
-### 2. Ninja Air Fryer PRO 4.7L (4-in-1)  [Best Ninja at €100]
+### 2. Ninja Air Fryer PRO 4.7L (4-in-1)  [Best Single Drawer Under €100]
 Brand: Ninja
-Price: ~€100
+Price: ~€90
 Rating: 4.8/5 (Amazon.ie)
 Running cost: €0.67/hour at €0.38/kWh
 Capacity: 4.7 L
 Functions: 4 (fry, roast, reheat, dehydrate)
 Power: 1,750 W
 Dishwasher safe: Yes
-Pros: Ninja crisping quality right at €100; 4.7L suits couples and small families; Compact for its capacity
+Pros: Ninja crisping quality for about €90; 4.7L suits couples and small families; Compact for its capacity
 Cons: Single drawer; No window
-Verdict: At about €100 on Amazon.ie, right at this page's limit, this is the cheapest way into Ninja's crisping, with 4.8 stars from owners. Four functions and a 4.7-litre drawer suit couples and small families. It is a single drawer with no window, and its price has moved above €100 at times, so check it on the day.
+Verdict: At about €90 on Amazon.ie this is the cheapest way into Ninja's crisping, with 4.8 stars from owners. Four functions and a 4.7-litre drawer suit couples and small families. It is a single drawer with no window, and its price has moved above €100 at times, so check it on the day.
 
 ### 3. Chefman 2L Mini Air Fryer (Digital)  [Best Mini Budget]
 Brand: Chefman
@@ -213,16 +200,21 @@ Footprint: 21 × 21 cm
 Power: 1000 W
 Pros: Digital touch controls in a 21 × 21 cm footprint; No preheating needed; Shake reminder during cooking
 Cons: 2 L basket: one or two portions at a time; Too small for family dinners
-Verdict: The cheapest way into air frying on this page: Chefman's 2-litre mini has digital touch controls, a 95–205 °C range and a footprint of about 21 × 21 cm, and owners rate it 4.4 stars from more than 3,800 ratings. The basket is for one or two portions, so anyone cooking for a family should take the COSORI above.
+Verdict: The cheapest way into air frying on this page: Chefman's 2-litre mini has digital touch controls, a 95–205 °C range and a footprint of about 21 × 21 cm, and owners rate it 4.4 stars from more than 3,800 ratings. The basket is for one or two portions, so anyone cooking for a family should take the Tower above.
 
-### 4. Russell Hobbs XXL 8L Air Fryer (10 Programmes)  [Biggest Basket Under €100]
-Brand: Russell Hobbs
-Price: ~€90
+### 4. Tower Vortx 4.2L Digital Air Fryer (T17147)  [Best Compact Under €100]
+Brand: Tower
+Price: ~€56
 Rating: 4.6/5 (Amazon.ie)
-Capacity: 8 L
-Pros: €13 more than our top pick; 8 L capacity; 10 preset programmes with a shake reminder
-Cons: Our top pick still rates higher with owners at 4.7★
-Verdict: Russell Hobbs' XXL gives you an 8-litre basket for about €90, far more room than the 4.7 litres of our COSORI pick, with ten presets, a half-way shake beep and a 4.6-star score from more than 8,000 owners. The COSORI keeps the top spot on its huge owner base and slightly higher rating, but if raw basket size under €100 is what you're after, this is the one to pick.
+Running cost: €0.53/hour at €0.38/kWh
+Capacity: 4.2 L
+Presets: 8
+Power: 1400 W
+Size: 34.6 × 28.5 × 28.4 cm
+Timer: 60 min
+Pros: About €34 less than our top pick; 4.2 L basket with 8 one-touch presets; Shake reminder and 60-minute timer
+Cons: Rated by about 150 owners, far fewer than the Ninja; Single basket, no dual zone
+Verdict: Tower's T17147 puts a 4.2-litre basket in a body about 35 × 29 cm, so it suits a couple or a small kitchen rather than a big family. At about €56 it costs roughly €34 less than the Philips dual basket at the top of this page, with eight presets, a shake reminder and a 60-minute timer. Owners rate it 4.6 stars, but from about 150 ratings. Pick it if you cook for one to three people and want a digital fryer well under €100.
 
 #### What do you actually lose buying an air fryer under €100?
 Under €100, wattage typically drops from the 1700–1800W common on mid-range machines to 1000–1400W, which stretches cook times by roughly a third rather than ruining results, and controls move from a digital touchscreen with presets to a mechanical dial with no shake reminder. The non-stick coating is rarely cut, since decent coating is the cheapest component and common even at €30. Manufacturers hit a sub-€100 price by trimming specific things, not everything at once. Baskets shrink in depth before they shrink in width, since a shallow basket is cheaper to manufacture and still photographs well. What genuinely separates a good sub-€100 machine from a bad one is fan placement and basket shape, not the number printed on the box.
@@ -269,7 +261,7 @@ Dual-zone is the air fryer feature with the highest keep-rate: once a family coo
 
 ### 1. Ninja Dual Zone 7.6L (DZ300UK)  [Best Dual Zone Overall]
 Brand: Ninja
-Price: ~€131
+Price: ~€235
 Rating: 4.8/5 (Amazon.ie)
 Running cost: €0.91/hour at €0.38/kWh
 Capacity: 7.6 L (2× 3.8 L drawers)
@@ -284,7 +276,7 @@ Verdict: The family dinner machine — two drawers, one finish time, weeknights 
 ### 2. Daewoo 9L Dual Air Fryer (2× 4.5L Drawers)  [Best Value Dual Zone]
 Brand: Daewoo
 Price: ~€80
-Rating: 4.2/5 (Amazon.ie)
+Rating: 4.1/5 (Amazon.ie)
 Capacity: 9 L (2× 4.5 L)
 Sync: Both drawers finish together
 Timer: 60 min
@@ -309,7 +301,7 @@ Verdict: The stainless family option: big, handsome and dual-zone for under €1
 
 ### 4. Ninja Air Fryer PRO 4.7L (4-in-1)  [Best Single Alternative]
 Brand: Ninja
-Price: ~€100
+Price: ~€90
 Rating: 4.8/5 (Amazon.ie)
 Running cost: €0.67/hour at €0.38/kWh
 Capacity: 4.7 L
@@ -322,16 +314,16 @@ Verdict: The best single-drawer value on Amazon.ie: full Ninja quality at a mid-
 
 ### 5. Cuisinart XXL 10.4L Dual Drawer Air Fryer (2× 5.2L)  [Reader Favourite]
 Brand: Cuisinart
-Price: ~€148
+Price: ~€108
 Rating: 4.4/5 (Amazon.ie)
 Running cost: €0.91/hour at €0.38/kWh
 Capacity: 10.4 L (2× 5.2 L)
 Functions: Air fry, roast, grill, bake, dehydrate, max crisp
 Power: 2,400 W
 Coating: PFAS-free ceramic
-Pros: €17 more than our top pick; 10.4 L (2× 5.2 L) capacity; PFAS-free ceramic coating
+Pros: €127 less than our top pick; 10.4 L (2× 5.2 L) capacity; PFAS-free ceramic coating
 Cons: Our top pick still rates higher with owners at 4.8★
-Verdict: Cuisinart's XXL splits 10.4 litres across two 5.2-litre drawers, the largest total capacity on this page, at €148, against the Ninja Dual Zone's €131. Owners rate it 4.4 stars to the Ninja's 4.8, level with the cheapest dual drawers here, so the extra money over those buys space rather than a better track record. Its ceramic coating is PFAS-free, a rarity at this price, and sync cooking finishes both drawers together. Worth it if capacity and coating matter most; otherwise, for about the same money, the Ninja is the better-rated machine.
+Verdict: Cuisinart's XXL splits 10.4 litres across two 5.2-litre drawers, the largest total capacity on this page, at €108, against the Ninja Dual Zone's €235. Owners rate it 4.4 stars to the Ninja's 4.8, level with the cheapest dual drawers here, so the extra money over those buys space rather than a better track record. Its ceramic coating is PFAS-free, a rarity at this price, and sync cooking finishes both drawers together. Worth it if capacity and coating matter most; otherwise, for about the same money, the Ninja is the better-rated machine.
 
 #### What does ‘dual zone’ actually mean on an air fryer?
 True dual-zone means two separate heating elements and two separate fans, one per drawer, each running its own temperature and timer — letting one side finish chips at 200°C while the other reheats gravy at 100°C. Cheaper 'dual basket' machines share a single element and fan pushed through a divided housing, so both sides are locked to the same temperature and time regardless of what's cooking in each. The spec sheet rarely states this plainly; look for the word 'independent' next to the zone controls, or check whether the two baskets have separate digital displays versus one shared display toggling between them. A shared-element machine still lets you cook two different foods, just not at genuinely different settings, which matters most for combinations like chips and fish that need different temperatures.
@@ -378,7 +370,7 @@ For households of five-plus, most 'family' air fryers still mean cooking in roun
 
 ### 1. Ninja Dual Zone 7.6L (DZ300UK)  [Best Family Overall]
 Brand: Ninja
-Price: ~€131
+Price: ~€235
 Rating: 4.8/5 (Amazon.ie)
 Running cost: €0.91/hour at €0.38/kWh
 Capacity: 7.6 L (2× 3.8 L drawers)
@@ -407,7 +399,7 @@ Verdict: The stainless family option: big, handsome and dual-zone for under €1
 ### 3. Daewoo 9L Dual Air Fryer (2× 4.5L Drawers)  [Best 9L Value]
 Brand: Daewoo
 Price: ~€80
-Rating: 4.2/5 (Amazon.ie)
+Rating: 4.1/5 (Amazon.ie)
 Capacity: 9 L (2× 4.5 L)
 Sync: Both drawers finish together
 Timer: 60 min
@@ -418,7 +410,7 @@ Verdict: Nine litres across two synced drawers for €80 — big-family capacity
 
 ### 4. Ninja Air Fryer PRO 4.7L (4-in-1)  [Smaller family — 4.7 L]
 Brand: Ninja
-Price: ~€100
+Price: ~€90
 Rating: 4.8/5 (Amazon.ie)
 Running cost: €0.67/hour at €0.38/kWh
 Capacity: 4.7 L
@@ -429,18 +421,18 @@ Pros: Ninja crisping quality under €100; 4.7L suits couples and small families
 Cons: Single drawer; No window
 Verdict: The best single-drawer value on Amazon.ie: full Ninja quality at a mid-range price.
 
-### 5. Russell Hobbs XXL 8L Air Fryer (10 Programmes)  [Strong Alternative]
-Brand: Russell Hobbs
-Price: ~€90
-Rating: 4.6/5 (Amazon.ie)
-Running cost: €0.68/hour at €0.38/kWh
-Capacity: 8 L
-Power: 1800 W
-Programmes: 10
-Max temp: 220 °C
-Pros: €41 less than our top pick; 8 L single basket; Strong 4.6★ from 8,000+ owners
-Cons: Single basket — no independent zones; Our top pick still rates higher with owners at 4.8★
-Verdict: Russell Hobbs' XXL puts 8 litres into one basket, slightly more usable single-basket volume than the 7.6 litres our Ninja pick splits across two drawers, and at €90 it undercuts the Ninja by €41. More than 8,000 owners give it 4.6 stars, and ten preset programmes plus a 220 °C maximum cover chips, chicken, dehydrating and reheating. The trade is that it's one large basket rather than two independent zones, so you can't run chips and fish at different temperatures. The better buy for a family cooking one thing in bulk.
+### 5. Cuisinart XXL 10.4L Dual Drawer Air Fryer (2× 5.2L)  [Biggest Capacity]
+Brand: Cuisinart
+Price: ~€108
+Rating: 4.4/5 (Amazon.ie)
+Running cost: €0.91/hour at €0.38/kWh
+Capacity: 10.4 L (2× 5.2 L)
+Functions: Air fry, roast, grill, bake, dehydrate, max crisp
+Power: 2,400 W
+Coating: PFAS-free ceramic
+Pros: €127 less than our top pick; 10.4 L across two 5.2 L drawers; PFAS-free ceramic coating
+Cons: Dual drawers take more counter space than a single basket; Our top pick still rates higher with owners at 4.8★
+Verdict: Cuisinart's XXL is the biggest machine on this page: 10.4 litres split across two 5.2-litre drawers, against 7.6 litres in the Ninja Dual Zone. It costs about €108, €23 less than the Ninja, and owners rate it 4.4 stars from more than 500 ratings, below the Ninja's 4.8. Sync cooking finishes both drawers together and the ceramic coating is PFAS-free. The pick for a household of five or more that regularly fills both drawers.
 
 #### Does a bigger litre number mean a bigger air fryer basket?
 Not necessarily. A single-drawer machine stated at 9–10 litres and a dual-basket machine stated at 10.4 litres combined — two baskets of 5.2 litres each — sound equivalent on paper but behave very differently: the single large drum takes a whole chicken or a full tray of vegetables in one continuous space, while the split machine's two smaller compartments often won't fit a chicken over roughly 1.6kg in either basket. Basket diameter, not total volume, is what determines whether a whole joint or a full family-sized tray fits, and manufacturers rarely publish it. Check product photos for a chicken, a pizza, or a comparable reference object shown inside the actual basket before trusting the litre number on its own.
@@ -485,23 +477,9 @@ Summary: Small air fryers for apartments, small kitchens and singles in Ireland 
 
 Apartment kitchens — and Ireland builds a lot of them now — force a question the air fryer industry ignores: what fits? A machine can be brilliant and still useless if it can't live on your counter. These four deliver real air-fried results from footprints smaller than a sheet of A4 (well, nearly), ranked on cooking quality per square centimetre.
 
-### 1. COSORI Air Fryer 4.7L (9 Functions)  [Best Compact Value]
-Brand: COSORI
-Price: ~€77
-Rating: 4.7/5 (Amazon.ie)
-Running cost: €0.57/hour at €0.38/kWh
-Capacity: 4.7 L
-Functions: 9 one-touch
-Max temp: 230 °C
-Serves: 1–4 people
-Power: 1500 W
-Pros: 4.7/5 from over 34,000 owner ratings; Nine one-touch functions plus manual time and temperature; Non-stick basket is dishwasher-safe
-Cons: Single basket, no dual-zone cooking; Recipes beyond the printed cookbook live in the VeSync app
-Verdict: Amazon lists COSORI's 4.7-litre fryer as a compact model, and it is the cheapest full-size basket on this page at about €77, with 4.7 stars from more than 34,000 owner ratings. Nine one-touch functions and a 230 °C maximum cover everyday cooking for one to four people. It takes more counter than the 2-litre Chefman, so for the tightest kitchens the mini still wins.
-
-### 2. Ninja Air Fryer PRO 4.7L (4-in-1)  [Best Compact Performer]
+### 1. Ninja Air Fryer PRO 4.7L (4-in-1)  [Best Compact Performer]
 Brand: Ninja
-Price: ~€100
+Price: ~€90
 Rating: 4.8/5 (Amazon.ie)
 Running cost: €0.67/hour at €0.38/kWh
 Capacity: 4.7 L
@@ -511,6 +489,20 @@ Dishwasher safe: Yes
 Pros: Ninja crisping quality under €100; 4.7L suits couples and small families; Compact for its capacity
 Cons: Single drawer; No window
 Verdict: The best single-drawer value on Amazon.ie: full Ninja quality at a mid-range price.
+
+### 2. Tower Vortx 4.2L Digital Air Fryer (T17147)  [Best Compact Value]
+Brand: Tower
+Price: ~€56
+Rating: 4.6/5 (Amazon.ie)
+Running cost: €0.53/hour at €0.38/kWh
+Capacity: 4.2 L
+Presets: 8
+Power: 1400 W
+Size: 34.6 × 28.5 × 28.4 cm
+Timer: 60 min
+Pros: 4.2 L basket in a 34.6 × 28.5 cm footprint; Shake reminder and 8 one-touch presets; Draws 1400 W
+Cons: Rated by about 150 owners, far fewer than the Ninja or Chefman; Single basket, no dual zone
+Verdict: Tower's T17147 fits a 4.2-litre basket into a body about 35 × 29 cm and 28 cm tall, enough for two or three portions on a narrow counter, and at about €56 it is the cheapest full-size basket on this page. Eight presets, a 60-minute timer and a shake reminder cover everyday cooking, and it draws 1400 W. Owners rate it 4.6 stars, though from about 150 ratings, far fewer than the Ninja or Chefman. For a single person the 2-litre Chefman takes even less room.
 
 ### 3. Chefman 2L Mini Air Fryer (Digital)  [Best Digital Mini]
 Brand: Chefman
@@ -524,7 +516,7 @@ Footprint: 21 × 21 cm
 Power: 1000 W
 Pros: Digital touch controls in a 21 × 21 cm footprint; No preheating needed; Shake reminder during cooking
 Cons: 2 L basket: one or two portions at a time; Too small for family dinners
-Verdict: Chefman's 2-litre mini puts digital touch controls and a 95–205 °C range into a footprint of about 21 × 21 cm, small enough for a cupboard. Owners rate it 4.4 stars from more than 3,800 ratings. The 2-litre basket is for one or two portions, so a couple who cook full dinners should look at the Ninja or COSORI instead.
+Verdict: Chefman's 2-litre mini puts digital touch controls and a 95–205 °C range into a footprint of about 21 × 21 cm, small enough for a cupboard. Owners rate it 4.4 stars from more than 3,800 ratings. The 2-litre basket is for one or two portions, so a couple who cook full dinners should look at the Ninja or Tower instead.
 
 ### 4. Salter EK4548 Dual Drawer Air Fryer  [Value Contender]
 Brand: Salter
@@ -536,7 +528,7 @@ Power: 2200–2600 W
 Presets: 12
 Sync: Sync & Match cook
 Pros: €102 — 4th-cheapest of the 4 picks here; 8.2 L (2 drawers) capacity; 2200–2600 W power
-Cons: 2 of the 4 picks here are better rated by owners; €25 more than our top pick
+Cons: 1 of the 4 picks here is better rated by owners; €12 more than our top pick
 Verdict: Salter's dual-drawer model is one of the dearer options here at €102 and rates a solid 4.5 stars. Two drawers inevitably mean a wider footprint than the single-basket compacts this page is built around, so it's the choice for someone who wants dual-zone cooking and is willing to give up counter space to get it — the opposite trade-off from our 2-litre Chefman pick.
 
 #### How much counter space does a compact air fryer actually need?
@@ -603,11 +595,11 @@ URL: https://pickireland.best/air-purifiers/best-air-purifiers-ireland.html
 Summary: Ireland's best air purifiers for mould spores, pollen and dust — true HEPA, CADR and filter costs compared. Compared for 2026.
 ------------------------------------------------------------------------------
 
-Between damp-loving mould spores, lengthening pollen seasons and winter smoke, Irish indoor air earns more attention than it gets. We compared true-HEPA purifiers on the numbers that matter — CADR per room size, five-year filter costs, and night-time noise — then picked five winners across budgets from €56 to €138.
+Between damp-loving mould spores, lengthening pollen seasons and winter smoke, Irish indoor air earns more attention than it gets. We compared true-HEPA purifiers on the numbers that matter — CADR per room size, five-year filter costs, and night-time noise — then picked five winners across budgets from €62 to €180.
 
 ### 1. Philips 600 Series Air Purifier (App Control)  [Best Overall]
 Brand: Philips
-Price: ~€92
+Price: ~€144
 Rating: 4.5/5 (Amazon.ie)
 Running cost: €0.005/hour at €0.38/kWh
 Coverage: Up to 44 m²
@@ -621,7 +613,7 @@ Verdict: Rated for rooms up to 44 square metres with a CADR of 170 m³/h, this P
 
 ### 2. Levoit Core 300S Smart HEPA Air Purifier (CADR 258 m³/h)  [Best Smart Large-Room]
 Brand: Levoit
-Price: ~€138
+Price: ~€180
 Rating: 4.6/5 (Amazon.ie)
 Running cost: €0.01/hour at €0.38/kWh
 Coverage: Up to 108 m² (54 m² twice an hour)
@@ -632,11 +624,11 @@ Sleep noise: 24 dB
 Power: 39 W
 Pros: Laser PM2.5 sensor drives auto mode; 24 dB sleep mode; Alexa and VeSync app control
 Cons: Dearer than the Philips and the bedroom Levoit; Filter swap every 6–8 months
-Verdict: Levoit's upgraded Core 300S is the pick for a living room or an open-plan space: a CADR of 258 m³/h is enough to clean 54 m² twice an hour, and Levoit rates it for rooms up to 108 m² at one change an hour. A laser PM2.5 sensor runs the auto mode, the VeSync app and Alexa handle schedules, and sleep mode drops to 24 dB with the lights off, so it can also sit in a bedroom. Over 600 owners rate it 4.6 stars, and it is sold and shipped by Amazon. At around €138 it costs about €46 more than the Philips above, and the filter needs replacing every 6–8 months, so budget for that. Best for buyers who want one smart purifier that covers a big room.
+Verdict: Levoit's upgraded Core 300S is the pick for a living room or an open-plan space: a CADR of 258 m³/h is enough to clean 54 m² twice an hour, and Levoit rates it for rooms up to 108 m² at one change an hour. A laser PM2.5 sensor runs the auto mode, the VeSync app and Alexa handle schedules, and sleep mode drops to 24 dB with the lights off, so it can also sit in a bedroom. Over 600 owners rate it 4.6 stars, and it is sold and shipped by Amazon. At around €180 it costs about €88 more than the Philips above, and the filter needs replacing every 6–8 months, so budget for that. Best for buyers who want one smart purifier that covers a big room.
 
 ### 3. LEVOIT Bedroom Air Purifier (Quiet HEPA)  [Best for Bedrooms]
 Brand: Levoit
-Price: ~€56
+Price: ~€62
 Rating: 4.4/5 (Amazon.ie)
 Running cost: €0.003/hour at €0.38/kWh
 Coverage: Bedrooms
@@ -664,11 +656,11 @@ Verdict: Four separate filtration stages built around a true HEPA core give this
 
 ### 5. MIKO HEPA Air Purifier for Home  [Worth Considering]
 Brand: MIKO
-Price: ~€80
+Price: ~€105
 Rating: 4.4/5 (Amazon.ie)
-Pros: €80 — 2nd-cheapest of the 5 picks here
+Pros: €105 — 2nd-cheapest of the 5 picks here
 Cons: 2 of the 5 picks here are better rated by owners; Post-purchase support varies by seller
-Verdict: MIKO's HEPA purifier holds a 4.4-star owner rating on Amazon.ie at €80, below both the AZEUS and the Levoit large-room model, making it a reasonable middle-ground option if neither of those fits your budget. Buying through Amazon.ie means the usual full returns protection if the fit isn't right for your room. It's a newer addition to our comparison set than the Philips or Levoit models, so there's less accumulated owner history to draw on, and post-purchase support has been reported to vary depending on the specific seller fulfilling the order. Worth a look for buyers comparison-shopping on price who are comfortable with a less-established brand; those wanting maximum certainty should default to Philips or Levoit.
+Verdict: MIKO's HEPA purifier holds a 4.4-star owner rating on Amazon.ie at €105, below both the AZEUS and the Levoit large-room model, making it a reasonable middle-ground option if neither of those fits your budget. Buying through Amazon.ie means the usual full returns protection if the fit isn't right for your room. It's a newer addition to our comparison set than the Philips or Levoit models, so there's less accumulated owner history to draw on, and post-purchase support has been reported to vary depending on the specific seller fulfilling the order. Worth a look for buyers comparison-shopping on price who are comfortable with a less-established brand; those wanting maximum certainty should default to Philips or Levoit.
 
 #### What are Irish air purifiers actually filtering out?
 Irish indoor air is dominated by year-round mould spores (2–10 microns) from persistent humidity, large grass pollen (20–35 microns) that any decent filter traps easily, and sub-micron combustion particles from open fires and stoves that no fibre filter touches alone. That mix calls for a true H13 filter rated to 0.3 microns plus genuine activated carbon measured by weight, not a thin mesh sheet. The particle mix in an Irish house is not the continental one the marketing is written for, and combustion is the awkward fraction: smoke from open fires, ranges and stoves across older estates produces PM2.5 and PM1 particles well under a micron, plus gases that no fibre filter touches at all. A unit optimised purely for pollen will underperform badly on a still winter evening.
@@ -715,7 +707,7 @@ Irish grass pollen season now stretches from May into August, with tree pollen f
 
 ### 1. Philips 600 Series Air Purifier (App Control)  [Best Allergy Pick]
 Brand: Philips
-Price: ~€92
+Price: ~€144
 Rating: 4.5/5 (Amazon.ie)
 Running cost: €0.005/hour at €0.38/kWh
 Coverage: Up to 44 m²
@@ -729,7 +721,7 @@ Verdict: The right purifier for most Irish rooms: quiet, accurate and cheap to r
 
 ### 2. Levoit Core 300S Smart HEPA Air Purifier (CADR 258 m³/h)  [Best Whole-Room Allergy]
 Brand: Levoit
-Price: ~€138
+Price: ~€180
 Rating: 4.6/5 (Amazon.ie)
 Running cost: €0.01/hour at €0.38/kWh
 Coverage: Up to 108 m² (54 m² twice an hour)
@@ -744,7 +736,7 @@ Verdict: The whole-room allergy pick: 258 m³/h of HEPA filtration, a laser PM2.
 
 ### 3. LEVOIT Bedroom Air Purifier (Quiet HEPA)  [Best Bedroom Allergy]
 Brand: Levoit
-Price: ~€56
+Price: ~€62
 Rating: 4.4/5 (Amazon.ie)
 Running cost: €0.003/hour at €0.38/kWh
 Coverage: Bedrooms
@@ -758,13 +750,13 @@ Verdict: The bedroom specialist: clean air all night without a sound you'll noti
 
 ### 4. MELEDEN Small Air Purifier (HEPA13, Pet)  [Best Pet Dander Budget]
 Brand: MELEDEN
-Price: ~€26
+Price: ~€31
 Rating: 4.0/5 (Amazon.ie)
 Filter: True HEPA H13
 Extras: Aroma pad
 Use: Bedroom/pets
 Noise: Quiet
-Pros: H13 filtration at €26; Pet-focused filter; Aroma pad bonus
+Pros: H13 filtration at €31; Pet-focused filter; Aroma pad bonus
 Cons: Limited coverage; No auto mode
 Verdict: The pet-corner purifier: H13 spore and dander capture for pocket money.
 
@@ -825,7 +817,7 @@ A bedroom purifier that's too loud gets switched off, and a switched-off purifie
 
 ### 1. LEVOIT Bedroom Air Purifier (Quiet HEPA)  [Quietest Overall]
 Brand: Levoit
-Price: ~€56
+Price: ~€62
 Rating: 4.4/5 (Amazon.ie)
 Running cost: €0.003/hour at €0.38/kWh
 Coverage: Bedrooms
@@ -839,7 +831,7 @@ Verdict: The bedroom specialist: clean air all night without a sound you'll noti
 
 ### 2. Philips 600 Series Air Purifier (App Control)  [Best Quiet All-Rounder]
 Brand: Philips
-Price: ~€92
+Price: ~€144
 Rating: 4.5/5 (Amazon.ie)
 Running cost: €0.005/hour at €0.38/kWh
 Coverage: Up to 44 m²
@@ -853,13 +845,13 @@ Verdict: The right purifier for most Irish rooms: quiet, accurate and cheap to r
 
 ### 3. MELEDEN Small Air Purifier (HEPA13, Pet)  [Best Quiet Budget]
 Brand: MELEDEN
-Price: ~€26
+Price: ~€31
 Rating: 4.0/5 (Amazon.ie)
 Filter: True HEPA H13
 Extras: Aroma pad
 Use: Bedroom/pets
 Noise: Quiet
-Pros: H13 filtration at €26; Pet-focused filter; Aroma pad bonus
+Pros: H13 filtration at €31; Pet-focused filter; Aroma pad bonus
 Cons: Limited coverage; No auto mode
 Verdict: The pet-corner purifier: H13 spore and dander capture for pocket money.
 
@@ -877,7 +869,7 @@ Verdict: Under 25 dB in sleep mode with the light off — H13 bedroom cleaning f
 
 ### 5. Levoit Core 300S Smart HEPA Air Purifier (CADR 258 m³/h)  [Best Quiet Large Room]
 Brand: Levoit
-Price: ~€138
+Price: ~€180
 Rating: 4.6/5 (Amazon.ie)
 Running cost: €0.01/hour at €0.38/kWh
 Coverage: Up to 108 m² (54 m² twice an hour)
@@ -892,7 +884,7 @@ Verdict: For a large bedroom or a bedsit: 24 dB in sleep mode with the display o
 
 ### 6. Blueair Blue Max 3450i Smart WiFi  [Notable Mention]
 Brand: Blueair
-Price: ~€291
+Price: ~€243
 Rating: 4.2/5 (Amazon.ie)
 Running cost: €0.01/hour at €0.38/kWh
 CADR: 510 m³/h
@@ -901,8 +893,8 @@ Filtration: 3-stage HEPASilent
 Pre-filter: Washable fabric
 Power: 38 W
 Pros: 510 m³/h cadr; Up to 103 m² coverage
-Cons: 4 of the 6 picks here are better rated by owners; €235 more than our top pick, which owners rate higher at 4.4★
-Verdict: Blueair is a genuinely well-regarded brand and the Blue Max 3450i is the most expensive machine on this page at €291. Its 4.2-star owner score is the second-lowest on this page, though, and it costs more than five times our quietest pick. Blueair's reputation is built on filtration rather than silence specifically, so unless you already want the brand, the €56 LEVOIT does the bedroom job this page is about for a fraction of the outlay.
+Cons: 4 of the 6 picks here are better rated by owners; €181 more than our top pick, which owners rate higher at 4.4★
+Verdict: Blueair is a genuinely well-regarded brand and the Blue Max 3450i is the most expensive machine on this page at €243. Its 4.2-star owner score is the second-lowest on this page, though, and it costs more than five times our quietest pick. Blueair's reputation is built on filtration rather than silence specifically, so unless you already want the brand, the €62 LEVOIT does the bedroom job this page is about for a fraction of the outlay.
 
 #### What does a 25 dB air purifier actually sound like?
 Decibels are logarithmic, so the gap between 25 dB and 35 dB is far wider than it reads — every 10 dB is roughly a doubling of perceived loudness. A quiet Irish bedroom sits around 20-30 dB of background noise at night, so a purifier at 24 dB effectively disappears into it, while one at 38 dB is impossible to ignore at 3am. The catch is measurement. Manufacturer figures are taken in an anechoic chamber at one metre; the same unit on a hard bedside locker 40 cm from your ear, reflecting off a wall, reads higher in practice. Treat quoted sleep-mode numbers as a ranking tool between models rather than a promise. Any figure given without a distance, or as an "as low as" range with no speed named, is not really a specification.
@@ -977,7 +969,7 @@ Verdict: The 4-stage workhorse for bigger rooms — filtration depth at a fair p
 
 ### 3. Philips 600 Series Air Purifier (App Control)  [Best Efficient Large]
 Brand: Philips
-Price: ~€92
+Price: ~€144
 Rating: 4.5/5 (Amazon.ie)
 Running cost: €0.005/hour at €0.38/kWh
 Coverage: Up to 44 m²
@@ -1046,7 +1038,7 @@ Under €150, air purifiers split into two species: genuine HEPA machines from s
 
 ### 1. Philips 600 Series Air Purifier (App Control)  [Best Under €150]
 Brand: Philips
-Price: ~€92
+Price: ~€144
 Rating: 4.5/5 (Amazon.ie)
 Running cost: €0.005/hour at €0.38/kWh
 Coverage: Up to 44 m²
@@ -1060,7 +1052,7 @@ Verdict: The right purifier for most Irish rooms: quiet, accurate and cheap to r
 
 ### 2. LEVOIT Bedroom Air Purifier (Quiet HEPA)  [Best Value Bedroom]
 Brand: Levoit
-Price: ~€56
+Price: ~€62
 Rating: 4.4/5 (Amazon.ie)
 Running cost: €0.003/hour at €0.38/kWh
 Coverage: Bedrooms
@@ -1086,13 +1078,13 @@ Verdict: H13 filtration and a 2/4/8-hour timer for under €50 — honest bedroo
 
 ### 4. MELEDEN Small Air Purifier (HEPA13, Pet)  [Best Pet Budget]
 Brand: MELEDEN
-Price: ~€26
+Price: ~€31
 Rating: 4.0/5 (Amazon.ie)
 Filter: True HEPA H13
 Extras: Aroma pad
 Use: Bedroom/pets
 Noise: Quiet
-Pros: H13 filtration at €26; Pet-focused filter; Aroma pad bonus
+Pros: H13 filtration at €31; Pet-focused filter; Aroma pad bonus
 Cons: Limited coverage; No auto mode
 Verdict: The pet-corner purifier: H13 spore and dander capture for pocket money.
 
@@ -1134,7 +1126,7 @@ A: Buy the cheap one if the filter costs are sane and the room is small — a �
 ==============================================================================
 # CATEGORY: Coffee Machines
 URL: https://pickireland.best/coffee-machines/
-5 guides, 25 product entries
+5 guides, 24 product entries
 ==============================================================================
 
 Ireland's coffee culture grew up fast — flat whites outsell tea in Dublin cafés — and the €3.80 daily habit maths pushed serious machines into Irish kitchens. The home setup question spans €100 pod machines to €700 bean-to-cup automatics, with wildly different running costs: pods cost ~45c a cup, fresh beans ~28c. We compare every route to better home coffee.
@@ -1160,22 +1152,22 @@ Summary: Ireland's best coffee machines for 2026 across pods, bean-to-cup and es
 
 The €3.80 flat white habit costs serious money at scale — and the home alternative got genuinely good. This page crowns winners across the machine types rather than pretending one suits everyone: best bean-to-cup, best pod, best manual, best budget route to proper espresso. Running costs at Irish prices included, because the machine is the cheap part.
 
-### 1. De'Longhi Magnifica S (ECAM22.110.B)  [Best Bean-to-Cup Value]
-Brand: De'Longhi
-Price: ~€314
-Rating: 4.4/5 (Amazon.ie)
+### 1. Philips 3300 Series LatteGo Bean-to-Cup (EP3347/90)  [Best Bean-to-Cup]
+Brand: Philips
+Price: ~€419
+Rating: 4.2/5 (Amazon.ie)
 Type: Bean-to-cup
-Grinder: 13 settings
-Milk: Manual steam wand
+Milk: LatteGo, fully automatic
+Drinks: 6 hot and iced
 Water tank: 1.8 L
-Pressure: 15 bar
-Pros: The proven Magnifica S platform, rated by tens of thousands of owners; 13 grind settings and two cups at once; Also takes pre-ground coffee (handy for decaf)
-Cons: Simple buttons, no display menu; You froth milk yourself with the steam wand
-Verdict: The Magnifica S is the bean-to-cup machine De'Longhi has sold across Europe for years, which keeps spare parts, descaling kits and repair know-how easy to find. Its grinder has 13 settings, it can brew two cups at once and it also takes pre-ground coffee, and owners rate it 4.4 stars across tens of thousands of reviews. Controls are simple buttons rather than a screen, and milk drinks rely on the manual steam wand. At about €314 it is the cheapest bean-to-cup machine in our coffee guides and the easiest way into fresh-bean coffee every morning.
+Display: Touch
+Pros: LatteGo froths milk automatically: two parts, no tubes; Hot and iced coffees from a touch display; AquaClean filter cuts descaling (up to 5,000 cups, per Philips)
+Cons: Owner rating 4.2★ from about 230 ratings; Costs more than any pod or manual machine here
+Verdict: The bean-to-cup pick: Philips' 3300 grinds fresh beans for every cup and its LatteGo jug froths the milk itself, so a cappuccino or latte is one touch, cleaned in two parts with no tubes. It makes six hot and iced drinks from a touch display, and an AquaClean filter means far less descaling. At about €419, sold and shipped by Amazon.ie, it is the most expensive machine on this page, so it suits households that drink several milk coffees a day.
 
 ### 2. Krups Virtuoso+ Pump Espresso Machine (15 Bar)  [Best Manual Entry]
 Brand: Krups
-Price: ~€190
+Price: ~€142
 Rating: 4.4/5 (Amazon.ie)
 Type: Manual espresso
 Pressure: 15 bar
@@ -1223,9 +1215,9 @@ Pressure: 15 bar
 Power: 1080 W
 Water tank: 800 ml
 Grinder: Built-in, 250 g hopper
-Pros: €144 less than our top pick; 15 bar pressure; 1080 W power
+Pros: €249 less than our top pick; 15 bar pressure; 1080 W power
 Cons: Lowest owner rating of the picks here at 3.6★; 3.6★ owner rating is only average for this price bracket
-Verdict: Ariete's retro-styled Moderna brings 15-bar pump pressure into a similar price bracket as the Nespresso Vertuo, positioning it as a manual-espresso alternative for buyers who like the styling. Its 3.6-star owner rating is the lowest of any machine on this page, which is worth weighing honestly against the €170 asking price — it's a noticeably softer score than the Krups Virtuoso+ or the Magnifica S achieve. Buying via Amazon.ie still gives full standard returns cover, and it hasn't built up the multi-year track record that De'Longhi's proven platforms have, with owners reporting inconsistent seller support. Only worth considering if the retro design is a genuine priority; buyers focused purely on reliability and score should choose the Krups Virtuoso+ at a lower price instead.
+Verdict: Ariete's retro-styled Moderna brings 15-bar pump pressure into a similar price bracket as the Nespresso Vertuo, positioning it as a manual-espresso alternative for buyers who like the styling. Its 3.6-star owner rating is the lowest of any machine on this page, which is worth weighing honestly against the €170 asking price — it's a noticeably softer score than the Krups Virtuoso+ or the Philips 3300 achieve. Buying via Amazon.ie still gives full standard returns cover, and it hasn't built up the multi-year track record that De'Longhi's proven platforms have, with owners reporting inconsistent seller support. Only worth considering if the retro design is a genuine priority; buyers focused purely on reliability and score should choose the Krups Virtuoso+ at a lower price instead.
 
 #### What type of coffee machine actually fits how you drink coffee?
 Start from your habit, not the spec sheet: one or two cups a day, mostly black or with a splash of milk, points at a pod machine or a simple filter brewer; a household making six to ten milk-based drinks a day with different people wanting different strengths is exactly what bean-to-cup automatics were built for; and manual espresso rewards anyone who enjoys grinding and tamping with better coffee per euro than any automatic. A pod or filter setup means minimal fuss, minimal counter space and no skill required. A bean-to-cup automatic means pressing a button and getting a repeatable flat white without a queue forming before work. Manual espresso repays the time you put in but punishes anyone who wants to grab a cup and leave. None of these is objectively best; each is a poor fit for the wrong household, which is why one single machine rarely tops every list here.
@@ -1268,11 +1260,24 @@ URL: https://pickireland.best/coffee-machines/best-bean-to-cup-coffee-machines-i
 Summary: Bean-to-cup machines compared for Irish homes: DeLonghi vs Philips vs Jura, milk systems, running costs and reliability. Compared for 2026.
 ------------------------------------------------------------------------------
 
-Bean-to-cup is the Irish household sweet spot: café-adjacent coffee from fresh beans, no barista cosplay at 7am, running costs ~20c per cup below pods. The tier ladder runs from about €314 to €485, mostly buying milk automation, quietness and longevity. We compared grind quality, milk systems and the cleaning reality nobody mentions across every price point.
+Bean-to-cup is the Irish household sweet spot: café-adjacent coffee from fresh beans, no barista cosplay at 7am, running costs ~20c per cup below pods. The tier ladder runs from about €419 to €464, mostly buying milk automation, quietness and longevity. We compared grind quality, milk systems and the cleaning reality nobody mentions across every price point.
 
-### 1. Krups Arabica EA8110 Bean-to-Cup  [Most Compact Bean-to-Cup]
+### 1. Philips 3300 Series LatteGo Bean-to-Cup (EP3347/90)  [Best Overall Automatic]
+Brand: Philips
+Price: ~€419
+Rating: 4.2/5 (Amazon.ie)
+Type: Bean-to-cup
+Milk: LatteGo, fully automatic
+Drinks: 6 hot and iced
+Water tank: 1.8 L
+Display: Touch
+Pros: LatteGo froths milk automatically: two parts, no tubes; Hot and iced coffees from a touch display; AquaClean filter cuts descaling (up to 5,000 cups, per Philips)
+Cons: Owner rating 4.2★ from about 230 ratings, fewer than the Magnifica S; A bigger outlay than a pod or manual machine
+Verdict: The pick for most homes and especially for milk drinkers: Philips' LatteGo jug froths the milk itself, so a cappuccino or latte is one touch, and it cleans in two parts with no tubes. The 3300 makes six hot and iced drinks from a touch display, lets you set strength, length and froth level, and an AquaClean filter means far less descaling. At about €419 it is the cheapest automatic on this page, sold and shipped by Amazon.ie, though it has far fewer owner reviews than the Magnifica S.
+
+### 2. Krups Arabica EA8110 Bean-to-Cup  [Most Compact Bean-to-Cup]
 Brand: Krups
-Price: ~€399
+Price: ~€429
 Rating: 4.3/5 (Amazon.ie)
 Type: Bean-to-cup
 Pressure: 15 bar
@@ -1280,47 +1285,21 @@ Grinder: 3 settings
 Temperatures: 3 settings
 Water tank: 1.7 L
 Pros: Fresh-ground espresso at a button; 15-bar pump with 3 grind and 3 temperature settings; Compact 38 cm-wide footprint
-Cons: Only 3 grind settings vs 13 on the Magnifica S; Costs more than the Magnifica S
-Verdict: Krups' Arabica grinds fresh beans for every cup through a 15-bar pump and is 38 cm wide, which is its reason to be here: it fits where the other machines on this page may not. At about €399 when we last checked it costs more than the Magnifica S and has only three grind settings against the Magnifica S's thirteen, so buy it for the footprint; otherwise the Magnifica S costs less.
+Cons: Only 3 grind settings vs 13 on the Magnifica S; Sold by a third-party seller at about €429
+Verdict: Krups' Arabica grinds fresh beans for every cup through a 15-bar pump and is 38 cm wide, which is its reason to be here: it fits where the other machines on this page may not. At about €429 when we last checked it sits between the Philips 3300 and the Magnifica S on price, but it has only three grind settings against the Magnifica S's thirteen and no automatic milk, so buy it for the footprint.
 
-### 2. De'Longhi Magnifica S (ECAM22.110.B)  [Best Value Bean-to-Cup]
+### 3. De'Longhi Magnifica S (ECAM22.110.SB, silver)  [Most Proven Platform]
 Brand: De'Longhi
-Price: ~€314
+Price: ~€464
 Rating: 4.4/5 (Amazon.ie)
 Type: Bean-to-cup
 Grinder: 13 settings
 Milk: Manual steam wand
 Water tank: 1.8 L
 Pressure: 15 bar
-Pros: The proven Magnifica S platform, rated by tens of thousands of owners; 13 grind settings and two cups at once; Cheapest machine on this page
-Cons: Simple buttons, no display menu; You froth milk yourself with the steam wand
-Verdict: Europe's bestselling automatic for a reason: 13 grind settings, two cups at once and a 4.4-star rating across tens of thousands of owners. At about €314 it is also the cheapest machine on this page; milk is frothed by hand with the steam wand.
-
-### 3. Philips 5400 Series LatteGo Bean-to-Cup (EP5446/70)  [Best Flagship]
-Brand: Philips
-Price: ~€419
-Rating: 4.4/5 (Amazon.ie)
-Type: Bean-to-cup
-Milk: LatteGo, fully automatic
-Drinks: 12 one-touch
-Grinder: Ceramic, 12 steps
-Display: Touch
-Pros: 12 one-touch coffees incl. milk drinks; LatteGo milk system: two parts, no tubes; Ceramic grinder with 12 settings
-Cons: Dearest machine on this page at around €419; Owner rating 4.4★, level with the Magnifica S
-Verdict: The automatic flagship: twelve drinks at a touch, and a milk system that rinses clean in seconds.
-
-### 4. De'Longhi Magnifica Evo Next (ECAM312.80.TB)  [Best De'Longhi Milk Automatic]
-Brand: De'Longhi
-Price: ~€484
-Rating: 4.3/5 (Amazon.ie)
-Type: Bean-to-cup
-Drinks: 13 one-touch
-Milk: LatteCrema Hot automatic jug (280 ml)
-Display: 2.4" colour TFT
-Profiles: 3 users
-Pros: Automatic milk jug: cappuccino and latte at one touch; 13 drinks, 5 intensity levels, 4 sizes and 3 temperatures; Milk jug and other removable parts are dishwasher-safe
-Cons: Dearest machine on this page; Rated by a few hundred owners, far fewer than the Magnifica S
-Verdict: The Evo Next is the Magnifica for milk drinkers: its LatteCrema Hot jug froths and pours the milk itself, so a cappuccino or latte is one touch instead of a session with a steam wand. A 2.4-inch colour display handles 13 drinks, five intensity levels, four sizes and three temperatures, with three user profiles, and the 280 ml jug goes in the dishwasher. At about €484 it is the dearest machine here and has far fewer owner reviews than the Magnifica S, so buy it for the milk system.
+Pros: The long-running Magnifica S platform, with parts and descaling kits easy to find; 13 grind settings and two cups at once; Also takes pre-ground coffee (handy for decaf)
+Cons: Dearest machine on this page at around €464, from a third-party seller; You froth milk yourself with the steam wand
+Verdict: The black Magnifica S we used to recommend is no longer offered by Amazon.ie, but the same machine in silver is: 13 grind settings, two cups at once, a manual steam wand and a 4.4-star owner rating. At about €464 from a third-party seller it now costs more than the other two automatics here, so buy it if you want De'Longhi's proven platform and are happy to froth milk by hand.
 
 #### Why does grind quality matter more than milk features on a bean-to-cup machine?
 Every bean-to-cup machine grinds on demand, but not all grinders inside them are equal. Cheaper units around the €300 mark generally use a single conical steel burr with a fairly narrow adjustment range, which is fine for medium roasts but struggles with darker, oilier beans or very light ones; machines from roughly €500 upward widen that range and grind more consistently shot after shot. Inconsistent particle size is the single biggest cause of a sour or bitter cup from an otherwise capable machine. Ceramic burrs, found on some higher-tier models, run cooler and last longer than steel but cost more to replace on the rare occasion they need it. None of this shows up on a spec sheet as clearly as milk features do, which is exactly why it gets underweighted when comparing machines side by side in a shop.
@@ -1423,15 +1402,15 @@ Verdict: The volume economist: mugs not shots, brewed before you wake, ~13c each
 
 ### 5. Cuisinart Coffee Burr Grinder  [Strong Alternative]
 Brand: Cuisinart
-Price: ~€60
+Price: ~€69
 Rating: 4.0/5 (Amazon.ie)
 Pros: Burr grinder for fresher grounds
 Cons: 5 of the 6 picks here are better rated by owners; Full specs not confirmed — check the current listing before buying
-Verdict: This is a grinder, not a coffee machine — which is exactly why it's on a budget page. Pairing a €60 Cuisinart burr grinder with one of the cheaper espresso machines above gets you fresher coffee than spending the same total on a single all-in-one, though its 4.0-star owner rating is the lowest on this page. Buy it as the second half of a two-part setup rather than as a machine in its own right.
+Verdict: This is a grinder, not a coffee machine — which is exactly why it's on a budget page. Pairing a €69 Cuisinart burr grinder with one of the cheaper espresso machines above gets you fresher coffee than spending the same total on a single all-in-one, though its 4.0-star owner rating is the lowest on this page. Buy it as the second half of a two-part setup rather than as a machine in its own right.
 
 ### 6. Breville Barista Max Espresso Machine (Grinder)  [Above budget — upgrade path]
 Brand: Breville
-Price: ~€325
+Price: ~€394
 Rating: 4.2/5 (Amazon.ie)
 Running cost: €0.49/hour at €0.38/kWh
 Pressure: 15 bar
@@ -1440,8 +1419,8 @@ Water tank: 2.8 L
 Portafilter: 58 mm
 Power: 1300 W
 Pros: 15 bar pressure; Conical burr, 30 settings grinder; Owners rate it 4.2★, above our top pick's 4.1★
-Cons: 3 of the 6 picks here are better rated by owners; €265 more than our top pick
-Verdict: At €325 the Barista Max sits far outside this page's under-€150 remit, and we've kept it here only as the obvious upgrade path: it's an espresso machine with an integrated grinder, which is the thing no genuine sub-€150 machine can offer. Its 4.2-star owner rating is middling for the money. Relevant if the budget cap is soft and you'd rather buy once; ignore it entirely if €150 is a hard ceiling.
+Cons: 3 of the 6 picks here are better rated by owners; €334 more than our top pick
+Verdict: At €394 the Barista Max sits far outside this page's under-€150 remit, and we've kept it here only as the obvious upgrade path: it's an espresso machine with an integrated grinder, which is the thing no genuine sub-€150 machine can offer. Its 4.2-star owner rating is middling for the money. Relevant if the budget cap is soft and you'd rather buy once; ignore it entirely if €150 is a hard ceiling.
 
 #### What can't a coffee machine under €150 actually do?
 Under €150 in Ireland buys a legitimately good pod machine, a very capable filter brewer, or an entry 15-bar espresso machine that produces real espresso given decent technique. What it structurally cannot buy is bean-to-cup automation — an integrated grinder plus a working milk system reliably starts closer to €300, and any machine claiming both at this price is cutting corners that will show within months of daily use. The honest budget play is picking the format that genuinely suits your drink of choice, not chasing a single machine that tries to do everything cheaply and ends up doing none of it particularly well. A €120 espresso machine paired sensibly with a €30 hand grinder comfortably beats a €150 all-in-one bean-to-cup imitation on every measure that matters day to day.
@@ -1601,7 +1580,7 @@ Home espresso is a learnable fortnight, not a dark art — if the machine forgiv
 
 ### 1. Krups Virtuoso+ Pump Espresso Machine (15 Bar)  [Best First Espresso]
 Brand: Krups
-Price: ~€190
+Price: ~€142
 Rating: 4.4/5 (Amazon.ie)
 Type: Manual espresso
 Pressure: 15 bar
@@ -1614,20 +1593,20 @@ Verdict: The beginner-friendly manual: flow-stop takes the guesswork out of the 
 
 ### 2. Chefman CraftBrew 15-Bar Espresso Machine  [Best Guided Starter]
 Brand: Chefman
-Price: ~€96
+Price: ~€111
 Rating: 4.2/5 (Amazon.ie)
 Type: Manual espresso
 Pressure: 15 bar
 Display: Digital touchscreen
 Milk: Steam wand
-Pros: Touchscreen guides beginners; 15-bar pump + wand under €100; Modern looks
+Pros: Touchscreen guides beginners; 15-bar pump + steam wand; Modern looks
 Cons: Newer brand in Ireland; Small tank
 Verdict: The guided starter: touchscreen hand-holding makes first espresso shots much less scary.
 
 ### 3. Quest 15-Bar Espresso Machine  [Cheapest Full Kit]
 Brand: Quest
 Price: ~€78
-Rating: 4.1/5 (Amazon.ie)
+Rating: 4.2/5 (Amazon.ie)
 Running cost: €0.42/hour at €0.38/kWh
 Type: Manual espresso
 Pressure: 15 bar
@@ -1652,18 +1631,18 @@ Pros: Original line = cheap 3rd-party pods; Tiny footprint; Fast heat-up
 Cons: Small water tank; Espresso sizes only
 Verdict: The smart pod choice: the open Original ecosystem keeps per-cup costs honest forever.
 
-### 5. De'Longhi Magnifica S (ECAM22.110.B)  [Skip-the-Learning Automatic]
-Brand: De'Longhi
-Price: ~€314
-Rating: 4.4/5 (Amazon.ie)
+### 5. Philips 3300 Series LatteGo Bean-to-Cup (EP3347/90)  [Skip-the-Learning Automatic]
+Brand: Philips
+Price: ~€419
+Rating: 4.2/5 (Amazon.ie)
 Type: Bean-to-cup
-Grinder: 13 settings
-Milk: Manual steam wand
+Milk: LatteGo, fully automatic
+Drinks: 6 hot and iced
 Water tank: 1.8 L
-Pressure: 15 bar
-Pros: Grinds and brews at a touch: no tamping or dosing to learn; 13 grind settings, and it also takes pre-ground coffee; Rated 4.4★ by tens of thousands of owners
-Cons: Costs more than any manual machine here; You still froth milk yourself with the wand
-Verdict: If the learning curve is the problem, skip it: the De'Longhi Magnifica S grinds the beans and brews at a touch, with no tamping or dosing. At about €314 it costs more than the manual machines on this page, but there is no separate grinder to buy. Milk is still frothed by hand with its steam wand.
+Display: Touch
+Pros: Grinds and brews at a touch: no tamping or dosing to learn; LatteGo froths milk automatically, so no steam wand to master; Sold and shipped by Amazon.ie
+Cons: Costs more than any manual machine here; Owner rating 4.2★ from about 230 ratings
+Verdict: If the learning curve is the problem, skip it: the Philips 3300 grinds the beans and brews at a touch, with no tamping or dosing, and its LatteGo jug froths the milk for you too. At about €419 it costs more than the manual machines on this page, but there is no separate grinder to buy.
 
 #### Why does the grinder matter more than the espresso machine for beginners?
 A beginner will improve their coffee more by buying a €50–60 burr grinder than by spending the same money upgrading from one entry espresso machine to a slightly better one. Pre-ground coffee stales within days of the bag being opened and grinds to a single fixed size that may not suit a given machine's basket at all, which caps how good any shot can be regardless of pump pressure or boiler quality underneath it. A basic conical burr grinder, hand-cranked or electric, lets a beginner adjust grind size to fix a sour or bitter shot on the spot — the single most common early troubleshooting step anyone learns. Anyone budgeting for a first espresso machine should treat the grinder as a required line item from the start, not an optional upgrade to consider later once money allows.
@@ -1703,7 +1682,7 @@ A: Roughly monthly with regular use on the harder water found across much of the
 ==============================================================================
 # CATEGORY: Dehumidifiers
 URL: https://pickireland.best/dehumidifiers/
-5 guides, 22 product entries
+5 guides, 19 product entries
 ==============================================================================
 
 Ireland's damp climate makes dehumidifiers less a luxury than a household appliance category of their own: condensation on windows, mould creeping into corners, laundry that takes two days to dry indoors. The right machine fixes all three for cents per day. We compare compressor and desiccant models across every budget and room size, with running costs at Irish electricity rates.
@@ -1731,7 +1710,7 @@ URL: https://pickireland.best/dehumidifiers/best-dehumidifiers-ireland.html
 Summary: Ireland's best dehumidifiers compared: extraction, running costs at Irish electricity rates, noise and laundry drying. Compared for 2026.
 ------------------------------------------------------------------------------
 
-We compared the dehumidifiers Irish households actually buy — on extraction rates, electricity cost per litre removed, noise, and how fast they dry a winter washing load. The five below run from about €130 to €215. One spoiler: the brand that dominates this market (Meaco) earns its position, but it isn't the right answer for every room.
+We compared the dehumidifiers Irish households actually buy — on extraction rates, electricity cost per litre removed, noise, and how fast they dry a winter washing load. The four below run from about €130 to €230. One spoiler: the brand that dominates this market (Meaco) earns its position, but it isn't the right answer for every room.
 
 ### 1. MeacoDry Arete One 10L Dehumidifier & HEPA Air Purifier  [Best Overall]
 Brand: Meaco
@@ -1745,11 +1724,11 @@ Tank: 2.5 L
 Power: 151 W
 Pros: Quiet enough for a bedroom at 35 dB; H13 HEPA air purifier built in; 6-hour laundry mode and 5-year warranty
 Cons: Premium price for a 10 L unit; 2.5 L tank fills fast in severe damp
-Verdict: The Arete One 10L earns Best Overall because it does the two jobs an Irish home most often needs from one box: it pulls up to 10 litres a day out of the air and pushes that air through a built-in H13 HEPA filter, so damp and airborne dust, pollen and spores are dealt with together. Meaco rates it at 35 dB, quiet enough to run in a bedroom, and it draws 151 W, so it can be left running through a wet winter without a big bill. A 6-hour laundry mode switches itself off, and it is sold and shipped by Meaco Ireland with a 5-year warranty. At around €215 it is the dearest machine on this page and the 2.5-litre tank fills quickly in a genuinely wet house, where the 20-litre Pro Breeze below copes better. Best for buyers who want quiet, low-running-cost dehumidifying with air cleaning thrown in.
+Verdict: The Arete One 10L earns Best Overall because it does the two jobs an Irish home most often needs from one box: it pulls up to 10 litres a day out of the air and pushes that air through a built-in H13 HEPA filter, so damp and airborne dust, pollen and spores are dealt with together. Meaco rates it at 35 dB, quiet enough to run in a bedroom, and it draws 151 W, so it can be left running through a wet winter without a big bill. A 6-hour laundry mode switches itself off, and it is sold and shipped by Meaco Ireland with a 5-year warranty. At around €215 it costs a little less than the 20-litre Pro Breeze below, but the 2.5-litre tank fills quickly in a genuinely wet house, where the 20-litre Pro Breeze below copes better. Best for buyers who want quiet, low-running-cost dehumidifying with air cleaning thrown in.
 
 ### 2. Pro Breeze 20L OmniDry Smart Dehumidifier  [Best Big-Capacity Pick]
 Brand: Pro Breeze
-Price: ~€190
+Price: ~€230
 Rating: 4.4/5 (Amazon.ie)
 Extraction: 20 L/day
 Type: Compressor
@@ -1758,34 +1737,20 @@ Laundry mode: Yes
 Tank: 2 L + drain hose
 Pros: 20 L/day extraction with a humidity sensor; Under 38 dB, fine to run overnight; Drain hose for continuous running
 Cons: Compressor output drops in cold, unheated rooms; No HEPA filter, unlike the Meaco
-Verdict: Pro Breeze's OmniDry pulls up to 20 litres a day, enough for a whole floor or a house drying laundry indoors, and holds a 4.4-star rating from more than 780 Amazon.ie owners at around €190. It runs under 38 dB, lets you set a target humidity, and a drain hose lets it run continuously. Like every compressor unit it slows in a cold, unheated room, and it has no HEPA filter, which is where the Meaco above earns its place.
+Verdict: Pro Breeze's OmniDry pulls up to 20 litres a day, enough for a whole floor or a house drying laundry indoors, and holds a 4.4-star rating from more than 780 Amazon.ie owners at around €230. It runs under 38 dB, lets you set a target humidity, and a drain hose lets it run continuously. Like every compressor unit it slows in a cold, unheated room, and it has no HEPA filter, which is where the Meaco above earns its place.
 
-### 3. Masterplug 3-in-1 Smart Dehumidifier 12L  [Best Smart 3-in-1]
-Brand: Masterplug
-Price: ~€173
-Rating: 4.4/5 (Amazon.ie)
-Running cost: €0.07/hour at €0.38/kWh
-Extraction: 12 L/day
-Extras: Purifier + ioniser
-Smart: WiFi app
-Defrost: Auto
-Power: 185 W
-Pros: Dehumidifies, purifies and ionises; WiFi scheduling from your phone; Auto-defrost for cold rooms
-Cons: Mid-size tank; Newer product line
-Verdict: Three functions in one box — dehumidifying, air purifying and ionising — means this Masterplug can replace more than one appliance, and WiFi app control lets you schedule runs remotely, at €173, about €53 less than our Meaco top pick. Auto-defrost keeps it working properly in colder rooms without manual intervention. Its 12-litre-a-day extraction sits in the middle of this list rather than at the top, and the tank size is unremarkable rather than a strength. As a newer product line, it doesn't yet carry the multi-year reputation that Meaco has built. A good fit for anyone wanting combined purifying and dehumidifying functions with smart scheduling at a mid-range price; those chasing maximum single-function extraction should look at the Pro Breeze.
-
-### 4. HOMCOM 12L/Day Dehumidifier (Continuous Drainage)  [Challenger Pick]
+### 3. HOMCOM 12L/Day Dehumidifier (Continuous Drainage)  [Challenger Pick]
 Brand: HOMCOM
-Price: ~€147
+Price: ~€132
 Rating: 4.6/5 (Amazon.ie)
 Running cost: €0.08/hour at €0.38/kWh
 Extraction: 12 L/day
 Power: 210 W
-Pros: €68 less than our top pick; 12 L/day extraction; Strong 4.6★ owner rating
+Pros: €83 less than our top pick; 12 L/day extraction; Strong 4.6★ owner rating
 Cons: Matches our top pick's 4.6★ owner rating
-Verdict: Twelve litres a day of extraction with a continuous drainage option puts this HOMCOM's specs close to the pricier Masterplug and Meaco Arete above, but at roughly €147 it costs meaningfully less than either. Its 4.6-star owner rating is actually higher than several machines ranked above it here, and buying through Amazon.ie keeps the warranty and returns process straightforward. It hasn't taken our top overall spot because it lacks the HEPA purification and app scheduling that set the Meaco Arete apart, so it's a specs-and-price play rather than a features play. Worth comparing closely against the Masterplug if smart features aren't essential; a strong option for anyone who wants solid extraction without paying for extras.
+Verdict: Twelve litres a day of extraction with a continuous drainage option puts this HOMCOM's specs close to the pricier Meaco Arete above, but at roughly €132 it costs meaningfully less. Its 4.6-star owner rating is actually higher than several machines ranked above it here, and buying through Amazon.ie keeps the warranty and returns process straightforward. It hasn't taken our top overall spot because it lacks the HEPA purification and app scheduling that set the Meaco Arete apart, so it's a specs-and-price play rather than a features play. Worth comparing closely against the Masterplug if smart features aren't essential; a strong option for anyone who wants solid extraction without paying for extras.
 
-### 5. OKYUK 10L/Day Compressor Dehumidifier (30 m²)  [Notable Mention]
+### 4. OKYUK 10L/Day Compressor Dehumidifier (30 m²)  [Notable Mention]
 Brand: OKYUK
 Price: ~€130
 Rating: 4.4/5 (Amazon.ie)
@@ -1795,7 +1760,7 @@ Tank: 2.5 L
 Noise: 32 dB (sleep mode)
 Pros: €85 less than our top pick; Quiet 32 dB sleep mode; 24-hour timer and auto shut-off
 Cons: Lesser-known brand; Our top pick still rates higher with owners at 4.6★
-Verdict: OKYUK's 10-litre compressor unit is sized for rooms up to 30 m², with a 2.5-litre tank that shuts the machine off when full and a 24-hour timer for running it while you're out. Its sleep mode is rated at 32 dB, and owners give it 4.4 stars. At €130 it costs about €96 less than our Meaco top pick, but it's a lesser-known brand without Meaco's years of track record on durability. A sensible mid-budget pick for a single damp room; buyers wanting the best-proven machine should still default to the Meaco Arete.
+Verdict: OKYUK's 10-litre compressor unit is sized for rooms up to 30 m², with a 2.5-litre tank that shuts the machine off when full and a 24-hour timer for running it while you're out. Its sleep mode is rated at 32 dB, and owners give it 4.4 stars. At €130 it costs about €85 less than our Meaco top pick, but it's a lesser-known brand without Meaco's years of track record on durability. A sensible mid-budget pick for a single damp room; buyers wanting the best-proven machine should still default to the Meaco Arete.
 
 #### What humidity level actually means you need a dehumidifier?
 A €10 hygrometer from any hardware shop or Amazon.ie tells you your room's relative humidity in seconds, and that number matters more than any spec sheet. Irish indoor air comfortably sits at 40–50% RH; once a room holds above 60% for more than a day or two, mould has everything it needs. Target a machine with a humidistat that can be set to 50–55%. Most people who buy a dehumidifier are guessing — they bought because a window steamed up or a wardrobe smelled musty, not because they measured anything. Getting the reading first is what stops the unit churning away on a timer that has no idea what the room actually needs, costing money long after the air is dry.
@@ -1856,8 +1821,8 @@ Verdict: The bedroom and apartment pick: whisper-quiet condensation control from
 
 ### 2. Morphy Richards PureFresh Compact Dehumidifier  [Best Brand Mini]
 Brand: Morphy Richards
-Price: ~€49
-Rating: 4.3/5 (Amazon.ie)
+Price: ~€58
+Rating: 4.2/5 (Amazon.ie)
 Tank: 0.9 L
 Noise: Quiet
 Extras: Ambient light
@@ -1921,11 +1886,11 @@ URL: https://pickireland.best/dehumidifiers/best-20l-dehumidifiers-large-homes-i
 Summary: High-capacity dehumidifiers for large or very damp Irish houses — extraction rates from 12L to 20L a day, continuous drainage and running costs compared.
 ------------------------------------------------------------------------------
 
-Older Irish housing stock — solid walls, single glazing, suspect ventilation — can produce damp faster than small machines remove it. For 4+ bedrooms, persistent mould or post-leak drying, you want 20–25L of daily extraction, a big tank or hose drainage, and efficiency that doesn't punish all-day running. These four are the heavy lifters we could confirm in stock.
+Older Irish housing stock — solid walls, single glazing, suspect ventilation — can produce damp faster than small machines remove it. For 4+ bedrooms, persistent mould or post-leak drying, you want 20–25L of daily extraction, a big tank or hose drainage, and efficiency that doesn't punish all-day running. These three are the heavy lifters we could confirm in stock.
 
 ### 1. Pro Breeze 20L OmniDry Smart Dehumidifier  [Best 20L Overall]
 Brand: Pro Breeze
-Price: ~€190
+Price: ~€230
 Rating: 4.4/5 (Amazon.ie)
 Extraction: 20 L/day
 Type: Compressor
@@ -1934,7 +1899,7 @@ Laundry mode: Yes
 Tank: 2 L + drain hose
 Pros: 20 L/day extraction with a humidity sensor; Under 38 dB, fine to run overnight; Drain hose for continuous running
 Cons: Compressor output drops in cold, unheated rooms; No HEPA filter for airborne spores
-Verdict: The 20-litre pick for a large or damp house: Pro Breeze's OmniDry pulls up to 20 litres a day, runs under 38 dB, lets you set a target humidity and takes a drain hose for continuous running. More than 780 Amazon.ie owners rate it 4.4 stars, at around €190. Compressor units lose output in cold rooms, so run it where the heating is on.
+Verdict: The 20-litre pick for a large or damp house: Pro Breeze's OmniDry pulls up to 20 litres a day, runs under 38 dB, lets you set a target humidity and takes a drain hose for continuous running. More than 780 Amazon.ie owners rate it 4.4 stars, at around €230. Compressor units lose output in cold rooms, so run it where the heating is on.
 
 ### 2. MeacoDry Arete One 20L Dehumidifier & HEPA Air Purifier  [Best Quiet Premium Pick]
 Brand: Meaco
@@ -1950,30 +1915,16 @@ Pros: 20 L/day at 38 dB, quiet for its size; H13 HEPA air purifier built in; Lau
 Cons: Dearest machine on this page; Heavier than the 12 L units at 15 kg
 Verdict: The quiet premium choice for a whole house: Meaco rates the 20-litre Arete One at 38 dB, it pulls up to 20 litres a day, pushes the air through a built-in H13 HEPA filter and has a 4.8-litre tank, so it can run longer between emptying. It draws 204 W and is sold by Meaco Ireland with a 5-year warranty. At around €307 it costs clearly more than the Pro Breeze, which matches its extraction for less; pay the difference for the lower noise and the air purifier.
 
-### 3. Masterplug 3-in-1 Smart Dehumidifier 12L  [Best Smart Large]
-Brand: Masterplug
-Price: ~€173
-Rating: 4.4/5 (Amazon.ie)
-Running cost: €0.07/hour at €0.38/kWh
-Extraction: 12 L/day
-Extras: Purifier + ioniser
-Smart: WiFi app
-Defrost: Auto
-Power: 185 W
-Pros: Dehumidifies, purifies and ionises; WiFi scheduling from your phone; Auto-defrost for cold rooms
-Cons: Mid-size tank; Newer product line
-Verdict: The smart all-rounder: three appliances in one box, scheduled from your phone.
-
-### 4. Devology 12L/Day Digital Dehumidifier (2.5L Tank)  [Reader Favourite]
+### 3. Devology 12L/Day Digital Dehumidifier (2.5L Tank)  [Reader Favourite]
 Brand: Devology
 Price: ~€86
 Rating: 4.3/5 (Amazon.ie)
 Extraction: 12 L/day
 Tank: 2.5 L
 Display: Digital humidity
-Pros: €104 less than our top pick; 12 L/day extraction; 2.5 L tank
-Cons: 3 of the 4 picks here are better rated by owners; Not our category winner — compare against the Pro Breeze 20L OmniDry
-Verdict: Devology's 12L/day unit costs about €86, far less than our €190 Pro Breeze pick, and owners rate it 4.3 stars. The reason it isn't first on a page about large, damp homes is extraction: 12 litres a day against 20 is a meaningful gap once you're covering a whole house rather than one floor, and its 2.5-litre tank needs emptying more often. Good value for a single damp room; undersized for the job this page is about.
+Pros: €144 less than our top pick; 12 L/day extraction; 2.5 L tank
+Cons: 2 of the 3 picks here are better rated by owners; Not our category winner — compare against the Pro Breeze 20L OmniDry
+Verdict: Devology's 12L/day unit costs about €86, far less than our €230 Pro Breeze pick, and owners rate it 4.3 stars. The reason it isn't first on a page about large, damp homes is extraction: 12 litres a day against 20 is a meaningful gap once you're covering a whole house rather than one floor, and its 2.5-litre tank needs emptying more often. Good value for a single damp room; undersized for the job this page is about.
 
 #### How many litres a day of extraction does a 4-bedroom Irish house need?
 A 4-bedroom Irish semi with normal occupancy — cooking, showering, drying the odd load of washing indoors — generates several litres of airborne moisture a day before you even factor in a damp problem. A single 20L/day-rated unit placed centrally, on a landing or in a hallway with doors left ajar, can realistically manage a house this size, though the lab-rated figure assumes 80% humidity and you'll see less in practice. For a genuinely damp house, or one with a basement, converted attic or ground floor that stays noticeably colder than upstairs, two units — one per floor — will dry the place faster and more evenly than one large machine trying to pull air through stairwells and closed doors from a single point.
@@ -2016,11 +1967,11 @@ URL: https://pickireland.best/dehumidifiers/best-dehumidifiers-drying-clothes-ir
 Summary: Dry washing indoors overnight for cents: the best laundry-mode dehumidifiers in Ireland vs tumble dryer costs. Compared for 2026.
 ------------------------------------------------------------------------------
 
-Eight months a year, the Irish washing line is theoretical. A tumble dryer costs roughly €1.30–1.80 per load at current rates; a dehumidifier in laundry mode dries the same load overnight for about 6–10 cents — gentler on clothes, with zero condensation soaking your walls. These six have the strongest dedicated laundry performance we compared.
+Eight months a year, the Irish washing line is theoretical. A tumble dryer costs roughly €1.30–1.80 per load at current rates; a dehumidifier in laundry mode dries the same load overnight for about 6–10 cents — gentler on clothes, with zero condensation soaking your walls. These five have the strongest dedicated laundry performance we compared.
 
 ### 1. Pro Breeze 20L OmniDry Smart Dehumidifier  [Best Laundry Performance]
 Brand: Pro Breeze
-Price: ~€190
+Price: ~€230
 Rating: 4.4/5 (Amazon.ie)
 Extraction: 20 L/day
 Type: Compressor
@@ -2028,7 +1979,7 @@ Noise: Under 38 dB
 Laundry mode: Yes
 Tank: 2 L + drain hose
 Pros: 20 L/day extraction for big washing loads; Under 38 dB — fine to leave running overnight; Drain hose for continuous running
-Cons: Compressor output drops in cold, unheated rooms; €190: the Masterplug and Pro Breeze 12 L picks cost less
+Cons: Compressor output drops in cold, unheated rooms; €230: the Pro Breeze 12 L pick costs less
 Verdict: The big-load laundry pick: 20 litres a day, a laundry setting and quiet enough to run overnight — best in a heated room.
 
 ### 2. MeacoDry Arete One 10L Dehumidifier & HEPA Air Purifier  [Best Quiet Overnight]
@@ -2045,21 +1996,7 @@ Pros: Quiet enough for a bedroom at 35 dB; H13 HEPA air purifier built in; 6-hou
 Cons: Premium price for a 10 L unit; 2.5 L tank fills fast in severe damp
 Verdict: Built for running overnight: Meaco rates it at 35 dB, its laundry mode runs for 6 hours and then switches off, and it draws 151 W. The H13 HEPA filter is a bonus in a bedroom. At 10 litres a day it dries a load more slowly than our 20-litre top pick.
 
-### 3. Masterplug 3-in-1 Smart Dehumidifier 12L  [Best Smart Scheduling]
-Brand: Masterplug
-Price: ~€173
-Rating: 4.4/5 (Amazon.ie)
-Running cost: €0.07/hour at €0.38/kWh
-Extraction: 12 L/day
-Extras: Purifier + ioniser
-Smart: WiFi app
-Defrost: Auto
-Power: 185 W
-Pros: Dehumidifies, purifies and ionises; WiFi scheduling from your phone; Auto-defrost for cold rooms
-Cons: Mid-size tank; Newer product line
-Verdict: The smart all-rounder: three appliances in one box, scheduled from your phone.
-
-### 4. MeacoDry Arete One 6L Dehumidifier & Air Purifier  [Best Small-Space Laundry]
+### 3. MeacoDry Arete One 6L Dehumidifier & Air Purifier  [Best Small-Space Laundry]
 Brand: Meaco
 Price: ~€169
 Rating: 4.4/5 (Amazon.ie)
@@ -2073,18 +2010,18 @@ Pros: 32 dB — genuinely sleep-through quiet; Compact footprint; Meaco reliabil
 Cons: 6 L/day suits smaller spaces; No app control
 Verdict: The bedroom and apartment pick: whisper-quiet condensation control from the most trusted brand.
 
-### 5. Pro Breeze OmniDry 12L/Day Dehumidifier  [Solid Backup Choice]
+### 4. Pro Breeze OmniDry 12L/Day Dehumidifier  [Solid Backup Choice]
 Brand: Pro Breeze
-Price: ~€131
+Price: ~€150
 Rating: 4.5/5 (Amazon.ie)
 Running cost: €0.08/hour at €0.38/kWh
 Extraction: 12 L/day
 Power: 200 W
-Pros: €59 less than our top pick; 12 L/day extraction
+Pros: €80 less than our top pick; 12 L/day extraction
 Cons: Extracts 8 L/day less than our top pick; Rated 4.5★ by owners, a touch above our top pick's 4.4★
-Verdict: Pro Breeze's 12-litre OmniDry is the smaller sibling of our 20-litre laundry pick, and at €131 against €190 it's the cheaper way into the same brand. It extracts 12 litres a day rather than 20, so a full family wash takes longer to dry, though owners rate it 4.5 stars, a touch above the bigger model. Both are compressor units, which lose output below about 15°C, so either works best in a heated utility room. A good fit for couples or smaller loads; larger households should take the 20-litre model.
+Verdict: Pro Breeze's 12-litre OmniDry is the smaller sibling of our 20-litre laundry pick, and at €150 against €230 it's the cheaper way into the same brand. It extracts 12 litres a day rather than 20, so a full family wash takes longer to dry, though owners rate it 4.5 stars, a touch above the bigger model. Both are compressor units, which lose output below about 15°C, so either works best in a heated utility room. A good fit for couples or smaller loads; larger households should take the 20-litre model.
 
-### 6. Meaco MeacoDry ABC 12L (Ultra-Quiet)  [Strong Alternative]
+### 5. Meaco MeacoDry ABC 12L (Ultra-Quiet)  [Strong Alternative]
 Brand: Meaco
 Price: ~€199
 Rating: 4.7/5 (Amazon.ie)
@@ -2093,9 +2030,9 @@ Extraction: 12 L/day
 Noise: 36–40 dB
 Tank: 2.6 L
 Power: 165 W
-Pros: €199 — 5th-cheapest of the 6 picks here; 12 L/day extraction; 36–40 dB noise
-Cons: €9 more than our top pick, and extracts 12 L/day rather than 20
-Verdict: The MeacoDry ABC comes from a brand with a genuine track record in Ireland, and its 4.7-star owner rating is higher than our top pick's 4.4. It extracts 12 litres a day against the Pro Breeze's 20, so big family loads take longer, but at 36–40 dB it is just as easy to live beside. Like the Pro Breeze it's a compressor unit, so it slows down in a cold room. At €199 against €190, pick it if you value Meaco's record over raw extraction.
+Pros: €199 — 3rd-cheapest of the 5 picks here; 12 L/day extraction; 36–40 dB noise
+Cons: Extracts 12 L/day rather than our top pick's 20
+Verdict: The MeacoDry ABC comes from a brand with a genuine track record in Ireland, and its 4.7-star owner rating is higher than our top pick's 4.4. It extracts 12 litres a day against the Pro Breeze's 20, so big family loads take longer, but at 36–40 dB it is just as easy to live beside. Like the Pro Breeze it's a compressor unit, so it slows down in a cold room. At €199 it also costs €31 less than the Pro Breeze, so pick it if you value Meaco's record and a lower price over raw extraction.
 
 #### How much water does one wash load actually release into the air?
 A full load spun at 1200–1400rpm still holds roughly 1.5–2.5 litres of residual water depending on fabric mix — towels and denim hold more, synthetics less. That water has to go somewhere: into a tumble dryer's exhaust or heat pump condenser, or into the room's air if you're drying on an airer, where a dehumidifier then has to pull it back out. A mid-size 8–12L/day unit comfortably handles one load's worth within a single overnight run. That's why laundry-mode dehumidifiers are sized the way they are — the extraction rate isn't really about the whole room, it's about matching what one wash load releases into the air over six to eight hours. It also explains why a single small load barely challenges a mid-size unit, while back-to-back laundry days can genuinely fill a tank or push a continuous-drain hose close to its working limit.
@@ -2154,19 +2091,16 @@ Pros: Quiet enough for a bedroom at 35 dB; H13 HEPA air purifier built in; 6-hou
 Cons: Premium price for a 10 L unit; 2.5 L tank fills fast in severe damp
 Verdict: For mould, this is the pick: 10 litres a day of extraction to take away the damp that feeds it, plus a built-in H13 HEPA filter to catch airborne spores, in one 35 dB machine sold by Meaco Ireland with a 5-year warranty. The 2.5-litre tank means daily emptying in a badly affected room.
 
-### 2. Masterplug 3-in-1 Smart Dehumidifier 12L  [Best Purifier Combo]
-Brand: Masterplug
-Price: ~€173
-Rating: 4.4/5 (Amazon.ie)
-Running cost: €0.07/hour at €0.38/kWh
+### 2. Pro Breeze OmniDry 12L/Day Dehumidifier  [Best Value 12L]
+Brand: Pro Breeze
+Price: ~€150
+Rating: 4.5/5 (Amazon.ie)
+Running cost: €0.08/hour at €0.38/kWh
 Extraction: 12 L/day
-Extras: Purifier + ioniser
-Smart: WiFi app
-Defrost: Auto
-Power: 185 W
-Pros: Dehumidifies, purifies and ionises; WiFi scheduling from your phone; Auto-defrost for cold rooms
-Cons: Mid-size tank; Newer product line
-Verdict: The smart all-rounder: three appliances in one box, scheduled from your phone.
+Power: 200 W
+Pros: Automatic humidity sensor with display; 24-hour timer; 12 L/day for €80 less than the Pro Breeze 20L
+Cons: No HEPA filter, unlike the Meaco Arete One; Compressor output drops in cold rooms
+Verdict: For a damp bedroom or box room, Pro Breeze's 12-litre OmniDry holds humidity down with an automatic humidity sensor and a 24-hour timer, and owners rate it 4.5 stars across thousands of reviews. At about €150 it is the cheapest way on this page to keep a room below the level mould needs, but it has no HEPA filter for spores, and like any compressor unit it slows down below about 15°C. Pair it with heating in winter; for filtration, the Meaco Arete One is the pick.
 
 ### 3. Meaco MeacoDry ABC 12L (Ultra-Quiet)  [Best Quiet Meaco Alternative]
 Brand: Meaco
@@ -2183,7 +2117,7 @@ Verdict: Meaco's ABC 12L has the highest owner rating on this page, 4.7 stars fr
 
 ### 4. Pro Breeze 20L OmniDry Smart Dehumidifier  [Best Big-Room Extraction]
 Brand: Pro Breeze
-Price: ~€190
+Price: ~€230
 Rating: 4.4/5 (Amazon.ie)
 Extraction: 20 L/day
 Type: Compressor
@@ -2192,7 +2126,7 @@ Laundry mode: Yes
 Tank: 2 L + drain hose
 Pros: 20 L/day extraction with a humidity sensor; Under 38 dB, fine to run overnight; Drain hose for continuous running
 Cons: Compressor output drops in cold, unheated rooms; No HEPA filter for airborne spores
-Verdict: Pro Breeze's OmniDry pulls up to 20 litres a day, and holds a 4.4-star rating from more than 780 Amazon.ie owners at around €190. It runs under 38 dB, measures room humidity so you can set a target level, and a drain hose lets it run continuously in a damp room. Like every compressor unit it slows in a cold, unheated space, and it has no HEPA filter, so our Meaco pick remains the better choice where visible mould and spores are the concern.
+Verdict: Pro Breeze's OmniDry pulls up to 20 litres a day, and holds a 4.4-star rating from more than 780 Amazon.ie owners at around €230. It runs under 38 dB, measures room humidity so you can set a target level, and a drain hose lets it run continuously in a damp room. Like every compressor unit it slows in a cold, unheated space, and it has no HEPA filter, so our Meaco pick remains the better choice where visible mould and spores are the concern.
 
 #### Why does mould need humidity above 60% to spread?
 Mould spores are present in essentially all air, indoors and out — the question is never whether they exist in your house but whether conditions let them germinate. Below roughly 60% relative humidity, sustained, most common household mould species can't establish a colony on an ordinary surface; above 70%, held for days, growth becomes close to inevitable given a food source, and painted plaster, wallpaper paste and timber all qualify. This is why the advice isn't 'reduce dampness' in the abstract but a specific number: get the room to 50–55% and hold it there with a humidistat, rather than running a dehumidifier occasionally and hoping. Spot-checking with a cheap hygrometer in the worst-affected room tells you whether you're actually below the threshold or just assuming you are.
@@ -2232,7 +2166,7 @@ A: Often yes, because they solve different timescales of the same problem. An ex
 ==============================================================================
 # CATEGORY: Electric Bikes
 URL: https://pickireland.best/electric-bikes/
-5 guides, 15 product entries
+5 guides, 13 product entries
 ==============================================================================
 
 Ireland is quietly becoming an e-bike country: the Cycle to Work scheme covers e-bikes up to €1,500, fuel and parking costs keep climbing, and EU-legal pedelecs (250 W, assist to 25 km/h) need no licence, tax or insurance. We compare every e-bike worth buying on Amazon.ie — from €459 folders to 1,440 Wh range flagships at €2,000.
@@ -2283,18 +2217,6 @@ Tier: Flagship
 Pros: 1440 Wh: double most rivals; Genuine all-week range; Flagship components
 Cons: €2,000 territory; Very heavy
 Verdict: At 1440Wh, the battery on this Fafrees is roughly double the capacity of most other e-bikes on this list, translating into range built for a full week of commuting between charges rather than the usual few days. Components across the board are pitched at flagship level to match that battery size. All of that pushes the price into the €2,000 range, the highest here, and the bike itself is very heavy — even more so than the already-substantial ENGWE fat folders — a real factor if you need to carry it up steps or into storage regularly. Suited to riders who want to charge as rarely as possible and don't mind the weight; most commuters will find the ENGWE models cover their needs for considerably less money.
-
-### 3. ENGWE 20"×4.0 Fat Step-Through E-Bike (7-Speed)  [Best Step-Through]
-Brand: ENGWE
-Price: ~€1149
-Rating: 4.5/5 (Amazon.ie)
-Frame: Low step-through
-Tyres: 20×4.0 fat
-Gears: 7-speed
-Fit: Skirts, coats, easy mount
-Pros: Step-through — easiest mounting; Fat tyres smooth Irish roads; 7 gears for hills
-Cons: Smaller wheels feel speed bumps; Style splits opinion
-Verdict: The low step-through frame is the reason to pick this over the other ENGWE models: mounting and dismounting is far easier in a skirt, a long coat, or if bending a leg over a high crossbar is uncomfortable. Fat 20x4.0 tyres smooth out rough Irish road surfaces, and 7 gears give enough range to manage hills without a motor doing all the work. The trade-off with smaller 20-inch wheels is that they transmit speed bumps and potholes more directly than the bigger wheels on other models, and the fat-tyre, step-through look is distinctive enough that it won't suit everyone's taste. Ideal for riders who prioritise easy mounting and comfort over top-spec range or a conventional bike silhouette.
 
 #### How do you actually pick the right e-bike category for your commute?
 Work out which category you need before comparing wattage and battery size. A flat 4km commute on quiet roads barely needs assistance, so a mid-range hub-motor bike is plenty; add hills, headwind or 10km-plus each way and torque starts to matter more than top speed; apartment living or a shared hallway points toward a folding frame; and weekend trail riding needs wider tyres, more suspension travel and a frame rated for repeated impact. The four bikes below span very different use cases, and the best one depends entirely on yours. Skipping this step is why so many Irish e-bike buyers end up swapping bikes within a year: the spec sheet was good, the category was wrong.
@@ -2580,21 +2502,9 @@ URL: https://pickireland.best/electric-bikes/best-commuter-electric-bikes-irelan
 Summary: The best commuter e-bikes in Ireland for daily, year-round riding: integrated lights, mudguards, racks and real range. 2026 comparison.
 ------------------------------------------------------------------------------
 
-A proper commuter e-bike earns its keep every single weekday: integrated lights you never charge, mudguards that keep work clothes dry, a rack for the laptop bag, and a lock-friendly frame. We compared three commute-ready machines on the boring details that decide whether you're still riding in February — not just the spec-sheet heroes.
+A proper commuter e-bike earns its keep every single weekday: integrated lights you never charge, mudguards that keep work clothes dry, a rack for the laptop bag, and a lock-friendly frame. We compared two commute-ready machines on the boring details that decide whether you're still riding in February — not just the spec-sheet heroes.
 
-### 1. ENGWE 20"×4.0 Fat Step-Through E-Bike (7-Speed)  [Best Comfort Commuter]
-Brand: ENGWE
-Price: ~€1149
-Rating: 4.5/5 (Amazon.ie)
-Frame: Low step-through
-Tyres: 20×4.0 fat
-Gears: 7-speed
-Fit: Skirts, coats, easy mount
-Pros: Step-through — easiest mounting; Fat tyres smooth Irish roads; 7 gears for hills
-Cons: Smaller wheels feel speed bumps; Style splits opinion
-Verdict: The accessibility champion: swing a leg through, not over — comfort-first fat-tyre riding.
-
-### 2. Fafrees 26" Hailong-One E-Bike  [Best Classic Commuter]
+### 1. Fafrees 26" Hailong-One E-Bike  [Best Classic Commuter]
 Brand: Fafrees
 Price: ~€699
 Rating: 5.0/5 (Amazon.ie)
@@ -2607,10 +2517,10 @@ Pros: Classic full-size feel; Removable Hailong battery; Honest price
 Cons: Only one owner review on this Amazon.ie listing so far; Cadence assist
 Verdict: The traditional commuter: full-size wheels and removable battery without folding-bike compromises.
 
-### 3. Fafrees F20 Mate Electric Tricycle (873 Wh)  [Best Stability/Cargo Trike]
+### 2. Fafrees F20 Mate Electric Tricycle (873 Wh)  [Best Stability/Cargo Trike]
 Brand: Fafrees
 Price: ~€1800
-Rating: 4.6/5 (Amazon.ie)
+Rating: 4.8/5 (Amazon.ie)
 Cost per charge: €0.33 per full charge at €0.38/kWh
 Wheels: 3 — self-standing
 Battery: 873 Wh
@@ -2658,7 +2568,7 @@ A: For anyone commuting in a skirt, suit, or generally restrictive clothing, yes
 ==============================================================================
 # CATEGORY: Electric Blankets
 URL: https://pickireland.best/electric-blankets/
-1 guides, 6 product entries
+1 guides, 4 product entries
 ==============================================================================
 
 An electric blanket is the cheapest way to stay warm on an Irish winter night: a double underblanket draws 70–120 W, about 3–5 cent an hour at Irish day rates, against 76 cent for a 2 kW heater. You heat the bed you are in, not the whole room. We compare underblankets and heated throws on wattage, controls, size and owner ratings on Amazon.ie.
@@ -2682,20 +2592,20 @@ URL: https://pickireland.best/electric-blankets/best-electric-blankets-ireland.h
 Summary: Electric blankets and heated throws on Amazon.ie compared for Irish homes: wattage, cost per hour at Irish rates, dual control and owner ratings.
 ------------------------------------------------------------------------------
 
-Heating a bedroom with a 2 kW heater costs about 76 cent an hour. Warming the bed with an electric underblanket costs 3–5 cent. That gap is why electric blankets are the most cost-effective winter buy in Ireland. We compared five underblankets and a heated throw on wattage, controls, size and verified owner ratings on Amazon.ie.
+Heating a bedroom with a 2 kW heater costs about 76 cent an hour. Warming the bed with an electric underblanket costs 3–5 cent. That gap is why electric blankets are the most cost-effective winter buy in Ireland. We compared the three underblankets and the heated throw we could confirm in stock on wattage, controls, size and verified owner ratings on Amazon.ie.
 
-### 1. Cosi Home Double Electric Underblanket (70W)  [Best Overall]
-Brand: Cosi Home
-Price: ~€44
-Rating: 4.3/5 (Amazon.ie)
-Running cost: €0.03/hour at €0.38/kWh
-Power: 70 W
-Size: 120 x 135 cm (double)
-Heat settings: 3
-Type: Fitted underblanket
-Pros: Low 70 W draw; Soft microfleece top; Machine washable; 4.3 stars from 12,000+ owners
-Cons: Single control for both sides
-Verdict: The Cosi Home double underblanket is the most-reviewed blanket we found on Amazon.ie, with a 4.3-star average from more than 12,000 owners. It covers the basics well: 70 W, three heat settings, a fitted microfleece design and a machine-washable cover. At €0.38/kWh it costs €0.027 an hour on the highest setting, joint-lowest in this guide. The one thing it lacks is dual control, so both sides of the bed run at the same heat. Buy this if you want a proven, low-cost double blanket; pick a dual-control model if you and your partner disagree on temperature.
+### 1. Wärmer Fully Fitted Double Electric Blanket, Dual Control (120W)  [Best Overall]
+Brand: Warmer
+Price: ~€72
+Rating: 4.5/5 (Amazon.ie)
+Running cost: €0.05/hour at €0.38/kWh
+Controls: Dual (2 detachable)
+Size: Double, 193 x 137 cm + 40 cm skirt
+Power: 120 W
+Type: Fully fitted mattress cover
+Pros: Highest owner rating here (4.5 from 2,300+); Fully fitted with elasticated skirt; Dual control, 3 heat settings per side
+Cons: Most expensive here; Joint-highest wattage in this guide (120 W)
+Verdict: Wärmer's fully fitted double blanket has the highest owner rating in this guide, 4.5 stars from more than 2,300 people on Amazon.ie. It goes on like a fitted sheet, with a 40 cm elasticated skirt that stops it sliding around, and each side has its own detachable controller with three heat settings. At about €72 it is the most expensive here, and at 120 W it costs €0.046 an hour flat out at €0.38/kWh. Buy it if you want the best-reviewed blanket that stays put on the mattress; the Russell Hobbs king-size gives dual control for about €20 less.
 
 ### 2. Warmer Double Electric Blanket, Dual Zones, 9 Settings (120W)  [Most Heat Settings]
 Brand: Warmer
@@ -2710,23 +2620,10 @@ Pros: Nine heat settings per zone; Dual control; Timer options
 Cons: Joint-highest wattage in this guide; Nine settings can be fiddly
 Verdict: If you want fine control, the Warmer double gives each side nine heat settings and its own timer, with a 4.3-star average from about 1,500 owners. It shares the highest wattage in this guide, 120 W, which still works out at only €0.046 an hour flat out at €0.38/kWh. The extra settings matter most for people who run warm and want something between 'off' and 'low'. Buy it for precise dual-zone control; the Russell Hobbs king-size is the simpler dual-control alternative.
 
-### 3. Daewoo Double Electric Blanket, 3 Heat Settings (85W)  [Best Budget]
-Brand: Daewoo
-Price: ~€34
-Rating: 4.2/5 (Amazon.ie)
-Running cost: €0.03/hour at €0.38/kWh
-Power: 85 W
-Size: Double
-Heat settings: 3
-Safety: Overheat protection
-Pros: Low price; 85 W draw; Detachable controller for washing; 2,000+ owner ratings
-Cons: Single control; Thinner than premium fleece models
-Verdict: Daewoo's double blanket is the value pick: about €34, 85 W, three settings, overheat protection and a detachable controller so it can be washed. More than 2,000 owners give it a 4.2-star average on Amazon.ie. At €0.38/kWh it costs €0.032 an hour on high. It is thinner than the premium fleece models, which some owners notice on very cold nights. Buy it if price comes first; spend more for dual control or a thicker fleece.
-
-### 4. STATUS Double Electric Underblanket (70W)  [Cheapest to Run]
+### 3. STATUS Double Electric Underblanket (70W)  [Cheapest to Run]
 Brand: STATUS
 Price: ~€25
-Rating: 4.0/5 (Amazon.ie)
+Rating: 3.9/5 (Amazon.ie)
 Running cost: €0.03/hour at €0.38/kWh
 Power: 70 W
 Size: Double
@@ -2734,22 +2631,9 @@ Heat settings: 3
 Type: Underblanket
 Pros: Lowest price here; Joint-lowest wattage here: 70 W; Simple three-setting control
 Cons: Basic build; Lowest owner rating in this guide (4.0)
-Verdict: At under €30 and 70 W, the STATUS double underblanket is the cheapest to buy and joint-cheapest to run in this guide: €0.027 an hour at full power at €0.38/kWh. It is a basic tie-on underblanket with three settings, and its 4.0-star average from about 1,400 owners is the lowest here. Buy it for a spare room or as a first try of an electric blanket; for nightly use in your main bed, the Cosi Home is the better long-term buy for about €16 more.
+Verdict: At under €30 and 70 W, the STATUS double underblanket is the cheapest to buy and joint-cheapest to run in this guide: €0.027 an hour at full power at €0.38/kWh. It is a basic tie-on underblanket with three settings, and its 4.0-star average from about 1,400 owners is the lowest here. Buy it for a spare room or as a first try of an electric blanket; for nightly use in your main bed, the Wärmer fully fitted double above is the better long-term buy.
 
-### 5. Wärmer Fully Fitted Double Electric Blanket, Dual Control (120W)  [Premium Pick]
-Brand: Warmer
-Price: ~€72
-Rating: 4.5/5 (Amazon.ie)
-Running cost: €0.05/hour at €0.38/kWh
-Controls: Dual (2 detachable)
-Size: Double, 193 x 137 cm + 40 cm skirt
-Power: 120 W
-Type: Fully fitted mattress cover
-Pros: Highest owner rating here (4.5 from 2,300+); Fully fitted with elasticated skirt; Dual control, 3 heat settings per side
-Cons: Most expensive here; Joint-highest wattage in this guide (120 W)
-Verdict: Wärmer's fully fitted double blanket has the highest owner rating in this guide, 4.5 stars from more than 2,300 people on Amazon.ie. It goes on like a fitted sheet, with a 40 cm elasticated skirt that stops it sliding around, and each side has its own detachable controller with three heat settings. At about €72 it is the most expensive here, and at 120 W it costs €0.046 an hour flat out at €0.38/kWh. Buy it if you want the best-reviewed blanket that stays put on the mattress; the Russell Hobbs king-size gives dual control for about €20 less.
-
-### 6. Bauer Professional Electric Heated Throw, 120 x 160 cm  [Best Heated Throw]
+### 4. Bauer Professional Electric Heated Throw, 120 x 160 cm  [Best Heated Throw]
 Brand: Bauer
 Price: ~€50
 Rating: 4.4/5 (Amazon.ie)
@@ -2764,7 +2648,7 @@ Verdict: The Bauer heated throw is for the hours you are not in bed: on the sofa
 ==============================================================================
 # CATEGORY: Electric Heaters
 URL: https://pickireland.best/electric-heaters/
-5 guides, 19 product entries
+5 guides, 17 product entries
 ==============================================================================
 
 With Irish electricity among the priciest in Europe, the wrong electric heater is a money bonfire — but the right one, used to heat the person instead of the whole house, cuts bills. The maths matters: every heater converts electricity to heat at ~100% efficiency, so the differences are in how they deliver it (radiant vs convection vs oil), how well they hold it, and thermostat intelligence. We compare them honestly, running costs included.
@@ -2798,7 +2682,7 @@ URL: https://pickireland.best/electric-heaters/best-electric-heaters-ireland.htm
 Summary: The best electric heaters for Irish homes in 2026, compared on real running costs per hour, heat type and safety. Ranked for 2026.
 ------------------------------------------------------------------------------
 
-Every winter, Irish households panic-buy heaters that triple their bills. The fix is matching heater type to the job — burst heat, all-evening warmth, or personal spot heating — and insisting on a proper thermostat. We compared the market on running cost per useful hour at Irish rates, not just price tags. These five each win their specific job.
+Every winter, Irish households panic-buy heaters that triple their bills. The fix is matching heater type to the job — burst heat, all-evening warmth, or personal spot heating — and insisting on a proper thermostat. We compared the market on running cost per useful hour at Irish rates, not just price tags. These four each win their specific job.
 
 ### 1. Dreo 1500W Ceramic Space Heater  [Best Overall]
 Brand: Dreo
@@ -2851,16 +2735,6 @@ Safety: Tip-over
 Pros: Oscillates heat across the room; Looks better than it costs; Trusted brand
 Cons: 1.5 kW medium rooms; No app
 Verdict: For about €46, the Russell Hobbs Oscillating Tower Heater covers more of a room than a fixed heater at the same power, since it swings side to side rather than pointing warmth at one spot — useful in front of a sofa or a shared living space. The black-and-gold styling reads as more expensive than the price tag suggests, and Russell Hobbs is a name Irish shoppers already trust. It's still a 1.5kW unit, though, so treat it as a medium-room heater rather than something for a large space, and there's no app or scheduling — just a dial and a plug. A sensible, low-risk buy for anyone who wants spread-out warmth in a living room without paying for smart features.
-
-### 5. Zanussi 2300W Oil Filled Radiator (11 Fin)  [Smart Alternative]
-Brand: Zanussi
-Price: ~€89
-Rating: 4.4/5 (Amazon.ie)
-Running cost: €0.87/hour at €0.38/kWh
-Power: 2300 W
-Pros: €89 — 3rd-cheapest of the 5 picks here; 2300 W power
-Cons: 1 of the 5 picks here is better rated by owners; €33 more than our top pick, which owners rate higher at 4.6★
-Verdict: The Zanussi 2300W Oil Filled Radiator sits just outside our top picks but is worth a look on value alone: an 11-fin, 2,300W design at €89 undercuts the Rowenta oil radiator above by a significant margin while still holding a 4.4★ owner rating on Amazon.ie. It ships with the standard Amazon.ie returns protection, which takes some of the risk out of trying a less familiar name. Set against that, it hasn't been in our comparison as long as the established picks, and because Zanussi products are sold through multiple sellers, the level of support you get can vary. A reasonable pick for anyone who wants oil-radiator style heat without paying big-brand money, provided they're comfortable with a shorter track record.
 
 #### How do you actually pick the right electric heater for a room?
 Answer three questions before comparing wattage or price: how big is the room, how well does it hold heat, and how long will the heater run each time you switch it on. A draughty period-house bedroom with single glazing loses heat far faster than a sealed 2020s apartment with the same floor area, so the same heater behaves completely differently in each. Rooms you occupy for hours — a sitting room in the evening, a home office all day — suit heaters with thermal mass or accurate thermostats that hold a set temperature efficiently. Rooms you pass through briefly — a hallway, a bathroom before a shower — suit fast radiant or fan heat that warms a person, not the air. Getting this match wrong is the single biggest reason Irish households end up with a heater that either never feels warm enough or runs constantly and produces a bill to match.
@@ -2998,7 +2872,7 @@ URL: https://pickireland.best/electric-heaters/best-oil-filled-radiators-ireland
 Summary: The best oil-filled radiators in Ireland for 2026, compared on heat retention, thermostat and safety, with the running cost of each at Irish rates.
 ------------------------------------------------------------------------------
 
-For hours-long heating of a closed room, nothing plug-in beats an oil-filled radiator: the oil holds heat, so the element cycles off while warmth keeps coming. They're silent, safe enough for long unattended stretches (with the right features), and kindest to all-evening bills. We compared thermal mass, thermostat quality and €-per-warm-evening across the four we could confirm in stock.
+For hours-long heating of a closed room, nothing plug-in beats an oil-filled radiator: the oil holds heat, so the element cycles off while warmth keeps coming. They're silent, safe enough for long unattended stretches (with the right features), and kindest to all-evening bills. We compared thermal mass, thermostat quality and €-per-warm-evening across the three we could confirm in stock.
 
 ### 1. Rowenta 2000W Oil Radiator (3 Settings, Eco Mode)  [Best Oil Radiator Overall]
 Brand: Rowenta
@@ -3015,14 +2889,14 @@ Verdict: The steady all-evening heater: quiet, Eco-mode thrifty, with full tip-o
 
 ### 2. Midea 2000W Oil-Filled Radiator (9-Fin)  [Best Value 9-Fin]
 Brand: Midea
-Price: ~€68
+Price: ~€90
 Rating: 4.4/5 (Amazon.ie)
 Running cost: €0.76/hour at €0.38/kWh
 Power: 2,000 W
 Fins: 9
 Thermostat: Adjustable
 Safety: Tip-over
-Pros: Strong 9-fin heat output; Quality build for €68; Silent
+Pros: Strong 9-fin heat output; Quality build for €90; Silent
 Cons: Slow warm-up like all oil; No digital display
 Verdict: The value 2 kW oil radiator: most metal per euro for all-evening heating.
 
@@ -3038,19 +2912,6 @@ Size: 55 x 39 x 24 cm
 Pros: 800 W low setting for smaller rooms; Tip-over and overheat cut-off; Rounded fins, carry handle
 Cons: No timer; Dial thermostat
 Verdict: An oil radiator with an 800 W setting, which makes it cheaper to run than most 2 kW boxes when the room is small: about €0.30 an hour at €0.38/kWh. Tip-over and overheat cut-offs, 4.4 stars from owners, around €80. No timer, so pair it with a plug-in timer if you want the room warm before you get up.
-
-### 4. Zanussi 2300W Oil Filled Radiator (11 Fin, Remote)  [Best With Remote & Timer]
-Brand: Zanussi
-Price: ~€96
-Rating: 4.4/5 (Amazon.ie)
-Running cost: €0.87/hour at €0.38/kWh
-Power: 1,000 / 1,300 / 2,300 W
-Fins: 11
-Thermostat: Adjustable, 24 h timer
-Safety: Tip-over + overheat cut-off
-Pros: €115 less than our top pick; Remote control and 24-hour timer; Rated for rooms up to 20 m²
-Cons: Rated for 20 m², against 25 m² for our top pick
-Verdict: Zanussi's 11-fin radiator is the one to pick if you want to set the heat from the sofa: it has a touch display, a remote and a 24-hour timer, three power levels (1,000, 1,300 and 2,300 W), an adjustable thermostat and tip-over and overheat protection, for about €96 against €211 for our Rowenta pick. Owners rate it 4.4 stars from nearly 600 reviews. Zanussi rates it for rooms up to 20 m², so it suits a sitting room or bedroom; the Rowenta keeps the top spot on its eco mode and build.
 
 #### Why do oil-filled radiators stay warm after the thermostat switches off?
 An oil-filled radiator heats a sealed reservoir of thermal oil rather than air or a person directly, and that oil holds heat far longer than the metal casing of a fan or ceramic heater. In practice the thermostat can switch the element off well before the room stops feeling warm, because the oil keeps radiating stored heat for a good while afterwards. The trade-off is a slower start — you feel a fan heater's output within seconds, but an oil radiator can take fifteen to twenty minutes to noticeably warm a room. For anywhere you're settling in for an evening rather than passing through, that slow, steady, even heat is usually the more comfortable and often the cheaper option over the full session, because the element spends less of the evening actually drawing power.
@@ -3110,7 +2971,7 @@ Verdict: The smart panel: pre-warm rooms on cheap-rate electricity and forget it
 
 ### 2. Dreo 1500W Oscillating Ceramic Heater (Remote)  [Reader Favourite]
 Brand: Dreo
-Price: ~€57
+Price: ~€70
 Rating: 4.5/5 (Amazon.ie)
 Running cost: €0.57/hour at €0.38/kWh
 Power: 1,500 W
@@ -3119,7 +2980,7 @@ Modes: High, Low, ECO, Fan
 Timer: 1–12 h
 Pros: 70° oscillation with remote control; ECO mode adjusts power to the room; Tip-over and overheat protection
 Cons: Fan heater, not a panel; Compact 26.2 cm unit, not a tower
-Verdict: Dreo's compact ceramic heater costs €57 against our €124 Devola panel pick and carries a stronger 4.5-star owner rating from more than 5,000 buyers. Like the other fan heaters on this page, though, it isn't a panel: it pushes warm air quickly across a 70° sweep, with fan noise, rather than giving off the silent background heat a wall-mounted panel is bought for. The ECO mode and 1–12 hour timer help keep running time in check. A good quick-heat backup for a desk or bedside; not a replacement for a fitted panel.
+Verdict: Dreo's compact ceramic heater costs €70 against our €124 Devola panel pick and carries a stronger 4.5-star owner rating from more than 5,000 buyers. Like the other fan heaters on this page, though, it isn't a panel: it pushes warm air quickly across a 70° sweep, with fan noise, rather than giving off the silent background heat a wall-mounted panel is bought for. The ECO mode and 1–12 hour timer help keep running time in check. A good quick-heat backup for a desk or bedside; not a replacement for a fitted panel.
 
 ### 3. De'Longhi Bend Line Ceramic Heater (Remote)  [Challenger Pick]
 Brand: De'Longhi
@@ -3202,13 +3063,13 @@ Verdict: Morphy Richards' digital oil radiator is well rated at 4.4 stars, but a
 
 ### 3. Midea 2000W PTC Ceramic Tower Heater  [Notable Mention]
 Brand: Midea
-Price: ~€68
+Price: ~€93
 Rating: 4.4/5 (Amazon.ie)
 Running cost: €0.76/hour at €0.38/kWh
 Power: 2000 W
 Pros: 2000 W power; PTC ceramic: warms a small room quickly
-Cons: 1 of the 3 picks here is better rated by owners; €12 more than our top pick; Not our category winner — compare against the Dreo 1500W Ceramic Space Heater
-Verdict: Midea's 2000W PTC ceramic tower costs more than our top pick at €68 against €56, and owners rate it 4.4 stars against the Dreo's 4.7. It heats quickly, but a free-standing tower heater is not something to site in a wet room without checking its IP rating against where you intend to put it. Good value for a small bedroom or landing; check the safety rating carefully before putting it in a bathroom.
+Cons: 1 of the 3 picks here is better rated by owners; €37 more than our top pick; Not our category winner — compare against the Dreo 1500W Ceramic Space Heater
+Verdict: Midea's 2000W PTC ceramic tower costs more than our top pick at €93 against €56, and owners rate it 4.4 stars against the Dreo's 4.7. It heats quickly, but a free-standing tower heater is not something to site in a wet room without checking its IP rating against where you intend to put it. Good value for a small bedroom or landing; check the safety rating carefully before putting it in a bathroom.
 
 #### Why does speed matter more than efficiency for a bathroom heater?
 A typical Irish bathroom is small enough in volume that even a modest-wattage heater can raise its temperature quickly — a 2m x 2m bathroom with a 2.4m ceiling is under 10 cubic metres, a fraction of a bedroom or sitting room. The catch is that bathroom heating isn't judged by whether a heater can eventually get the room warm, but by whether it gets there before you're out of the shower and cold. That makes speed of response matter more here than in any other room in the house. A slow-building oil radiator that would be ideal for an evening in the sitting room is the wrong tool here, however small the room is, because you need meaningful warmth within a minute or two, not fifteen to twenty. Radiant elements and fan heaters with PTC ceramic cores lead in this room specifically because they respond fast, not because they're more efficient.
@@ -3510,7 +3371,7 @@ URL: https://pickireland.best/heated-airers/best-heated-clothes-airers-ireland.h
 Summary: Heated clothes airers on Amazon.ie for drying laundry indoors in Ireland: wattage, cost per hour at Irish rates, capacity and owner ratings.
 ------------------------------------------------------------------------------
 
-Irish laundry spends half the year drying indoors. A heated airer does it faster than a plain clothes horse for about 9 cent an hour, a fraction of a tumble dryer. We compared three heated airers on Amazon.ie on wattage, capacity, size and verified owner ratings — and we say plainly where a listing does not publish its wattage.
+Irish laundry spends half the year drying indoors. A heated airer does it faster than a plain clothes horse, and a low-wattage one costs a fraction of a tumble dryer to run. We compared three heated airers on Amazon.ie on wattage, capacity, size and verified owner ratings — and we say plainly where a listing does not publish its wattage.
 
 ### 1. BLACK+DECKER 3-Tier Heated Clothes Airer with Cover (63091)  [Best Overall]
 Brand: BLACK+DECKER
@@ -3523,20 +3384,20 @@ Drying space: 21 m
 Cover: Included, with wheels
 Pros: 15 kg across 21 m of drying space; Cover traps the heat; wheels to move it; Aluminium frame
 Cons: Wattage not published on the listing; Expensive
-Verdict: The BLACK+DECKER 63091 holds up to 15 kg of washing on 21 metres of rail across three tiers, so a full family load fits in a small footprint, and this version comes with a cover that traps the heat to speed drying, plus wheels to move it between rooms. Owners rate it 4.1 stars, which in this category is near the top. The listing does not publish its wattage, so we do not quote a running cost. At around €174 it is the dearest airer here; the Daewoo below costs about a third as much if you have floor space for a single level.
+Verdict: The BLACK+DECKER 63091 holds up to 15 kg of washing on 21 metres of rail across three tiers, so a full family load fits in a small footprint, and this version comes with a cover that traps the heat to speed drying, plus wheels to move it between rooms. Owners rate it 4.1 stars, which in this category is near the top. The listing does not publish its wattage, so we do not quote a running cost. At around €174 it is the dearest airer here; the same airer without the cover, below, costs about €57 less.
 
-### 2. Daewoo HEA1874 Foldable Heated Clothes Airer (230W)  [Best Value]
-Brand: Daewoo
-Price: ~€58
-Rating: 3.9/5 (Amazon.ie)
-Running cost: €0.09/hour at €0.38/kWh
-Power: 230 W
-Max load: 15 kg (per title)
-Size: 146 x 54 x 94 cm
-Cable: 1.4 m
-Pros: Published 230 W rating; Half the price of three-tier models; Folds for storage
-Cons: Short 1.4 m cable; Single level takes more floor space
-Verdict: Daewoo's foldable airer is the value pick and one of the few with a published wattage: 230 W, which is €0.087 an hour at €0.38/kWh, or about €0.52 for a six-hour load. Around 590 owners give it a 4.0-star average on Amazon.ie. It is a single level with wings, so it needs more floor space than a tower, and the 1.4 m cable means planning where it goes. Buy it for low-cost indoor drying; choose a three-tier airer if floor space is tight.
+### 2. BLACK+DECKER 3-Tier Heated Clothes Airer (63099)  [Best Value Three-Tier]
+Brand: BLACK+DECKER
+Price: ~€117
+Rating: 4.2/5 (Amazon.ie)
+Type: 3-tier heated airer
+Size: 140 x 73 x 68 cm
+Max load: 15 kg
+Drying space: 21 m
+Cover: Not included
+Pros: Same 15 kg, 21 m three-tier frame as our top pick; About €57 less than the version with a cover; 4.2★ from over 1,500 owners, the best-rated airer here
+Cons: Wattage not published on the listing; No cover or wheels
+Verdict: This is the same BLACK+DECKER three-tier airer as our top pick, 15 kg of washing on 21 metres of rail, without the cover and wheels, and at about €117 it costs roughly €57 less. More than 1,500 owners rate it 4.2 stars, the best score of any airer here. It arrives assembled and folds flat. Like the covered version, the listing does not publish its wattage, so we do not quote a running cost. Buy it if you want the tower format and can do without the cover.
 
 ### 3. 2-Tier Heated Clothes Dryer with Cover and Timer (1000W)  [Fastest (Costs More)]
 Brand: Generic
@@ -3549,7 +3410,7 @@ Cover: Included
 Timer: Yes
 Pros: Fastest drying here; Cover and timer included
 Cons: 1,000 W: €0.380 an hour; Lowest owner rating here (3.9)
-Verdict: This covered dryer uses a 1,000 W PTC ceramic heater and a fan inside a cover, so it dries faster than any open airer here — but at €0.380 an hour at €0.38/kWh it costs over four times as much to run as the 230 W Daewoo. Around 120 owners give it 3.9 stars, the lowest here. Buy it only if speed matters more than running cost; for most households a low-wattage airer, ideally with a dehumidifier in the room, is the cheaper way to dry clothes.
+Verdict: This covered dryer uses a 1,000 W PTC ceramic heater and a fan inside a cover, so it dries faster than any open airer here — but at €0.380 an hour at €0.38/kWh it costs over four times as much to run as a typical 220–230 W airer. Around 120 owners give it 3.9 stars, the lowest here. Buy it only if speed matters more than running cost; for most households a low-wattage airer, ideally with a dehumidifier in the room, is the cheaper way to dry clothes.
 
 
 ==============================================================================
@@ -3583,7 +3444,7 @@ Six-plus hours a day, five days a week: your office chair logs more body-hours t
 
 ### 1. SIHOO M18 Ergonomic Office Chair  [Best Overall]
 Brand: SIHOO
-Price: ~€170
+Price: ~€220
 Rating: 4.3/5 (Amazon.ie)
 Back: Mesh
 Lumbar: Adjustable depth
@@ -3591,7 +3452,7 @@ Weight rating: 150 kg
 Headrest: Adjustable
 Pros: Proven bestseller design; 150 kg rating; Adjustable lumbar + headrest
 Cons: 2D arms only; Mesh coarser than premium
-Verdict: The SIHOO M18 has sold in enough volume to earn genuine bestseller status, and at around €170 it packs in adjustable lumbar support and an adjustable headrest alongside a 150kg weight rating that comfortably covers most body types — details that don't always show up together at this price. It's a proven, well-reviewed design rather than a gamble on an unknown. The arms are 2D rather than the more flexible 4D found on pricier chairs, and the mesh has a coarser weave than the premium options on this list. A solid, low-risk choice for someone who wants adjustable lumbar and headrest support without paying for arm articulation they may never use.
+Verdict: The SIHOO M18 has sold in enough volume to earn genuine bestseller status, and at around €220 it packs in adjustable lumbar support and an adjustable headrest alongside a 150kg weight rating that comfortably covers most body types — details that don't always show up together at this price. It's a proven, well-reviewed design rather than a gamble on an unknown. The arms are 2D rather than the more flexible 4D found on pricier chairs, and the mesh has a coarser weave than the premium options on this list. A solid, low-risk choice for someone who wants adjustable lumbar and headrest support without paying for arm articulation they may never use.
 
 ### 2. Ergonomic High-Back Chair with Adjustable Lumbar  [Best Lumbar Adjustment]
 Brand: Generic
@@ -3608,7 +3469,7 @@ Verdict: At €123, this generic-brand High-Back Chair outscores the SIHOO M18's
 ### 3. Mesh Desk Chair with Flip-Up Armrests & Headrest  [Best Compact]
 Brand: Generic
 Price: ~€80
-Rating: 4.0/5 (Amazon.ie)
+Rating: 3.9/5 (Amazon.ie)
 Back: Mesh + headrest
 Arms: Flip-up
 Recline: 90–120°
@@ -3619,15 +3480,15 @@ Verdict: This €80 Mesh Desk Chair earns the Best Compact badge by fitting a he
 
 ### 4. SIHOO M57 Ergonomic Office Chair (3-Way Adjustable Arms)  [Worth Considering]
 Brand: SIHOO
-Price: ~€190
+Price: ~€250
 Rating: 4.3/5 (Amazon.ie)
 Max load: 150 kg
 Recline: 90°–126°
 Armrests: 3D adjustable
 Lumbar: Height + depth adjustable
 Pros: 150 kg max load; 90°–126° recline
-Cons: Same 4.3★ owner rating as our cheaper top pick; €20 more than our top pick, the M18
-Verdict: The SIHOO M57 adds 3-way adjustable arms to the SIHOO ergonomic lineup and holds a solid 4.3★ owner rating on Amazon.ie, at around €190 it costs a little more than the M18 already covered here. As with those chairs, buying through Amazon.ie means the returns process is straightforward if it doesn't suit. It's newer to our comparison than the top picks, so there's less accumulated feedback to lean on, and because SIHOO chairs are listed through multiple sellers, the support experience can vary depending on who you buy from. Worth a look if you specifically want 3-way arm adjustment and are happy paying more for it, but the M18 remains the stronger all-round value.
+Cons: Same 4.3★ owner rating as our cheaper top pick; €30 more than our top pick, the M18
+Verdict: The SIHOO M57 adds 3-way adjustable arms to the SIHOO ergonomic lineup and holds a solid 4.3★ owner rating on Amazon.ie, at around €250 it costs €30 more than the M18 already covered here. As with those chairs, buying through Amazon.ie means the returns process is straightforward if it doesn't suit. It's newer to our comparison than the top picks, so there's less accumulated feedback to lean on, and because SIHOO chairs are listed through multiple sellers, the support experience can vary depending on who you buy from. Worth a look if you specifically want 3-way arm adjustment and are happy paying more for it, but the M18 remains the stronger all-round value.
 
 ### 5. Ticova Ergonomic Office Chair (High Back, Adjustable Lumbar & Headrest)  [Notable Mention]
 Brand: Ticova
@@ -3637,7 +3498,7 @@ Max load: 127 kg
 Recline: Up to 130°
 Armrests: 3D metal
 Headrest: Height + angle adjustable
-Pros: €50 less than our top pick; 127 kg max load; Up to 130° recline
+Pros: €100 less than our top pick; 127 kg max load; Up to 130° recline
 Cons: Joint-lowest owner rating on this page at 4.1★; Not our category winner — compare against the SIHOO M18 Ergonomic Office Chair
 Verdict: The Ticova Ergonomic Office Chair combines a high back with adjustable lumbar support and a headrest, the same core feature set as the SIHOO chairs above, for around €120. More than 2,000 owners rate it 4.1 stars on Amazon.ie, which ties it for the lowest score on this page, and generic-brand listings like this one can vary in exact spec, so check the current listing matches what you need. A reasonable lower-cost alternative; the SIHOO M18 is the safer buy for €50 more.
 
@@ -3658,7 +3519,7 @@ Office chairs arrive part-assembled in a single heavy box, and Irish delivery ti
 
 #### Frequently asked questions
 Q: How much does an ergonomic office chair cost in Ireland?
-A: The 5 ergonomic chairs in this guide ran from about €80 (Mesh Desk Chair with Flip-Up Armrests & Headrest) to about €190 (SIHOO M57 Ergonomic Office Chair (3-Way Adjustable Arms)) on Amazon.ie when we last checked. Our top pick, the SIHOO M18 Ergonomic Office Chair, is about €170. If your budget is fixed, our guide to the best office chairs under €200 compares the cheaper options.
+A: The 5 ergonomic chairs in this guide ran from about €80 (Mesh Desk Chair with Flip-Up Armrests & Headrest) to about €250 (SIHOO M57 Ergonomic Office Chair (3-Way Adjustable Arms)) on Amazon.ie when we last checked. Our top pick, the SIHOO M18 Ergonomic Office Chair, is about €220. If your budget is fixed, our guide to the best office chairs under €200 compares the cheaper options.
 
 Q: How do I know if an office chair actually fits me before buying it online?
 A: Check three numbers before checking the price: seat height range, seat depth, and armrest height range, and compare them against your own measurements rather than a generic "one size" listing. Sit in any chair you own now and note what feels wrong - knees too high, lower back unsupported, elbows not reaching the desk - then look for a spec sheet that explicitly adjusts that dimension. Retailers with Irish showrooms let you test before buying; if ordering blind, confirm the return window covers "doesn't fit" as a reason, not just faults, since that's the most common reason ergonomic chairs get sent back.
@@ -3687,17 +3548,17 @@ Summary: Five office chairs under €200 with real ergonomic credentials for Iri
 
 Under €200 is booby-trapped territory: racing-style 'gaming chairs' with cosmetic ergonomics, and foam that retires before your next phone does. The escape route is mesh, simple proven mechanisms, and brands with actual warranties. These four maximise spine-per-euro — including what to deliberately sacrifice (looks, recline range) and what never to (lumbar, height range).
 
-### 1. SIHOO M18 Ergonomic Office Chair  [Best Under €200]
+### 1. SIHOO M102C Ergonomic Mesh Chair (Adjustable Lumbar)  [Best Under €200]
 Brand: SIHOO
-Price: ~€170
+Price: ~€160
 Rating: 4.3/5 (Amazon.ie)
-Back: Mesh
-Lumbar: Adjustable depth
-Weight rating: 150 kg
+Back: Mesh, high
+Lumbar: Up/down, 6 cm range
+Arms: 3D, flip-up
 Headrest: Adjustable
-Pros: Proven bestseller design; 150 kg rating; Adjustable lumbar + headrest
-Cons: 2D arms only; Mesh coarser than premium
-Verdict: The SIHOO M18 is the chair to beat under €200: at around €170 it combines adjustable lumbar support, an adjustable headrest and a 150 kg weight rating, backed by more than 15,000 owner ratings on Amazon.ie at 4.3★. The arms are 2D rather than 3D or 4D, and the mesh is coarser than on premium chairs. If you work from home most days and want proper back support without going over €200, this is the safe choice.
+Pros: Separate mesh lumbar with 6 cm of travel; Flip-up arms slide under the desk; Full mesh breathability
+Cons: Lumbar moves up and down only, not in depth; Dearest chair here that stays under €200
+Verdict: The SIHOO M102C is the chair to beat under €200: at around €160 it has a separate mesh lumbar pad with 6 cm of vertical travel, an adjustable headrest, and 3D armrests that flip up so the chair slides under a desk. Full mesh keeps it breathable through long working days, and more than 2,000 owners rate it 4.3 stars. The lumbar adjusts in height only, not depth, but no other chair on this page gives you as much adjustment for the money.
 
 ### 2. Ergonomic High-Back Chair with Adjustable Lumbar  [Best Features Under €130]
 Brand: Generic
@@ -3714,7 +3575,7 @@ Verdict: Feature density at €123: the lumbar and recline essentials without br
 ### 3. Mesh Desk Chair with Flip-Up Armrests & Headrest  [Best Space Saver]
 Brand: Generic
 Price: ~€80
-Rating: 4.0/5 (Amazon.ie)
+Rating: 3.9/5 (Amazon.ie)
 Back: Mesh + headrest
 Arms: Flip-up
 Recline: 90–120°
@@ -3728,7 +3589,7 @@ Brand: FlexiSpot
 Price: ~€250
 Rating: 3.7/5 (Amazon.ie)
 Pros: Listed on Amazon.ie at €250
-Cons: 3 of the 4 picks here are better rated by owners; €80 more than our top pick, which owners rate higher at 4.3★
+Cons: 3 of the 4 picks here are better rated by owners; €90 more than our top pick, which owners rate higher at 4.3★
 Verdict: FlexiSpot is a well-established name in home-office furniture and the ErgoX is the most feature-complete chair here, but at €250 it sits €50 above this page's under-€200 remit and €90 above our SIHOO pick, while rating lower with owners at 3.7 stars against 4.3. Included as the obvious step up if the budget cap is soft; if €200 is firm, the SIHOO does the job for less.
 
 #### What should you never sacrifice on an office chair under €200?
@@ -3776,30 +3637,30 @@ The sit-stand desk won the ergonomic argument by making movement effortless — 
 
 ### 1. ErGear Electric Standing Desk 120×60 cm  [Best Value Electric]
 Brand: ErGear
-Price: ~€112
+Price: ~€142
 Rating: 4.6/5 (Amazon.ie)
 Drive: Electric motor
 Size: 120×60 cm
 Memory: Presets
 Range: Sit to stand
-Pros: Electric sit-stand for around €112; Memory height presets; Solid for the price
+Pros: Electric sit-stand for around €142; Memory height presets; Solid for the price
 Cons: Single motor; 60 cm depth is snug
-Verdict: A real electric standing desk with memory presets for around €112, rated 4.5 stars by owners.
+Verdict: A real electric standing desk with memory presets for around €142, rated 4.5 stars by owners.
 
 ### 2. FlexiSpot E1 Plus Electric Standing Desk (One-Piece Top, 120×60 cm)  [Best Frame Quality]
 Brand: FlexiSpot
-Price: ~€153
+Price: ~€180
 Rating: 4.5/5 (Amazon.ie)
 Drive: Electric
 Frame: One-piece
 Warranty: Long frame cover
 Pros: FlexiSpot frame engineering; Stable at height; Trusted warranty
 Cons: Dearer than ErGear; Top options vary
-Verdict: The brand-quality frame: pay ~€45 more for the engineering and warranty depth.
+Verdict: The brand-quality frame: pay a little more for FlexiSpot's engineering and warranty depth.
 
 ### 3. ERGOMAKER Electric Standing Desk 90×60 cm  [Best Compact]
 Brand: ERGOMAKER
-Price: ~€126
+Price: ~€146
 Rating: 4.5/5 (Amazon.ie)
 Drive: Electric
 Size: 90×60 cm compact
@@ -3866,7 +3727,7 @@ The Irish 'home office' is usually a box room, a bedroom corner, or a stretch of
 
 ### 1. ERGOMAKER Electric Standing Desk 90×60 cm  [Best Small Sit-Stand]
 Brand: ERGOMAKER
-Price: ~€126
+Price: ~€146
 Rating: 4.5/5 (Amazon.ie)
 Drive: Electric
 Size: 90×60 cm compact
@@ -3891,7 +3752,7 @@ Verdict: The absolute entry price for powered sit-stand — €78, presets inclu
 ### 3. Mesh Desk Chair with Flip-Up Armrests & Headrest  [Not a desk — space-saving chair]
 Brand: Generic
 Price: ~€80
-Rating: 4.0/5 (Amazon.ie)
+Rating: 3.9/5 (Amazon.ie)
 Back: Mesh + headrest
 Arms: Flip-up
 Recline: 90–120°
@@ -3902,7 +3763,7 @@ Verdict: Included on a desk page deliberately: in a box room the chair decides a
 
 ### 4. HUANUO Single Monitor Arm (13–32")  [Not a desk — desk-space saver]
 Brand: HUANUO
-Price: ~€43
+Price: ~€49
 Rating: 4.6/5 (Amazon.ie)
 Fits: 13–32" screens
 Motion: Full articulation
@@ -3957,7 +3818,7 @@ Not every setup starts from scratch: converters add sit-stand to existing desks,
 
 ### 1. ERGOMAKER 81 cm Standing Desk Converter  [Best Converter Overall]
 Brand: ERGOMAKER
-Price: ~€96
+Price: ~€116
 Rating: 4.4/5 (Amazon.ie)
 Type: Converter
 Top: 80 × 40 cm
@@ -3994,7 +3855,7 @@ Verdict: The dual-screen converter: full workstation that rises, keyboard tier a
 
 ### 4. HUANUO Single Monitor Arm (13–32")  [Best Single Upgrade]
 Brand: HUANUO
-Price: ~€43
+Price: ~€49
 Rating: 4.6/5 (Amazon.ie)
 Fits: 13–32" screens
 Motion: Full articulation
@@ -4002,17 +3863,17 @@ Mount: Clamp/grommet
 Cable: Managed
 Pros: Monitor to exact eye height; Frees a third of the desk; Solid tension control
 Cons: Single screen only; Check desk lip depth
-Verdict: The single best €43 upgrade: correct screen height fixes the posture chain.
+Verdict: The single best €49 upgrade: correct screen height fixes the posture chain.
 
 ### 5. Amazon Basics Single Monitor Arm  [Cheapest Ergo Win]
 Brand: Amazon Basics
-Price: ~€19
+Price: ~€23
 Rating: 4.4/5 (Amazon.ie)
 Fits: Standard monitors
 Motion: Height + tilt
 Mount: Clamp
 Price: €19
-Pros: €19 ergonomic win; Amazon-backed returns; Simple install
+Pros: €23 ergonomic win; Amazon-backed returns; Simple install
 Cons: Less articulation; Lighter monitors only
 Verdict: The cheapest correct-posture purchase on the site. Just buy it.
 
@@ -4104,7 +3965,7 @@ Verdict: The Bosch VISIMOW brings a trusted power-tool name into wire-free robot
 
 ### 3. Mammotion YUKA mini 2 500 (No Boundary)  [Best Mid-Size Wire-Free]
 Brand: Mammotion
-Price: ~€599
+Price: ~€649
 Rating: 3.9/5 (Amazon.ie)
 Coverage: 500 m²
 Navigation: Vision + RTK
@@ -4112,7 +3973,7 @@ Boundary: None needed
 App: Full-featured
 Pros: 500 m² wire-free, no boundary wire; Neat app zone control; Strong spec sheet
 Cons: Newer brand support; Mixed early reviews
-Verdict: Mammotion's YUKA mini 2 500 sits between the small-garden Bosch and the premium eufy above, covering up to 500 m² without any boundary wire for about €599 — a specification sheet that reads as strong value for the coverage on offer. The app's zone control lets you map out sections of the garden individually, which owners note is a genuinely useful touch. Mammotion is a newer name than Bosch or eufy, though, and early reviews are more mixed than the top two picks, meaning there's a bit more uncertainty around long-term support and reliability. Worth considering if 500 m² matches your garden size and you're comfortable buying into a less established brand for the price advantage.
+Verdict: Mammotion's YUKA mini 2 500 sits between the small-garden Bosch and the premium eufy above, covering up to 500 m² without any boundary wire for about €649 — a specification sheet that reads as strong value for the coverage on offer. The app's zone control lets you map out sections of the garden individually, which owners note is a genuinely useful touch. Mammotion is a newer name than Bosch or eufy, though, and early reviews are more mixed than the top two picks, meaning there's a bit more uncertainty around long-term support and reliability. Worth considering if 500 m² matches your garden size and you're comfortable buying into a less established brand for the price advantage.
 
 ### 4. Yard Force Classic 500 (up to 500 m²)  [Worth Considering]
 Brand: Yard Force
@@ -4187,7 +4048,7 @@ Verdict: The standard Irish back garden, solved: 200 m² of Bosch-managed grass.
 
 ### 3. Mammotion YUKA mini 2 500 (No Boundary)  [Room to grow — 500 m²]
 Brand: Mammotion
-Price: ~€599
+Price: ~€649
 Rating: 3.9/5 (Amazon.ie)
 Coverage: 500 m²
 Navigation: Vision + RTK
@@ -4261,7 +4122,7 @@ Verdict: The best-rated machine on this page at 4.7 stars, and for a large but r
 
 ### 2. Mammotion YUKA mini 2 500 (No Boundary)  [Smaller sites — 500 m²]
 Brand: Mammotion
-Price: ~€599
+Price: ~€649
 Rating: 3.9/5 (Amazon.ie)
 Coverage: 500 m²
 Navigation: Vision + RTK
@@ -4358,7 +4219,7 @@ Verdict: The small-garden no-brainer: Bosch engineering, wire-free, €359.
 
 ### 3. Mammotion YUKA mini 2 500 (No Boundary)  [Best Mid-Size]
 Brand: Mammotion
-Price: ~€599
+Price: ~€649
 Rating: 3.9/5 (Amazon.ie)
 Coverage: 500 m²
 Navigation: Vision + RTK
@@ -4406,7 +4267,7 @@ URL: https://pickireland.best/robot-lawn-mowers/best-budget-robot-mowers-ireland
 Summary: Robot lawn mowers under €700 for Irish gardens — real cutting performance, weather handling and honest trade-offs. Budget picks for 2026.
 ------------------------------------------------------------------------------
 
-€700 now buys a genuine robot mower — the question is which compromises each brand chose: wire vs wire-free, capacity vs features, app depth vs simplicity. For typical sub-300 m² Irish gardens, the budget class honestly covers the need. Three machines genuinely under €700, plus one dearer model included and labelled as such, so you can see exactly what the next price bracket buys before deciding the budget tier is enough.
+€700 now buys a genuine robot mower — the question is which compromises each brand chose: wire vs wire-free, capacity vs features, app depth vs simplicity. For typical sub-300 m² Irish gardens, the budget class honestly covers the need. The picks genuinely under €700, plus dearer models included and labelled as such, so you can see exactly what the next price bracket buys before deciding the budget tier is enough.
 
 ### 1. Bosch VISIMOW 18V-100 Robot Mower  [Best Budget Overall]
 Brand: Bosch
@@ -4432,15 +4293,15 @@ Verdict: The standard Irish back garden, solved: 200 m² of Bosch-managed grass.
 
 ### 3. Mammotion YUKA mini 2 500 (No Boundary)  [Best Wire-Free Coverage]
 Brand: Mammotion
-Price: ~€599
+Price: ~€649
 Rating: 3.9/5 (Amazon.ie)
 Coverage: 500 m²
 Navigation: Vision + RTK
 Boundary: None needed
 App: Full-featured
-Pros: 500 m² wire-free at €599; Neat app zone control; Strong spec sheet
+Pros: 500 m² wire-free at €649; Neat app zone control; Strong spec sheet
 Cons: Newer brand support; Mixed early reviews
-Verdict: At about €599 this now sits under the €700 line this page draws, and it buys more coverage than the Bosch pair: up to 500 m² against their 100–200 m², with vision-plus-RTK navigation and no boundary wire. Owners rate it 3.9 stars, between the two Bosch models, and Mammotion is a newer brand than Bosch. If your garden is genuinely under 200 m², the Bosch picks above do the job for less.
+Verdict: At about €649 this now sits under the €700 line this page draws, and it buys more coverage than the Bosch pair: up to 500 m² against their 100–200 m², with vision-plus-RTK navigation and no boundary wire. Owners rate it 3.9 stars, between the two Bosch models, and Mammotion is a newer brand than Bosch. If your garden is genuinely under 200 m², the Bosch picks above do the job for less.
 
 ### 4. eufy E15 Robot Lawnmower (No Wire, No RTK)  [Above budget — premium reference]
 Brand: eufy
@@ -4512,7 +4373,7 @@ URL: https://pickireland.best/robot-vacuums/best-robot-vacuums-ireland.html
 Summary: Ireland's best robot vacuums for 2026 across every budget — navigation, suction, self-empty docks and mopping compared. Ranked for 2026.
 ------------------------------------------------------------------------------
 
-The robot vacuum market matured into clear tiers: random-bounce bargains, capable lidar mid-rangers, and full self-maintaining systems that wash their own mops. We compared navigation, real pickup on carpet and hard floor, dock features and parts availability in Ireland. Stock on Amazon.ie is thin this winter, so this page lists only the four machines we could confirm in stock, from €169 to €516.
+The robot vacuum market matured into clear tiers: random-bounce bargains, capable lidar mid-rangers, and full self-maintaining systems that wash their own mops. We compared navigation, real pickup on carpet and hard floor, dock features and parts availability in Ireland. Stock on Amazon.ie is thin this winter, so this page lists only the four machines we could confirm in stock, from €179 to €516.
 
 ### 1. Xiaomi Robot Vacuum X10 (LiDAR, Vacuum + Mop)  [Best Overall]
 Brand: Xiaomi
@@ -4529,7 +4390,7 @@ Verdict: Xiaomi's X10 maps the house with LiDAR, vacuums and mops in the same ru
 
 ### 2. Xiaomi Robot Vacuum S40C (5,000 Pa, Laser)  [Best Mid-Range]
 Brand: Xiaomi
-Price: ~€216
+Price: ~€179
 Rating: 4.4/5 (Amazon.ie)
 Suction: 5,000 Pa
 Navigation: Laser
@@ -4538,11 +4399,11 @@ Water tank: 260 ml
 Battery: Up to 100 min
 Pros: Laser navigation and 5,000 Pa; Vacuums and mops in one pass; Large 520 ml dustbin
 Cons: Third-party seller; No self-empty dock
-Verdict: Laser navigation, 5,000 Pa of suction, a 520 ml dustbin and a 260 ml water tank for mopping, for about €216, rated 4.4 by nearly 800 owners. It comes from a third-party seller and has no self-empty dock.
+Verdict: Laser navigation, 5,000 Pa of suction, a 520 ml dustbin and a 260 ml water tank for mopping, for about €179, rated 4.4 by nearly 800 owners. It comes from a third-party seller and has no self-empty dock.
 
 ### 3. eufy L60 Robot Vacuum (5,000 Pa)  [Best Anti-Tangle]
 Brand: eufy
-Price: ~€169
+Price: ~€249
 Rating: 4.2/5 (Amazon.ie)
 Suction: 5,000 Pa
 Navigation: Laser mapping
@@ -4607,7 +4468,7 @@ Under €300 used to mean dumb bouncing discs; now it includes genuine laser map
 
 ### 1. eufy L60 Robot Vacuum (5,000 Pa)  [Best Under €300]
 Brand: eufy
-Price: ~€169
+Price: ~€249
 Rating: 4.2/5 (Amazon.ie)
 Suction: 5,000 Pa
 Navigation: Laser mapping
@@ -4619,7 +4480,7 @@ Verdict: The mapped mid-ranger: eufy quality navigation without paying for a doc
 
 ### 2. Xiaomi Robot Vacuum S40C (5,000 Pa, Laser)  [Best Laser Navigation]
 Brand: Xiaomi
-Price: ~€216
+Price: ~€179
 Rating: 4.4/5 (Amazon.ie)
 Suction: 5,000 Pa
 Navigation: Laser
@@ -4628,7 +4489,7 @@ Water tank: 260 ml
 Battery: Up to 100 min
 Pros: Laser navigation and 5,000 Pa; Vacuums and mops in one pass; Large 520 ml dustbin
 Cons: Third-party seller; No self-empty dock
-Verdict: Laser navigation, 5,000 Pa of suction, a 520 ml dustbin and a 260 ml water tank for mopping, for about €216, rated 4.4 by nearly 800 owners. It comes from a third-party seller and has no self-empty dock.
+Verdict: Laser navigation, 5,000 Pa of suction, a 520 ml dustbin and a 260 ml water tank for mopping, for about €179, rated 4.4 by nearly 800 owners. It comes from a third-party seller and has no self-empty dock.
 
 #### What kind of navigation do you actually get under €300 now?
 A few years ago, sub-€300 meant random-bounce navigation with no memory between cleans; that's no longer true across the board. Several budget-tier robots now ship with genuine lidar or basic vision mapping, giving room-by-room cleaning, resumable cleans after charging, and app-drawn no-go zones — features that were mid-range exclusives not long ago. What you still don't get at this price is the mapping precision or multi-floor memory of pricier models: budget lidar units typically hold one or two saved maps rather than several, and re-mapping after furniture moves takes longer. For a typical Irish terraced house or apartment with a fairly stable layout, that's rarely a practical problem. It becomes one if you rearrange furniture often or want separate saved maps for upstairs and downstairs — check the spec sheet's map-storage number specifically, not just whether it says smart navigation.
@@ -4685,7 +4546,7 @@ Verdict: Xiaomi's X10 maps the house with LiDAR, vacuums and mops in the same ru
 
 ### 2. eufy L60 Robot Vacuum (5,000 Pa)  [Best Anti-Tangle Value]
 Brand: eufy
-Price: ~€169
+Price: ~€249
 Rating: 4.2/5 (Amazon.ie)
 Suction: 5,000 Pa
 Navigation: Laser mapping
@@ -4697,7 +4558,7 @@ Verdict: The mapped mid-ranger: eufy quality navigation without paying for a doc
 
 ### 3. Xiaomi Robot Vacuum S40C (5,000 Pa, Laser)  [Best Suction for Hair]
 Brand: Xiaomi
-Price: ~€216
+Price: ~€179
 Rating: 4.4/5 (Amazon.ie)
 Suction: 5,000 Pa
 Navigation: Laser
@@ -4706,7 +4567,7 @@ Water tank: 260 ml
 Battery: Up to 100 min
 Pros: Laser navigation and 5,000 Pa; Vacuums and mops in one pass; Large 520 ml dustbin
 Cons: Third-party seller; No self-empty dock
-Verdict: Laser navigation, 5,000 Pa of suction, a 520 ml dustbin and a 260 ml water tank for mopping, for about €216, rated 4.4 by nearly 800 owners. It comes from a third-party seller and has no self-empty dock.
+Verdict: Laser navigation, 5,000 Pa of suction, a 520 ml dustbin and a 260 ml water tank for mopping, for about €179, rated 4.4 by nearly 800 owners. It comes from a third-party seller and has no self-empty dock.
 
 ### 4. Xiaomi Mi Robot Vacuum-Mop P  [Budget Pet Pick]
 Brand: Xiaomi
@@ -4776,7 +4637,7 @@ Verdict: Xiaomi's X10 maps the house with LiDAR, vacuums and mops in the same ru
 
 ### 2. Xiaomi Robot Vacuum S40C (5,000 Pa, Laser)  [Best Value Combo]
 Brand: Xiaomi
-Price: ~€216
+Price: ~€179
 Rating: 4.4/5 (Amazon.ie)
 Suction: 5,000 Pa
 Navigation: Laser
@@ -4785,7 +4646,7 @@ Water tank: 260 ml
 Battery: Up to 100 min
 Pros: Laser navigation and 5,000 Pa; Vacuums and mops in one pass; Large 520 ml dustbin
 Cons: Third-party seller; No self-empty dock
-Verdict: Laser navigation, 5,000 Pa of suction, a 520 ml dustbin and a 260 ml water tank for mopping, for about €216, rated 4.4 by nearly 800 owners. It comes from a third-party seller and has no self-empty dock.
+Verdict: Laser navigation, 5,000 Pa of suction, a 520 ml dustbin and a 260 ml water tank for mopping, for about €179, rated 4.4 by nearly 800 owners. It comes from a third-party seller and has no self-empty dock.
 
 ### 3. Xiaomi Mi Robot Vacuum-Mop P  [Best Budget Combo]
 Brand: Xiaomi
@@ -4867,7 +4728,7 @@ Verdict: The Q Revo MaxV is a genuine flagship with an auto-wash dock that washe
 
 ### 3. eufy L60 Robot Vacuum (5,000 Pa)  [Best Dock-Free Premium]
 Brand: eufy
-Price: ~€169
+Price: ~€249
 Rating: 4.2/5 (Amazon.ie)
 Suction: 5,000 Pa
 Navigation: Laser mapping
