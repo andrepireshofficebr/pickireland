@@ -2187,6 +2187,7 @@ def _hub_espresso_faq():
                             "teaches you to make café drinks; if you want espresso at one touch, a pod or bean-to-cup machine is easier.")})
 _hub_espresso_faq()
 
+HUB_REVIEW_TABLES = {"coffee-machines": "Coffee machine reviews at a glance"}
 STOCK_MOVED = []   # (pagina, produto) que desceram por estoque nesta execucao
 if STOCK_ON:
     for _c in CATS:
@@ -2676,6 +2677,25 @@ for cat in CATS:
                f'{hub_art}{hub_heat}</div>') if _hr else ""
     _hvs = "".join(f'<a href="{v["slug"]}.html">{esc(v["crumb"])} {ARROW}</a>' for v in VS_PAGES if v["cat"] == cat["category"])
     hub_ref += (f'<div class="related"><h2>Head-to-head comparisons</h2>{_hvs}</div>') if _hvs else ""
+    # 05/12/2026: GSC "coffee machine reviews" (pos. ~5, 618 impressoes/28d, 0 cliques) cai no hub de cafeteiras,
+    # que so listava guias. Tabela "reviews at a glance" gerada dos cards EM ESTOQUE (nome, preco e nota exibidos
+    # no site, link para o card no guia). Colada na linha do grid (licao de 29/08): vazia nos outros hubs.
+    hub_rev = ""
+    if cat["category"] in HUB_REVIEW_TABLES:
+        _rows, _seen = [], set()
+        for _pg in cat["pages"]:
+            for _p in _pg["products"]:
+                if stock_state(_p) or _p["asin"] in _seen:
+                    continue
+                _seen.add(_p["asin"])
+                _rows.append(f'<tr><td><a href="{_pg["slug"]}.html#{_p["id"]}">{esc(_p["name"])}</a></td><td>{esc(_p.get("badge", ""))}</td>'
+                             f'<td>about \u20ac{product_price(_p)}</td><td>{_p["rating"]}/5</td><td><a href="{_pg["slug"]}.html">{esc(_pg["h1"])}</a></td></tr>')
+        if len(_rows) >= 5:
+            hub_rev = (f'<h2>{esc(HUB_REVIEW_TABLES[cat["category"]])}</h2>'
+                       f'<p>Every machine currently in our guides, with the price and owner rating Amazon.ie showed when we last checked. '
+                       f'Click a name for the full review: specs, pros, cons and our verdict.</p>'
+                       '<div class="tbl-scroll"><table class="cmp"><tr><th>Machine</th><th>Our verdict</th><th>Price</th><th>Owner rating</th><th>Guide</th></tr>'
+                       + "".join(_rows) + '</table></div>')
     _hl = LAW_ARTICLES.get(cat["category"])
     hub_law = ('<div class="related"><h2>The law, in plain English</h2>'
                f'<a href="{_hl["slug"]}.html">{esc(_hl["hub_text"])} {ARROW}</a></div>') if _hl else ""
@@ -2689,7 +2709,7 @@ for cat in CATS:
 <nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a> › {esc(cat['name'])}</nav>
 <h1>Best {esc(cat['name'])} in Ireland — All Guides</h1>
 <p class="intro">{esc(cat['hub_intro'])}</p>
-<div class="grid">{tiles}</div>{hub_ref}{hub_law}{CALC_CTA.get(cat["category"], "")}{hub_bf}
+<div class="grid">{tiles}</div>{hub_rev}{hub_ref}{hub_law}{CALC_CTA.get(cat["category"], "")}{hub_bf}
 <h2>{esc(cat['name'])}: frequently asked questions</h2>
 {hub_faq}
 """
@@ -2706,6 +2726,9 @@ for cat in CATS:
             hub_desc = f"{_hn} {cat['name'].lower()} compared across {len(cat['pages'])} Irish buying guide{'s' if len(cat['pages']) > 1 else ''}, with prices and owner ratings from Amazon.ie."
     else:
         hub_desc = cat["hub_intro"][:155]
+    if cat["category"] in HUB_REVIEW_TABLES and _hn:
+        hub_desc = (f"Coffee machine reviews for Ireland: {_hn} pod, espresso and bean-to-cup machines compared on price, "
+                    f"owner rating and cost per cup.")
     out = page_shell(cat.get("hub_title") or f"Best {cat['name']} in Ireland 2026 | {SITE_NAME}",
                      hub_desc, f"{DOMAIN}/{cat['category']}/", body, depth=1,
                      jsonld=jsonld_hub(cat), og_type="website",
@@ -4056,10 +4079,10 @@ GIFT_PAGES = [
      "desc": "Christmas gifts under €100 from Amazon.ie, chosen from our Irish buying guides: kitchen, coffee, warmth and cleaner air.",
      "intro": "Under €100 buys a proper appliance rather than a gadget. These are picks from our buying guides that were in stock on Amazon.ie when we last checked, each under €100.",
      "items": [
-        ("afr-002", "Ninja's 4.7-litre single-drawer air fryer is one of the best-rated in our guides and a gift that gets used several times a week."),
+        ("afr-006", "Ariete's 7-litre Airy Fryer XXL takes a family's chips in one go and is rated 4.6 stars by more than 5,000 owners: a gift that gets used several times a week."),
         ("cfm-003", "Nespresso's Vertuo Pop makes a mug or an espresso from a barcoded pod with one button. Easy for anyone, and it looks good on a counter."),
         ("cfm-033", "A Dolce Gusto pod machine that also does hot chocolate, tea and iced drinks, so it suits households where not everyone drinks coffee."),
-        ("afr-008", "Philips' 1000 Series dual-basket fryer cooks in two 3.5-litre baskets that can finish together, or in one 7.1-litre basket for a big batch. Enough for a family."),
+        ("afr-008", "NETTA's 9-litre fryer has two drawers with their own time and temperature, so a main and a side can cook at once, for under €100."),
         ("ebl-006", "A fully fitted double electric blanket with a control for each side, so two people can choose their own heat."),
         ("eht-001", "The best-rated heater in our guides: a 1,500 W ceramic heater with a digital thermostat for a bedroom or home office."),
         ("apr-003", "Levoit's compact HEPA purifier is quiet enough for a bedroom and draws little power, a thoughtful gift for an allergy sufferer."),
@@ -4075,7 +4098,7 @@ GIFT_PAGES = [
         ("rvc-006", "eufy's L60 maps the house with a laser and has an anti-tangle brush for long hair and pet hair, a gift that gives back time every week."),
         ("rvc-003", "A step up in the Xiaomi range with laser navigation, for a bigger home or one with more rooms to map."),
         ("afr-001", "Ninja's dual-zone air fryer cooks two things at once and finishes them together, with thousands of owner reviews behind it."),
-        ("cfm-002", "A pump espresso machine with a steam nozzle, for someone who wants to make café-style coffee themselves."),
+        ("cfm-002", "A 15-bar pump espresso machine with a steam wand and a touchscreen that guides the first shots, for someone who wants to make café-style coffee themselves."),
         ("cfm-018", "Nespresso's CitiZ is a solid, good-looking pod machine for someone who wants espresso without any fuss."),
         ("deh-034", "Meaco's ABC 12L is one of the best-rated dehumidifiers in our guides and quiet enough to run in a living space."),
         ("deh-001", "A dehumidifier with a HEPA filter, so it tackles damp and airborne particles in one machine."),

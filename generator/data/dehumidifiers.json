@@ -61,7 +61,7 @@
       "title": "Best Dehumidifiers in Ireland 2026 for Damp Homes",
       "desc": "Ireland's best dehumidifiers compared: extraction, running costs at Irish electricity rates, noise and laundry drying. Compared for 2026.",
       "h1": "The Best Dehumidifiers in Ireland (2026)",
-      "intro": "We compared the dehumidifiers Irish households actually buy — on extraction rates, electricity cost per litre removed, noise, and how fast they dry a winter washing load. The four below run from about €130 to €230. One spoiler: the brand that dominates this market (Meaco) earns its position, but it isn't the right answer for every room.",
+      "intro": "We compared the dehumidifiers Irish households actually buy — on extraction rates, electricity cost per litre removed, noise, and how fast they dry a winter washing load. The four below run from about €130 to €215. One spoiler: the brand that dominates this market (Meaco) earns its position, but it isn't the right answer for every room.",
       "faq_idx": [
         0,
         1,
@@ -99,7 +99,7 @@
           "asin": "B0CYZYR3NC",
           "name": "Pro Breeze 20L OmniDry Smart Dehumidifier",
           "brand": "Pro Breeze",
-          "price": 230,
+          "price": 190,
           "rating": 4.4,
           "badge": "Best Big-Capacity Pick",
           "specs": {
@@ -118,7 +118,7 @@
             "Compressor output drops in cold, unheated rooms",
             "No HEPA filter, unlike the Meaco"
           ],
-          "verdict": "Pro Breeze's OmniDry pulls up to 20 litres a day, enough for a whole floor or a house drying laundry indoors, and holds a 4.4-star rating from more than 780 Amazon.ie owners at around €230. It runs under 38 dB, lets you set a target humidity, and a drain hose lets it run continuously. Like every compressor unit it slows in a cold, unheated room, and it has no HEPA filter, which is where the Meaco above earns its place."
+          "verdict": "Pro Breeze's OmniDry pulls up to 20 litres a day, enough for a whole floor or a house drying laundry indoors, and holds a 4.4-star rating from more than 780 Amazon.ie owners at around €190. It runs under 38 dB, lets you set a target humidity, and a drain hose lets it run continuously. Like every compressor unit it slows in a cold, unheated room, and it has no HEPA filter, which is where the Meaco above earns its place."
         },
         {
           "id": "deh-028",
@@ -222,7 +222,7 @@
       "title": "Best Small Dehumidifiers for Bedrooms Ireland 2026",
       "desc": "Quiet, compact dehumidifiers for Irish bedrooms, apartments and single rooms — noise levels, size and running costs compared. Our picks for 2026.",
       "h1": "Best Small & Bedroom Dehumidifiers in Ireland",
-      "intro": "Condensation hits bedrooms hardest — we each breathe out half a litre of moisture a night into a cold, closed room. The fix needs to be small enough for a corner and quiet enough to sleep beside. We ranked these three on noise first, then extraction and footprint, because a dehumidifier you switch off at bedtime is a dehumidifier that doesn't work.",
+      "intro": "Condensation hits bedrooms hardest — we each breathe out half a litre of moisture a night into a cold, closed room. The fix needs to be small enough for a corner and quiet enough to sleep beside. We ranked these two on noise first, then extraction and footprint, because a dehumidifier you switch off at bedtime is a dehumidifier that doesn't work.",
       "faq_idx": [
         6,
         5,
@@ -254,31 +254,6 @@
             "No app control"
           ],
           "verdict": "The bedroom and apartment pick: whisper-quiet condensation control from the most trusted brand."
-        },
-        {
-          "id": "deh-007",
-          "asin": "B0FSDWF3CF",
-          "name": "Morphy Richards PureFresh Compact Dehumidifier",
-          "brand": "Morphy Richards",
-          "price": 58,
-          "rating": 4.2,
-          "badge": "Best Brand Mini",
-          "specs": {
-            "Tank": "0.9 L",
-            "Noise": "Quiet",
-            "Extras": "Ambient light",
-            "Use": "Bedrooms, caravans"
-          },
-          "pros": [
-            "Trusted brand mini",
-            "Quiet enough for bedrooms",
-            "Caravan and boat friendly"
-          ],
-          "cons": [
-            "Light-duty extraction",
-            "Frequent emptying"
-          ],
-          "verdict": "Brand-name mini for bedrooms and small damp corners."
         },
         {
           "id": "deh-010",
@@ -356,7 +331,7 @@
         }
       ],
       "stock_note": {
-        "text": "The EasyAcc mini we used to recommend here is out of stock on Amazon.ie, so this guide is down to three picks. For more choice:",
+        "text": "The EasyAcc mini and the Morphy Richards PureFresh we used to recommend here are out of stock on Amazon.ie, so this guide is down to two picks. For more choice:",
         "href": "best-dehumidifiers-ireland.html",
         "label": "The best dehumidifiers in Ireland"
       }
@@ -378,7 +353,7 @@
           "asin": "B0CYZYR3NC",
           "name": "Pro Breeze 20L OmniDry Smart Dehumidifier",
           "brand": "Pro Breeze",
-          "price": 230,
+          "price": 190,
           "rating": 4.4,
           "badge": "Best 20L Overall",
           "specs": {
@@ -397,7 +372,7 @@
             "Compressor output drops in cold, unheated rooms",
             "No HEPA filter for airborne spores"
           ],
-          "verdict": "The 20-litre pick for a large or damp house: Pro Breeze's OmniDry pulls up to 20 litres a day, runs under 38 dB, lets you set a target humidity and takes a drain hose for continuous running. More than 780 Amazon.ie owners rate it 4.4 stars, at around €230. Compressor units lose output in cold rooms, so run it where the heating is on."
+          "verdict": "The 20-litre pick for a large or damp house: Pro Breeze's OmniDry pulls up to 20 litres a day, runs under 38 dB, lets you set a target humidity and takes a drain hose for continuous running. More than 780 Amazon.ie owners rate it 4.4 stars, at around €190. Compressor units lose output in cold rooms, so run it where the heating is on."
         },
         {
           "id": "deh-012",
@@ -439,7 +414,7 @@
             "Display": "Digital humidity"
           },
           "pros": [
-            "€144 less than our top pick",
+            "€104 less than our top pick",
             "12 L/day extraction",
             "2.5 L tank"
           ],
@@ -447,7 +422,7 @@
             "2 of the 3 picks here are better rated by owners",
             "Not our category winner — compare against the Pro Breeze 20L OmniDry"
           ],
-          "verdict": "Devology's 12L/day unit costs about €86, far less than our €230 Pro Breeze pick, and owners rate it 4.3 stars. The reason it isn't first on a page about large, damp homes is extraction: 12 litres a day against 20 is a meaningful gap once you're covering a whole house rather than one floor, and its 2.5-litre tank needs emptying more often. Good value for a single damp room; undersized for the job this page is about."
+          "verdict": "Devology's 12L/day unit costs about €86, far less than our €190 Pro Breeze pick, and owners rate it 4.3 stars. The reason it isn't first on a page about large, damp homes is extraction: 12 litres a day against 20 is a meaningful gap once you're covering a whole house rather than one floor, and its 2.5-litre tank needs emptying more often. Good value for a single damp room; undersized for the job this page is about."
         }
       ],
       "guide": [
@@ -509,7 +484,7 @@
       "title": "Best Dehumidifiers for Drying Clothes Indoors Ireland 2026",
       "desc": "Dry washing indoors overnight for cents: the best laundry-mode dehumidifiers in Ireland vs tumble dryer costs. Compared for 2026.",
       "h1": "Best Dehumidifiers for Drying Clothes in Ireland",
-      "intro": "Eight months a year, the Irish washing line is theoretical. A tumble dryer costs roughly €1.30–1.80 per load at current rates; a dehumidifier in laundry mode dries the same load overnight for about 6–10 cents — gentler on clothes, with zero condensation soaking your walls. These five have the strongest dedicated laundry performance we compared.",
+      "intro": "Eight months a year, the Irish washing line is theoretical. A tumble dryer costs roughly €1.30–1.80 per load at current rates; a dehumidifier in laundry mode dries the same load overnight for about 6–10 cents — gentler on clothes, with zero condensation soaking your walls. These four have the strongest dedicated laundry performance we compared.",
       "faq_idx": [
         3,
         1,
@@ -521,7 +496,7 @@
           "asin": "B0CYZYR3NC",
           "name": "Pro Breeze 20L OmniDry Smart Dehumidifier",
           "brand": "Pro Breeze",
-          "price": 230,
+          "price": 190,
           "rating": 4.4,
           "badge": "Best Laundry Performance",
           "specs": {
@@ -538,7 +513,7 @@
           ],
           "cons": [
             "Compressor output drops in cold, unheated rooms",
-            "€230: the Pro Breeze 12 L pick costs less"
+            "No HEPA filter, unlike the Meaco Arete One"
           ],
           "verdict": "The big-load laundry pick: 20 litres a day, a laundry setting and quiet enough to run overnight — best in a heated room."
         },
@@ -595,28 +570,6 @@
           "verdict": "The bedroom and apartment pick: whisper-quiet condensation control from the most trusted brand."
         },
         {
-          "id": "deh-032",
-          "asin": "B09BNZWPZY",
-          "name": "Pro Breeze OmniDry 12L/Day Dehumidifier",
-          "brand": "Pro Breeze",
-          "price": 150,
-          "rating": 4.5,
-          "badge": "Solid Backup Choice",
-          "specs": {
-            "Extraction": "12 L/day",
-            "Power": "200 W"
-          },
-          "pros": [
-            "€80 less than our top pick",
-            "12 L/day extraction"
-          ],
-          "cons": [
-            "Extracts 8 L/day less than our top pick",
-            "Rated 4.5★ by owners, a touch above our top pick's 4.4★"
-          ],
-          "verdict": "Pro Breeze's 12-litre OmniDry is the smaller sibling of our 20-litre laundry pick, and at €150 against €230 it's the cheaper way into the same brand. It extracts 12 litres a day rather than 20, so a full family wash takes longer to dry, though owners rate it 4.5 stars, a touch above the bigger model. Both are compressor units, which lose output below about 15°C, so either works best in a heated utility room. A good fit for couples or smaller loads; larger households should take the 20-litre model."
-        },
-        {
           "id": "deh-034",
           "asin": "B07FKXCHBK",
           "name": "Meaco MeacoDry ABC 12L (Ultra-Quiet)",
@@ -631,7 +584,7 @@
             "Power": "165 W"
           },
           "pros": [
-            "€199 — 3rd-cheapest of the 5 picks here",
+            "€199 — 3rd-cheapest of the 4 picks here",
             "12 L/day extraction",
             "36–40 dB noise"
           ],
@@ -730,26 +683,29 @@
         },
         {
           "id": "deh-022",
-          "asin": "B09BNZWPZY",
-          "name": "Pro Breeze OmniDry 12L/Day Dehumidifier",
-          "brand": "Pro Breeze",
-          "price": 150,
+          "asin": "B093TK2M7F",
+          "name": "MeacoDry Arete One 20L Dehumidifier & HEPA Air Purifier",
+          "brand": "Meaco",
+          "price": 307,
           "rating": 4.5,
-          "badge": "Best Value 12L",
+          "badge": "Best Whole-Home Mould Control",
           "specs": {
-            "Extraction": "12 L/day",
-            "Power": "200 W"
+            "Extraction": "20 L/day",
+            "Filter": "H13 HEPA built in",
+            "Noise": "38 dB",
+            "Tank": "4.8 L",
+            "Power": "204 W"
           },
           "pros": [
-            "Automatic humidity sensor with display",
-            "24-hour timer",
-            "12 L/day for €80 less than the Pro Breeze 20L"
+            "20 L/day at 38 dB, quiet for its size",
+            "H13 HEPA filter built in",
+            "Laundry mode and 5-year warranty"
           ],
           "cons": [
-            "No HEPA filter, unlike the Meaco Arete One",
-            "Compressor output drops in cold rooms"
+            "Dearest machine on this page",
+            "Heavy at 15 kg"
           ],
-          "verdict": "For a damp bedroom or box room, Pro Breeze's 12-litre OmniDry holds humidity down with an automatic humidity sensor and a 24-hour timer, and owners rate it 4.5 stars across thousands of reviews. At about €150 it is the cheapest way on this page to keep a room below the level mould needs, but it has no HEPA filter for spores, and like any compressor unit it slows down below about 15°C. Pair it with heating in winter; for filtration, the Meaco Arete One is the pick."
+          "verdict": "For mould across a whole house, the 20-litre Arete One pulls up to 20 litres a day at a rated 38 dB and pushes the air through a built-in H13 HEPA filter, with a 4.8-litre tank and a 5-year warranty from Meaco Ireland. At about €307 it is the dearest machine here; the Pro Breeze 20L matches its extraction for less but has no HEPA filter."
         },
         {
           "id": "deh-025",
@@ -781,7 +737,7 @@
           "asin": "B0CYZYR3NC",
           "name": "Pro Breeze 20L OmniDry Smart Dehumidifier",
           "brand": "Pro Breeze",
-          "price": 230,
+          "price": 190,
           "rating": 4.4,
           "badge": "Best Big-Room Extraction",
           "specs": {
@@ -800,7 +756,7 @@
             "Compressor output drops in cold, unheated rooms",
             "No HEPA filter for airborne spores"
           ],
-          "verdict": "Pro Breeze's OmniDry pulls up to 20 litres a day, and holds a 4.4-star rating from more than 780 Amazon.ie owners at around €230. It runs under 38 dB, measures room humidity so you can set a target level, and a drain hose lets it run continuously in a damp room. Like every compressor unit it slows in a cold, unheated space, and it has no HEPA filter, so our Meaco pick remains the better choice where visible mould and spores are the concern."
+          "verdict": "Pro Breeze's OmniDry pulls up to 20 litres a day, and holds a 4.4-star rating from more than 780 Amazon.ie owners at around €190. It runs under 38 dB, measures room humidity so you can set a target level, and a drain hose lets it run continuously in a damp room. Like every compressor unit it slows in a cold, unheated space, and it has no HEPA filter, so our Meaco pick remains the better choice where visible mould and spores are the concern."
         }
       ],
       "guide": [

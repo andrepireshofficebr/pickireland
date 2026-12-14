@@ -61,7 +61,7 @@
       "title": "Best Air Purifiers in Ireland 2026 — HEPA Picks Compared",
       "desc": "Ireland's best air purifiers for mould spores, pollen and dust — true HEPA, CADR and filter costs compared. Compared for 2026.",
       "h1": "The Best Air Purifiers in Ireland (2026)",
-      "intro": "Between damp-loving mould spores, lengthening pollen seasons and winter smoke, Irish indoor air earns more attention than it gets. We compared true-HEPA purifiers on the numbers that matter — CADR per room size, five-year filter costs, and night-time noise — then picked five winners across budgets from €62 to €180.",
+      "intro": "Between damp-loving mould spores, lengthening pollen seasons and winter smoke, Irish indoor air earns more attention than it gets. We compared true-HEPA purifiers on the numbers that matter — CADR per room size, five-year filter costs, and night-time noise — then picked five winners across budgets from €53 to €146.",
       "faq_idx": [
         0,
         2,
@@ -121,7 +121,7 @@
           "asin": "B0CCF2KFHR",
           "name": "Philips 600 Series Air Purifier (App Control)",
           "brand": "Philips",
-          "price": 144,
+          "price": 84,
           "rating": 4.5,
           "badge": "Best Overall",
           "specs": {
@@ -147,7 +147,7 @@
           "asin": "B0FDWK7YL2",
           "name": "Levoit Core 300S Smart HEPA Air Purifier (CADR 258 m³/h)",
           "brand": "Levoit",
-          "price": 180,
+          "price": 146,
           "rating": 4.6,
           "badge": "Best Smart Large-Room",
           "specs": {
@@ -167,14 +167,14 @@
             "Dearer than the Philips and the bedroom Levoit",
             "Filter swap every 6–8 months"
           ],
-          "verdict": "Levoit's upgraded Core 300S is the pick for a living room or an open-plan space: a CADR of 258 m³/h is enough to clean 54 m² twice an hour, and Levoit rates it for rooms up to 108 m² at one change an hour. A laser PM2.5 sensor runs the auto mode, the VeSync app and Alexa handle schedules, and sleep mode drops to 24 dB with the lights off, so it can also sit in a bedroom. Over 600 owners rate it 4.6 stars, and it is sold and shipped by Amazon. At around €180 it costs about €88 more than the Philips above, and the filter needs replacing every 6–8 months, so budget for that. Best for buyers who want one smart purifier that covers a big room."
+          "verdict": "Levoit's upgraded Core 300S is the pick for a living room or an open-plan space: a CADR of 258 m³/h is enough to clean 54 m² twice an hour, and Levoit rates it for rooms up to 108 m² at one change an hour. A laser PM2.5 sensor runs the auto mode, the VeSync app and Alexa handle schedules, and sleep mode drops to 24 dB with the lights off, so it can also sit in a bedroom. Over 600 owners rate it 4.6 stars, and it is sold and shipped by Amazon. At around €146 it costs about €62 more than the Philips above, and the filter needs replacing every 6–8 months, so budget for that. Best for buyers who want one smart purifier that covers a big room."
         },
         {
           "id": "apr-003",
           "asin": "B0CG1N11DV",
           "name": "LEVOIT Bedroom Air Purifier (Quiet HEPA)",
           "brand": "Levoit",
-          "price": 62,
+          "price": 53,
           "rating": 4.4,
           "badge": "Best for Bedrooms",
           "specs": {
@@ -231,7 +231,7 @@
           "badge": "Worth Considering",
           "specs": {},
           "pros": [
-            "€105 — 2nd-cheapest of the 5 picks here"
+            "€105 — 3rd-cheapest of the 5 picks here"
           ],
           "cons": [
             "2 of the 5 picks here are better rated by owners",
@@ -306,7 +306,7 @@
           "asin": "B0CCF2KFHR",
           "name": "Philips 600 Series Air Purifier (App Control)",
           "brand": "Philips",
-          "price": 144,
+          "price": 84,
           "rating": 4.5,
           "badge": "Best Allergy Pick",
           "specs": {
@@ -332,7 +332,7 @@
           "asin": "B0FDWK7YL2",
           "name": "Levoit Core 300S Smart HEPA Air Purifier (CADR 258 m³/h)",
           "brand": "Levoit",
-          "price": 180,
+          "price": 146,
           "rating": 4.6,
           "badge": "Best Whole-Room Allergy",
           "specs": {
@@ -359,7 +359,7 @@
           "asin": "B0CG1N11DV",
           "name": "LEVOIT Bedroom Air Purifier (Quiet HEPA)",
           "brand": "Levoit",
-          "price": 62,
+          "price": 53,
           "rating": 4.4,
           "badge": "Best Bedroom Allergy",
           "specs": {
@@ -386,7 +386,7 @@
           "name": "MELEDEN Small Air Purifier (HEPA13, Pet)",
           "brand": "MELEDEN",
           "price": 31,
-          "rating": 4.0,
+          "rating": 4.1,
           "badge": "Best Pet Dander Budget",
           "specs": {
             "Filter": "True HEPA H13",
@@ -497,7 +497,7 @@
           "asin": "B0CG1N11DV",
           "name": "LEVOIT Bedroom Air Purifier (Quiet HEPA)",
           "brand": "Levoit",
-          "price": 62,
+          "price": 53,
           "rating": 4.4,
           "badge": "Quietest Overall",
           "specs": {
@@ -523,7 +523,7 @@
           "asin": "B0CCF2KFHR",
           "name": "Philips 600 Series Air Purifier (App Control)",
           "brand": "Philips",
-          "price": 144,
+          "price": 84,
           "rating": 4.5,
           "badge": "Best Quiet All-Rounder",
           "specs": {
@@ -550,7 +550,7 @@
           "name": "MELEDEN Small Air Purifier (HEPA13, Pet)",
           "brand": "MELEDEN",
           "price": 31,
-          "rating": 4.0,
+          "rating": 4.1,
           "badge": "Best Quiet Budget",
           "specs": {
             "Filter": "True HEPA H13",
@@ -599,7 +599,7 @@
           "asin": "B0FDWK7YL2",
           "name": "Levoit Core 300S Smart HEPA Air Purifier (CADR 258 m³/h)",
           "brand": "Levoit",
-          "price": 180,
+          "price": 146,
           "rating": 4.6,
           "badge": "Best Quiet Large Room",
           "specs": {
@@ -626,7 +626,7 @@
           "asin": "B08KPK8NKN",
           "name": "Blueair Blue Max 3450i Smart WiFi",
           "brand": "Blueair",
-          "price": 243,
+          "price": 303,
           "rating": 4.2,
           "badge": "Notable Mention",
           "specs": {
@@ -642,9 +642,9 @@
           ],
           "cons": [
             "4 of the 6 picks here are better rated by owners",
-            "€181 more than our top pick, which owners rate higher at 4.4★"
+            "€250 more than our top pick, which owners rate higher at 4.4★"
           ],
-          "verdict": "Blueair is a genuinely well-regarded brand and the Blue Max 3450i is the most expensive machine on this page at €243. Its 4.2-star owner score is the second-lowest on this page, though, and it costs more than five times our quietest pick. Blueair's reputation is built on filtration rather than silence specifically, so unless you already want the brand, the €62 LEVOIT does the bedroom job this page is about for a fraction of the outlay."
+          "verdict": "Blueair is a genuinely well-regarded brand and the Blue Max 3450i is the most expensive machine on this page at €303. Its 4.2-star owner score is the second-lowest on this page, though, and it costs more than five times our quietest pick. Blueair's reputation is built on filtration rather than silence specifically, so unless you already want the brand, the €53 LEVOIT does the bedroom job this page is about for a fraction of the outlay."
         }
       ]
     },
@@ -765,7 +765,7 @@
           "asin": "B0CCF2KFHR",
           "name": "Philips 600 Series Air Purifier (App Control)",
           "brand": "Philips",
-          "price": 144,
+          "price": 84,
           "rating": 4.5,
           "badge": "Best Efficient Large",
           "specs": {
@@ -878,7 +878,7 @@
           "asin": "B0CCF2KFHR",
           "name": "Philips 600 Series Air Purifier (App Control)",
           "brand": "Philips",
-          "price": 144,
+          "price": 84,
           "rating": 4.5,
           "badge": "Best Under €150",
           "specs": {
@@ -904,7 +904,7 @@
           "asin": "B0CG1N11DV",
           "name": "LEVOIT Bedroom Air Purifier (Quiet HEPA)",
           "brand": "Levoit",
-          "price": 62,
+          "price": 53,
           "rating": 4.4,
           "badge": "Best Value Bedroom",
           "specs": {
@@ -956,7 +956,7 @@
           "name": "MELEDEN Small Air Purifier (HEPA13, Pet)",
           "brand": "MELEDEN",
           "price": 31,
-          "rating": 4.0,
+          "rating": 4.1,
           "badge": "Best Pet Budget",
           "specs": {
             "Filter": "True HEPA H13",
