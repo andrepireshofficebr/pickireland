@@ -157,9 +157,9 @@
   {
    "slug": "best-heated-throws-ireland",
    "title": "Best Heated Throws Ireland 2026: Electric Throws Compared",
-   "desc": "Five heated throws on Amazon.ie compared for Irish homes: size, heat settings, timer, washability and owner ratings.",
+   "desc": "Four heated throws on Amazon.ie compared for Irish homes: size, heat settings, timer, washability and owner ratings.",
    "h1": "Best Heated Throws in Ireland",
-   "intro": "A heated throw keeps one person warm on the sofa or at a desk without heating the whole room, which is why it is one of the cheapest ways through an Irish winter evening. We compared five throws we could confirm in stock on Amazon.ie on size, heat settings, auto-off timer, washability and owner ratings.",
+   "intro": "A heated throw keeps one person warm on the sofa or at a desk without heating the whole room, which is why it is one of the cheapest ways through an Irish winter evening. We compared four throws we could confirm in stock on Amazon.ie on size, heat settings, auto-off timer, washability and owner ratings.",
    "guide": [
     [
      "Why a heated throw instead of the heating?",
@@ -185,7 +185,7 @@
     },
     {
      "q": "Can you wash a heated throw?",
-     "a": "The throws in this guide are machine washable once the controller is unplugged. Wash at the temperature on the care label (the Cosi Home faux fur says up to 40 °C, the Bedsure 30 °C), and let it dry completely before plugging it back in."
+     "a": "The throws in this guide are machine washable once the controller is unplugged. Wash at the temperature on the care label (the Bedsure says 30 °C), and let it dry completely before plugging it back in."
     },
     {
      "q": "Heated throw or electric blanket?",
@@ -195,10 +195,10 @@
    "products": [
     {
      "id": "ebl-008",
-     "asin": "B07FF6B5F9",
-     "name": "Cosi Home Luxury Heated Throw, Grey Fleece (160 × 130 cm)",
+     "asin": "B07FF8GQL3",
+     "name": "Cosi Home Luxury Heated Throw, Brown Fleece (160 × 130 cm)",
      "brand": "Cosi Home",
-     "price": 55,
+     "price": 50,
      "rating": 4.3,
      "badge": "Best Overall",
      "specs": {
@@ -217,33 +217,7 @@
       "Sold by One Retail Group rather than Amazon (dispatched by Amazon)",
       "Wattage not published on the listing"
      ],
-     "verdict": "The safe choice: Cosi Home's grey fleece throw has more owner ratings than any other heated throw we found on Amazon.ie, 4.3 stars from more than 6,000 people. It is 160 × 130 cm, enough for two people sitting together, with ten heat settings, a 10-hour auto-off timer and a remote with a digital screen. The remote and cable unplug so the whole throw goes in the washing machine. At about €55 it is a sensible middle price; pick it if you want the throw the most owners have lived with."
-    },
-    {
-     "id": "ebl-009",
-     "asin": "B09512J1RT",
-     "name": "Cosi Home Luxury Faux Fur Heated Throw, Pink (160 × 130 cm)",
-     "brand": "Cosi Home",
-     "price": 60,
-     "rating": 4.4,
-     "badge": "Best Faux Fur",
-     "specs": {
-      "Size": "160 × 130 cm",
-      "Heat settings": "9",
-      "Timer": "Up to 9 hours, auto-off",
-      "Fabric": "Faux fur one side, micro-fleece the other",
-      "Washing": "Machine washable, up to 40 °C"
-     },
-     "pros": [
-      "Faux fur on one side, fleece on the other",
-      "Nine heat settings with a remote",
-      "Remote and cable detach for washing"
-     ],
-     "cons": [
-      "This listing is the pink colour; check the colour before you order",
-      "Faux fur takes longer to dry after washing"
-     ],
-     "verdict": "The cosiest feel here: one side is faux fur and the other micro-fleece, so it is warm before you even switch it on. It is the same 160 × 130 cm size as the grey Cosi Home, with nine heat settings and a timer of up to 9 hours, and it washes at up to 40 °C once the remote is unplugged. Owners rate it 4.4 stars from about 360 ratings, and it was about €60 when we checked. Pick it as a gift, or if fleece alone feels too thin."
+     "verdict": "The safe choice: Cosi Home's fleece throw, now in stock in brown (the grey is not), has more owner ratings than any other heated throw we found on Amazon.ie, 4.3 stars from more than 6,000 people. It is 160 × 130 cm, enough for two people sitting together, with ten heat settings, a 10-hour auto-off timer and a remote with a digital screen. The remote and cable unplug so the whole throw goes in the washing machine. At about €50 it is one of the cheapest throws here; pick it if you want the throw the most owners have lived with."
     },
     {
      "id": "ebl-010",
@@ -267,7 +241,7 @@
      ],
      "cons": [
       "Dearest throw here",
-      "Six heat settings, fewer than the Cosi Home throws"
+      "Six heat settings, fewer than the Cosi Home throw"
      ],
      "verdict": "Bedsure is the only throw here whose listing states its power, 120 W, which is the same as a double electric underblanket and a tiny fraction of a room heater. It has six heat levels, ten timer settings, a pre-heat mode and an 8-hour automatic switch-off, in a ribbed flannel 130 × 160 cm throw that washes at 30 °C. Owners rate it 4.3 stars from about 880 ratings. At about €73 it is the dearest here; pick it if you want to know exactly what it costs to run, from a seller that is Amazon itself."
     },

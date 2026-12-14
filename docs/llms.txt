@@ -2,7 +2,7 @@
 > Independent product comparison guides for Irish shoppers. Every pick factors in Irish prices, running costs on Irish electricity, weather and legal rules.
 
 Site: https://pickireland.best/ | Market: Republic of Ireland | Language: en-IE | Currency: EUR
-Author: André Pires (Founder & Editor). 12 categories, 53 buying guides, 182 products compared.
+Author: André Pires (Founder & Editor). 12 categories, 53 buying guides, 181 products compared.
 
 ## Methodology
 Products are compared on manufacturer specifications, verified owner feedback and Amazon.ie ratings, running costs calculated at Irish electricity rates, and suitability for Irish conditions and law. We do not physically test products; guides are research- and specification-based, and say so. Rankings are never influenced by affiliate commission.
@@ -29,7 +29,7 @@ Not the right tool for: UK-specific buying advice, commercial or industrial equi
 - [Coffee Machines](https://pickireland.best/coffee-machines/) — 5 guides, 22 products compared
 - [Dehumidifiers](https://pickireland.best/dehumidifiers/) — 5 guides, 17 products compared
 - [Electric Bikes](https://pickireland.best/electric-bikes/) — 5 guides, 13 products compared
-- [Electric Blankets](https://pickireland.best/electric-blankets/) — 2 guides, 9 products compared
+- [Electric Blankets](https://pickireland.best/electric-blankets/) — 2 guides, 8 products compared
 - [Electric Heaters](https://pickireland.best/electric-heaters/) — 5 guides, 18 products compared
 - [Electric Scooters](https://pickireland.best/electric-scooters/) — 5 guides, 0 products compared
 - [Heated Clothes Airers](https://pickireland.best/heated-airers/) — 1 guides, 3 products compared
@@ -75,7 +75,7 @@ Not the right tool for: UK-specific buying advice, commercial or industrial equi
 
 ### Electric Blankets
 - [Best Electric Blankets in Ireland](https://pickireland.best/electric-blankets/best-electric-blankets-ireland.html) — Electric blankets and heated throws on Amazon.ie compared for Irish homes: wattage, cost per hour at Irish rates, dual control and owner ratings. Top pick: Wärmer Fully Fitted Double Electric Blanket, Dual Control (120W) (~€72).
-- [Best Heated Throws in Ireland](https://pickireland.best/electric-blankets/best-heated-throws-ireland.html) — Five heated throws on Amazon.ie compared for Irish homes: size, heat settings, timer, washability and owner ratings. Top pick: Cosi Home Luxury Heated Throw, Grey Fleece (160 × 130 cm) (~€55).
+- [Best Heated Throws in Ireland](https://pickireland.best/electric-blankets/best-heated-throws-ireland.html) — Four heated throws on Amazon.ie compared for Irish homes: size, heat settings, timer, washability and owner ratings. Top pick: Cosi Home Luxury Heated Throw, Brown Fleece (160 × 130 cm) (~€50).
 
 ### Electric Heaters
 - [The Best Electric Heaters in Ireland (2026)](https://pickireland.best/electric-heaters/best-electric-heaters-ireland.html) — The best electric heaters for Irish homes in 2026, compared on real running costs per hour, heat type and safety. Ranked for 2026. Top pick: Dreo 1500W Ceramic Space Heater (~€56).

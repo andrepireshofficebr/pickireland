@@ -4,7 +4,7 @@
 
 Site: https://pickireland.best/ | Market: Republic of Ireland | Language: en-IE | Currency: EUR
 Author: André Pires (Founder & Editor).
-Generated: 2026-12-14 | 12 categories | 53 guides | 182 product entries
+Generated: 2026-12-14 | 12 categories | 53 guides | 181 product entries
 
 ## Methodology
 Products are compared on manufacturer specifications, verified owner feedback and Amazon.ie ratings, running costs calculated at Irish electricity rates, and suitability for Irish conditions and law. We do not physically test products; guides are research- and specification-based, and say so. Rankings are never influenced by affiliate commission.
@@ -1181,7 +1181,7 @@ Water tank: 800 ml
 Grinder: Built-in, 250 g hopper
 Pros: €294 less than our top pick; 15 bar pressure; 1080 W power
 Cons: Lowest owner rating of the picks here at 3.6★; 3.6★ owner rating is only average for this price bracket
-Verdict: Ariete's retro-styled Moderna brings 15-bar pump pressure into a similar price bracket as the Nespresso Vertuo, positioning it as a manual-espresso alternative for buyers who like the styling. Its 3.6-star owner rating is the lowest of any machine on this page, which is worth weighing honestly against the €170 asking price — it's a noticeably softer score than the Chefman CraftBrew or the Magnifica S achieve. Buying via Amazon.ie still gives full standard returns cover, and it hasn't built up the multi-year track record that De'Longhi's proven platforms have, with owners reporting inconsistent seller support. Only worth considering if the retro design is a genuine priority; buyers focused purely on reliability and score should choose the Krups Virtuoso+ at a lower price instead.
+Verdict: Ariete's retro-styled Moderna brings 15-bar pump pressure into a similar price bracket as the Nespresso Vertuo, positioning it as a manual-espresso alternative for buyers who like the styling. Its 3.6-star owner rating is the lowest of any machine on this page, which is worth weighing honestly against the €170 asking price — it's a noticeably softer score than the Chefman CraftBrew or the Magnifica S achieve. Buying via Amazon.ie still gives full standard returns cover, and it hasn't built up the multi-year track record that De'Longhi's proven platforms have, with owners reporting inconsistent seller support. Only worth considering if the retro design is a genuine priority; buyers focused purely on reliability and score should choose the Chefman CraftBrew at a lower price instead.
 
 #### What type of coffee machine actually fits how you drink coffee?
 Start from your habit, not the spec sheet: one or two cups a day, mostly black or with a splash of milk, points at a pod machine or a simple filter brewer; a household making six to ten milk-based drinks a day with different people wanting different strengths is exactly what bean-to-cup automatics were built for; and manual espresso rewards anyone who enjoys grinding and tamping with better coffee per euro than any automatic. A pod or filter setup means minimal fuss, minimal counter space and no skill required. A bean-to-cup automatic means pressing a button and getting a repeatable flat white without a queue forming before work. Manual espresso repays the time you put in but punishes anyone who wants to grab a cup and leave. None of these is objectively best; each is a poor fit for the wrong household, which is why one single machine rarely tops every list here.
@@ -2486,7 +2486,7 @@ A: For anyone commuting in a skirt, suit, or generally restrictive clothing, yes
 ==============================================================================
 # CATEGORY: Electric Blankets
 URL: https://pickireland.best/electric-blankets/
-2 guides, 9 product entries
+2 guides, 8 product entries
 ==============================================================================
 
 An electric blanket is the cheapest way to stay warm on an Irish winter night: a double underblanket draws 70–120 W, about 3–5 cent an hour at Irish day rates, against 76 cent for a 2 kW heater. You heat the bed you are in, not the whole room. We compare underblankets and heated throws on wattage, controls, size and owner ratings on Amazon.ie.
@@ -2566,14 +2566,14 @@ Verdict: The Bauer heated throw is for the hours you are not in bed: on the sofa
 ------------------------------------------------------------------------------
 ## GUIDE: Best Heated Throws in Ireland
 URL: https://pickireland.best/electric-blankets/best-heated-throws-ireland.html
-Summary: Five heated throws on Amazon.ie compared for Irish homes: size, heat settings, timer, washability and owner ratings.
+Summary: Four heated throws on Amazon.ie compared for Irish homes: size, heat settings, timer, washability and owner ratings.
 ------------------------------------------------------------------------------
 
-A heated throw keeps one person warm on the sofa or at a desk without heating the whole room, which is why it is one of the cheapest ways through an Irish winter evening. We compared five throws we could confirm in stock on Amazon.ie on size, heat settings, auto-off timer, washability and owner ratings.
+A heated throw keeps one person warm on the sofa or at a desk without heating the whole room, which is why it is one of the cheapest ways through an Irish winter evening. We compared four throws we could confirm in stock on Amazon.ie on size, heat settings, auto-off timer, washability and owner ratings.
 
-### 1. Cosi Home Luxury Heated Throw, Grey Fleece (160 × 130 cm)  [Best Overall]
+### 1. Cosi Home Luxury Heated Throw, Brown Fleece (160 × 130 cm)  [Best Overall]
 Brand: Cosi Home
-Price: ~€55
+Price: ~€50
 Rating: 4.3/5 (Amazon.ie)
 Size: 160 × 130 cm
 Heat settings: 10
@@ -2582,22 +2582,9 @@ Fabric: Double-sided micro-fleece
 Controls: Remote with digital screen, detachable
 Pros: By far the most owner ratings here: more than 6,000; Ten heat settings and a 10-hour timer; Big enough for two people on a sofa
 Cons: Sold by One Retail Group rather than Amazon (dispatched by Amazon); Wattage not published on the listing
-Verdict: The safe choice: Cosi Home's grey fleece throw has more owner ratings than any other heated throw we found on Amazon.ie, 4.3 stars from more than 6,000 people. It is 160 × 130 cm, enough for two people sitting together, with ten heat settings, a 10-hour auto-off timer and a remote with a digital screen. The remote and cable unplug so the whole throw goes in the washing machine. At about €55 it is a sensible middle price; pick it if you want the throw the most owners have lived with.
+Verdict: The safe choice: Cosi Home's fleece throw, now in stock in brown (the grey is not), has more owner ratings than any other heated throw we found on Amazon.ie, 4.3 stars from more than 6,000 people. It is 160 × 130 cm, enough for two people sitting together, with ten heat settings, a 10-hour auto-off timer and a remote with a digital screen. The remote and cable unplug so the whole throw goes in the washing machine. At about €50 it is one of the cheapest throws here; pick it if you want the throw the most owners have lived with.
 
-### 2. Cosi Home Luxury Faux Fur Heated Throw, Pink (160 × 130 cm)  [Best Faux Fur]
-Brand: Cosi Home
-Price: ~€60
-Rating: 4.4/5 (Amazon.ie)
-Size: 160 × 130 cm
-Heat settings: 9
-Timer: Up to 9 hours, auto-off
-Fabric: Faux fur one side, micro-fleece the other
-Washing: Machine washable, up to 40 °C
-Pros: Faux fur on one side, fleece on the other; Nine heat settings with a remote; Remote and cable detach for washing
-Cons: This listing is the pink colour; check the colour before you order; Faux fur takes longer to dry after washing
-Verdict: The cosiest feel here: one side is faux fur and the other micro-fleece, so it is warm before you even switch it on. It is the same 160 × 130 cm size as the grey Cosi Home, with nine heat settings and a timer of up to 9 hours, and it washes at up to 40 °C once the remote is unplugged. Owners rate it 4.4 stars from about 360 ratings, and it was about €60 when we checked. Pick it as a gift, or if fleece alone feels too thin.
-
-### 3. Bedsure Heated Throw, Ribbed Flannel (130 × 160 cm, 120W)  [Only One With Published Wattage]
+### 2. Bedsure Heated Throw, Ribbed Flannel (130 × 160 cm, 120W)  [Only One With Published Wattage]
 Brand: Bedsure
 Price: ~€73
 Rating: 4.3/5 (Amazon.ie)
@@ -2608,10 +2595,10 @@ Heat settings: 6
 Timer: 10 timer settings, 8-hour auto-off
 Washing: Machine washable, 30 °C
 Pros: Publishes its wattage (120 W), so the running cost is known; Pre-heat function and 8-hour auto-off; Sold and shipped by Amazon
-Cons: Dearest throw here; Six heat settings, fewer than the Cosi Home throws
+Cons: Dearest throw here; Six heat settings, fewer than the Cosi Home throw
 Verdict: Bedsure is the only throw here whose listing states its power, 120 W, which is the same as a double electric underblanket and a tiny fraction of a room heater. It has six heat levels, ten timer settings, a pre-heat mode and an 8-hour automatic switch-off, in a ribbed flannel 130 × 160 cm throw that washes at 30 °C. Owners rate it 4.3 stars from about 880 ratings. At about €73 it is the dearest here; pick it if you want to know exactly what it costs to run, from a seller that is Amazon itself.
 
-### 4. Bauer Professional Electric Heated Throw, 120 x 160 cm  [Best Value]
+### 3. Bauer Professional Electric Heated Throw, 120 x 160 cm  [Best Value]
 Brand: Bauer
 Price: ~€50
 Rating: 4.4/5 (Amazon.ie)
@@ -2622,7 +2609,7 @@ Pros: Cheapest throw here; 4.4 stars from more than 300 owners; Soft fleece
 Cons: Narrower than the 130 cm throws; Wattage not published on the listing
 Verdict: The lowest price in this guide at about €50, with one of the higher owner ratings, 4.4 stars from more than 300 people. It is a soft fleece throw, 120 × 160 cm, so a little narrower than the others: right for one person on the sofa or at a desk. Pick it if you want a good heated throw for the least money.
 
-### 5. HOMLYNS LuxeHeat Heated Throw, Flannel and Sherpa (160 × 130 cm)  [Longest Cable]
+### 4. HOMLYNS LuxeHeat Heated Throw, Flannel and Sherpa (160 × 130 cm)  [Longest Cable]
 Brand: HOMLYNS
 Price: ~€52
 Rating: 4.3/5 (Amazon.ie)
@@ -2652,7 +2639,7 @@ Q: Can I sleep under a heated throw?
 A: A throw is designed to go over you, not under you, and most manufacturers don't intend it as an all-night bed blanket. If you want a warm bed, an electric underblanket is the right product; if you nod off on the sofa, the auto-off timer is there for that.
 
 Q: Can you wash a heated throw?
-A: The throws in this guide are machine washable once the controller is unplugged. Wash at the temperature on the care label (the Cosi Home faux fur says up to 40 °C, the Bedsure 30 °C), and let it dry completely before plugging it back in.
+A: The throws in this guide are machine washable once the controller is unplugged. Wash at the temperature on the care label (the Bedsure says 30 °C), and let it dry completely before plugging it back in.
 
 Q: Heated throw or electric blanket?
 A: Different jobs. An electric underblanket goes on the mattress under the sheet and warms the bed before you get in. A heated throw goes over you on the sofa or at a desk. Our electric blanket guide covers underblankets.
