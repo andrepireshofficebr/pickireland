@@ -14,11 +14,11 @@
     ],
     [
       "Running costs at Irish rates",
-      "A modern 12L compressor unit draws ~160 W: about 5–6 cents per hour. Run 8 hours daily and you spend roughly €12–15 a month — usually less than the heating energy wasted evaporating damp air, which is why a dehumidifier can lower total bills."
+      "A modern 12L compressor unit draws ~160 W: about 6 cents per hour at €0.38/kWh. Run 8 hours daily and you spend at most about €14.60 a month — usually less than the heating energy wasted evaporating damp air, which is why a dehumidifier can lower total bills."
     ],
     [
       "Laundry mode is the killer feature",
-      "If you dry clothes indoors (most of Ireland, most of the year), laundry mode pays for the machine: a good unit dries a load overnight for ~6 cents of electricity versus ~€1.50+ per tumble-dryer cycle, and without the condensation hitting your walls."
+      "If you dry clothes indoors (most of Ireland, most of the year), laundry mode pays for the machine: a ~160 W unit run for eight hours uses at most about €0.49 of electricity at €0.38/kWh (€0.23 on a night rate), against about €1.03 for a vented or heated-element condenser dryer cycle, and without the condensation hitting your walls. A modern heat pump dryer, at about 1 kWh a cycle, costs about the same per load as the dehumidifier."
     ]
   ],
   "faqs": [
@@ -28,7 +28,7 @@
     },
     {
       "q": "How much does a dehumidifier cost to run in Ireland?",
-      "a": "A 12L compressor model at ~160 W costs about 5–6 cents per hour at typical rates. Eight hours a day works out around €12–15 per month. Desiccant models cost roughly double — but heat the room as a side effect."
+      "a": "A 12L compressor model at ~160 W costs about 6 cents per hour at €0.38/kWh. Eight hours a day works out at about €14.60 per month at most, less once the humidistat switches it off. Desiccant models cost roughly double — but heat the room as a side effect."
     },
     {
       "q": "Will a dehumidifier stop mould and condensation?",
@@ -36,7 +36,7 @@
     },
     {
       "q": "Can I dry clothes with a dehumidifier?",
-      "a": "Absolutely — it's the cheapest indoor drying method in Ireland. Put the airer in a small closed room with the unit on laundry mode and a typical load dries in 6–10 hours for under 10 cents, with no window condensation."
+      "a": "Yes, and it is one of the cheapest ways to dry indoors without making the house damp. Put the airer in a small closed room with the unit on laundry mode and a typical load dries in 6–10 hours. A 160 W machine uses €0.36–€0.61 of electricity in that time at €0.38/kWh, or €0.17–€0.29 on a €0.18 night rate, and the water goes into the tank instead of onto the windows."
     },
     {
       "q": "Dehumidifier or PIV system for a damp house?",
@@ -125,7 +125,7 @@
           "asin": "B0DL5C46CS",
           "name": "HOMCOM 12L/Day Dehumidifier (Continuous Drainage)",
           "brand": "HOMCOM",
-          "price": 132,
+          "price": 142,
           "rating": 4.6,
           "badge": "Challenger Pick",
           "specs": {
@@ -133,14 +133,14 @@
             "Power": "210 W"
           },
           "pros": [
-            "€83 less than our top pick",
+            "€73 less than our top pick",
             "12 L/day extraction",
             "Strong 4.6★ owner rating"
           ],
           "cons": [
             "Matches our top pick's 4.6★ owner rating"
           ],
-          "verdict": "Twelve litres a day of extraction with a continuous drainage option puts this HOMCOM's specs close to the pricier Meaco Arete above, but at roughly €132 it costs meaningfully less. Its 4.6-star owner rating is actually higher than several machines ranked above it here, and buying through Amazon.ie keeps the warranty and returns process straightforward. It hasn't taken our top overall spot because it lacks the HEPA purification and app scheduling that set the Meaco Arete apart, so it's a specs-and-price play rather than a features play. Worth comparing closely against the Masterplug if smart features aren't essential; a strong option for anyone who wants solid extraction without paying for extras."
+          "verdict": "Twelve litres a day of extraction with a continuous drainage option puts this HOMCOM's specs close to the pricier Meaco Arete above, but at roughly €142 it costs meaningfully less. Its 4.6-star owner rating is actually higher than several machines ranked above it here, and buying through Amazon.ie keeps the warranty and returns process straightforward. It hasn't taken our top overall spot because it lacks the HEPA purification and app scheduling that set the Meaco Arete apart, so it's a specs-and-price play rather than a features play. Worth comparing closely against the Masterplug if smart features aren't essential; a strong option for anyone who wants solid extraction without paying for extras."
         },
         {
           "id": "deh-029",
@@ -234,7 +234,7 @@
           "asin": "B0G1Z1X96K",
           "name": "MeacoDry Arete One 6L Dehumidifier & Air Purifier",
           "brand": "Meaco",
-          "price": 169,
+          "price": 160,
           "rating": 4.4,
           "badge": "Best Bedroom Choice",
           "specs": {
@@ -482,9 +482,9 @@
     {
       "slug": "best-dehumidifiers-drying-clothes-ireland",
       "title": "Best Dehumidifiers for Drying Clothes Indoors Ireland 2026",
-      "desc": "Dry washing indoors overnight for cents: the best laundry-mode dehumidifiers in Ireland vs tumble dryer costs. Compared for 2026.",
+      "desc": "The best dehumidifiers for drying clothes indoors in Ireland: laundry mode, noise, and the real cost per load against a tumble dryer at 2026 rates.",
       "h1": "Best Dehumidifiers for Drying Clothes in Ireland",
-      "intro": "Eight months a year, the Irish washing line is theoretical. A tumble dryer costs roughly €1.30–1.80 per load at current rates; a dehumidifier in laundry mode dries the same load overnight for about 6–10 cents — gentler on clothes, with zero condensation soaking your walls. These four have the strongest dedicated laundry performance we compared.",
+      "intro": "Eight months a year, the Irish washing line is theoretical. A vented or older condenser tumble dryer uses about 2.7 kWh a cycle (European Commission figure), or roughly €1.03 at €0.38/kWh; a 151–165 W dehumidifier run for eight hours beside the airer costs at most about €0.50 on the day rate and €0.24 on a night rate — gentler on clothes, and the water ends up in the tank instead of on your walls. These four have the strongest dedicated laundry performance we compared.",
       "faq_idx": [
         3,
         1,
@@ -548,7 +548,7 @@
           "asin": "B0G1Z1X96K",
           "name": "MeacoDry Arete One 6L Dehumidifier & Air Purifier",
           "brand": "Meaco",
-          "price": 169,
+          "price": 160,
           "rating": 4.4,
           "badge": "Best Small-Space Laundry",
           "specs": {
@@ -591,7 +591,7 @@
           "cons": [
             "Extracts 12 L/day rather than our top pick's 20"
           ],
-          "verdict": "The MeacoDry ABC comes from a brand with a genuine track record in Ireland, and its 4.7-star owner rating is higher than our top pick's 4.4. It extracts 12 litres a day against the Pro Breeze's 20, so big family loads take longer, but at 36–40 dB it is just as easy to live beside. Like the Pro Breeze it's a compressor unit, so it slows down in a cold room. At €199 it also costs €31 less than the Pro Breeze, so pick it if you value Meaco's record and a lower price over raw extraction."
+          "verdict": "The MeacoDry ABC comes from a brand with a genuine track record in Ireland, and its 4.7-star owner rating is higher than our top pick's 4.4. It extracts 12 litres a day against the Pro Breeze's 20, so big family loads take longer, but at 36–40 dB it is just as easy to live beside. Like the Pro Breeze it's a compressor unit, so it slows down in a cold room. At €199 it costs about €9 more than the Pro Breeze, so pick it if you value Meaco's record and the higher owner rating over raw extraction."
         }
       ],
       "guide": [
@@ -609,7 +609,7 @@
         ],
         [
           "The real cost versus a tumbler, done properly",
-          "A typical vented or condenser tumble dryer costs roughly €1.30–1.80 per load at the standard 38 cent electricity rate, drawing 2–3kW for 60–90 minutes. A dehumidifier in laundry mode, drawing around 250–300W and running for 6–8 hours overnight to finish the same load, uses roughly 1.8–2.4kWh — about €0.68–0.91 a day on the standard rate, or closer to €0.35–0.45 on a smart-meter night rate. It's slower but meaningfully cheaper, and it does it without the fabric wear a tumble dryer's heat and tumbling action causes. Over a household doing four loads a week — about 17 loads a month — that works out at a saving of roughly €7–19 a month on the standard day rate, rising to €15–25 a month if you schedule the dehumidifier overnight on a smart-meter night rate. Factor in time as well as money: a tumble dryer finishes in under two hours, while the dehumidifier route takes most of a night, so it suits households that can plan a load the evening before rather than needing clothes dry within the hour."
+          "The European Commission puts vented dryers and condenser dryers with a heating element at about 2.7 kWh a cycle, and heat pump dryers at about 1.0 kWh. At the 38 cent day rate that is €1.03 and €0.38 a load. The Meaco machines on this page are rated at 101–165 W, so eight hours beside the airer uses at most 0.8–1.3 kWh: €0.31–€0.50 on the day rate, or €0.15–€0.24 on an 18 cent night rate. So a dehumidifier costs about half as much per load as an older dryer, and about the same as a heat pump dryer, without the fabric wear tumbling causes. Over four loads a week — about 17 a month — that is a saving of roughly €9–€12 a month against an older dryer on the day rate. If you already own a heat pump dryer, there is little to save on electricity. Factor in time as well as money: a tumble dryer finishes in under two hours, while the dehumidifier route takes most of a night, so it suits households that can plan a load the evening before rather than needing clothes dry within the hour."
         ],
         [
           "Desiccant or compressor for a cold utility room?",

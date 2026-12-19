@@ -799,6 +799,21 @@ HEATER_TOPICS = [
      "crumb": "Heating a home office",
      "hub_text": "The cheapest way to heat a home office in Ireland"},
 ]
+# ---------------------------------------------------------------- secar roupa dentro de casa (17/12/2026)
+# Backlog de janeiro adiantado (GA4: o guia de desumidificador para roupa e o que mais converte por
+# visita). Consumo de secadora: Comissao Europeia (pagina tumble dryers), por ciclo. Watts dos
+# desumidificadores: os cards do guia. O airer de 230 W e um exemplo declarado, nao um produto.
+DRYING = {"cat": "dehumidifiers", "slug": "cheapest-way-to-dry-clothes-indoors-ireland",
+          "title": "Cheapest Way to Dry Clothes Indoors in Ireland (2026)",
+          "h1": "The cheapest way to dry clothes indoors in Ireland",
+          "desc": "Dehumidifier, heated airer or tumble dryer? Cost per load at Irish electricity rates, which "
+                  "one keeps the damp out of the house, and how to set the room up.",
+          "crumb": "Drying clothes indoors",
+          "hub_text": "The cheapest way to dry clothes indoors: cost per load compared"}
+DRYER_OLD_KWH, DRYER_HP_KWH = 2.7, 1.0   # kWh por ciclo, vented/resistencia vs bomba de calor (CE, dados de 2020)
+DRYER_SRC = "https://energy-efficient-products.ec.europa.eu/product-list/tumble-dryers_en"
+DRY_HOURS, AIRER_W = 8, 230              # suposicoes declaradas na pagina
+
 # ---- 06/11/2026: seguranca (criancas e animais), home office e resposta direta das 5 guias.
 # REGRA: recurso de seguranca so aparece se estiver nas specs ou nos pros do produto (o que a
 # ficha do fabricante/anuncio confirma). O veredito NAO conta: ele as vezes diz "confira o IP".
@@ -2633,6 +2648,8 @@ for cat in CATS:
         # {related}, mesma licao de 29/08: vazio nas outras categorias, sem mudar o HTML delas.
         heat_rel = ("".join(f'<a href="{t["slug"]}.html">{esc(t["hub_text"])} {ARROW}</a>' for t in HEATER_TOPICS)
                     if cat["category"] == "electric-heaters" else "")
+        if page["slug"] in ("best-dehumidifiers-drying-clothes-ireland", "best-dehumidifiers-ireland", "best-heated-clothes-airers-ireland"):
+            heat_rel += f'<a href="../{DRYING["cat"]}/{DRYING["slug"]}.html">{esc(DRYING["hub_text"])} {ARROW}</a>'
         heat_rel += "".join(f'<a href="{v["slug"]}.html">Compare: {esc(v["crumb"])} {ARROW}</a>'
                             for v in VS_BY_GUIDE.get((cat["category"], page["slug"]), []))
         body = f"""
@@ -2672,9 +2689,13 @@ for cat in CATS:
     hub_art = (f'<a href="{_ha["slug"]}.html">{esc(_ha["hub_text"])} {ARROW}</a>') if _ha else ""
     hub_heat = ("".join(f'<a href="{t["slug"]}.html">{esc(t["hub_text"])} {ARROW}</a>' for t in HEATER_TOPICS)
                 if cat["category"] == "electric-heaters" else "")
+    if cat["category"] == DRYING["cat"]:
+        hub_heat = f'<a href="{DRYING["slug"]}.html">{esc(DRYING["hub_text"])} {ARROW}</a>'
     hub_ref = ('<div class="related"><h2>Running costs, in one table</h2>'
                f'<a href="{_hr["slug"]}.html">{esc(_hr["h1"])} {ARROW}</a>'
                f'{hub_art}{hub_heat}</div>') if _hr else ""
+    if cat["category"] == "heated-airers":
+        hub_ref += f'<div class="related"><h2>What drying a load costs</h2><a href="../{DRYING["cat"]}/{DRYING["slug"]}.html">{esc(DRYING["hub_text"])} {ARROW}</a></div>'
     _hvs = "".join(f'<a href="{v["slug"]}.html">{esc(v["crumb"])} {ARROW}</a>' for v in VS_PAGES if v["cat"] == cat["category"])
     hub_ref += (f'<div class="related"><h2>Head-to-head comparisons</h2>{_hvs}</div>') if _hvs else ""
     # 05/12/2026: GSC "coffee machine reviews" (pos. ~5, 618 impressoes/28d, 0 cliques) cai no hub de cafeteiras,
@@ -3575,6 +3596,140 @@ calculated from manufacturer-published rated power and are indicative, not measu
 
 for _ht in HEATER_TOPICS:
     heater_topic_page(_ht)
+
+def drying_page():
+    cfg = DRYING
+    cat = CATS_BY_SLUG[cfg["cat"]]
+    ref = RC_REF_PAGES[cfg["cat"]]
+    guide = next(pg for pg in cat["pages"] if pg["slug"] == "best-dehumidifiers-drying-clothes-ireland")
+    airer = CATS_BY_SLUG["heated-airers"]["pages"][0]
+    ms = sorted(((w, p) for p, w in ((p, _watts(p.get("specs") or {})) for p in guide["products"]) if w),
+                key=lambda t: t[0])
+    if not ms:
+        return
+    def c(kwh, r=KWH_RATE):
+        return f"€{kwh * r:.2f}"
+    lo, hi = ms[0][0] / 1000 * DRY_HOURS, ms[-1][0] / 1000 * DRY_HOURS
+    air = AIRER_W / 1000 * DRY_HOURS
+    def rng(r):
+        return c(lo, r) if c(lo, r) == c(hi, r) else f"{c(lo, r)}–{c(hi, r)}"
+    N = KWH_RATE_NIGHT
+    rows = [("Unheated clothes airer, window open", "0", "€0.00", "€0.00", "Outside, if the room is ventilated")]
+    rows += [(f'{esc(p["name"])} ({w_txt(w)}&nbsp;W)', f"{w / 1000 * DRY_HOURS:.2f}", c(w / 1000 * DRY_HOURS),
+              c(w / 1000 * DRY_HOURS, N), "Into the tank") for w, p in ms]
+    rows += [("Heat pump tumble dryer", f"{DRYER_HP_KWH:.1f}", c(DRYER_HP_KWH), c(DRYER_HP_KWH, N), "Into the dryer’s tank or drain"),
+             (f"Heated airer ({AIRER_W}&nbsp;W example)", f"{air:.2f}", c(air), c(air, N), "Into the room"),
+             (f"Heated airer plus the {w_txt(ms[-1][0])}&nbsp;W dehumidifier", f"{air + hi:.2f}", c(air + hi), c(air + hi, N), "Into the tank"),
+             ("Vented or heated-element condenser dryer", f"{DRYER_OLD_KWH:.1f}", c(DRYER_OLD_KWH), c(DRYER_OLD_KWH, N), "Outside, or into the dryer’s tank")]
+    tbl = ('<div class="tbl-scroll"><table class="cmp"><tr><th>Method</th><th>kWh per load</th><th>Day rate</th>'
+           '<th>Night rate</th><th>Where the water goes</th></tr>'
+           + "".join(f"<tr><td><b>{a}</b></td><td>{b}</td><td>{d}</td><td>{e}</td><td>{f}</td></tr>" for a, b, d, e, f in rows)
+           + "</table></div>")
+    picks = "".join(f'<li><a href="{guide["slug"]}.html#{p["id"]}">{esc(p["name"])}</a>: {esc(p["specs"].get("Extraction", ""))}, '
+                    f'{esc(p["specs"].get("Noise", ""))}, about €{product_price(p)}, rated {p["rating"]}/5 by owners.</li>'
+                    for p in guide["products"] if not stock_state(p))
+    qa = (f'<p class="quick-answer" id="quick-answer"><strong>Quick answer:</strong> After an airer beside an open window, '
+          f'the cheapest way to dry clothes indoors in Ireland without making the house damp is a dehumidifier next to a '
+          f'plain clothes airer in a small closed room: {rng(KWH_RATE)} a load at {_e2(KWH_RATE)}/kWh for an '
+          f'{DRY_HOURS}-hour run, or {rng(N)} on a night rate. A heat pump tumble dryer costs about the same '
+          f'({c(DRYER_HP_KWH)}) and is much faster. An older vented or condenser dryer costs about {c(DRYER_OLD_KWH)} a load.</p>')
+    save = (DRYER_OLD_KWH - hi) * KWH_RATE
+    faqs = [
+        {"q": "Is it cheaper to dry clothes with a dehumidifier or a tumble dryer?",
+         "a": (f"It depends on the dryer. At {_e2(KWH_RATE)}/kWh, {DRY_HOURS} hours on the dehumidifiers we list costs {rng(KWH_RATE)} at "
+               f"most, against about {c(DRYER_OLD_KWH)} a cycle for a vented or heated-element condenser dryer and about "
+               f"{c(DRYER_HP_KWH)} for a heat pump dryer. If you already own a heat pump dryer, a dehumidifier will not save you much electricity.")},
+        {"q": "Is a heated airer or a dehumidifier better for drying clothes?",
+         "a": (f"In a damp house, the dehumidifier. A {AIRER_W} W heated airer uses more electricity over the same {DRY_HOURS} hours "
+               f"({c(air)} against {rng(KWH_RATE)}) and leaves the water in the room air. The dehumidifier collects it. "
+               "Using both together in a closed room costs more per load but is the quickest option without a tumble dryer.")},
+        {"q": "Does drying clothes indoors cause mould?",
+         "a": ("It can. SEAI's guidance on older buildings lists washing and drying clothes among the activities that push up indoor "
+               "humidity, and says persistent high humidity can lead to condensation and mould, especially in poorly ventilated or "
+               "unheated rooms. Open a window, run the extractor, or collect the water with a dehumidifier.")},
+        {"q": "Which room is best for drying clothes indoors?",
+         "a": ("The smallest heated room you can close: a bathroom, box room or utility room. Keep the door shut so the moisture does not "
+               "spread. With a dehumidifier keep the window shut too; without one, keep it open.")},
+    ]
+    inner = f"""
+{qa}
+<p class="intro">There are four realistic ways to dry washing in an Irish winter: an airer by a window, a heated
+airer, a dehumidifier beside an airer, or a tumble dryer. This page puts them side by side on the two things
+that matter, what a load costs and where the water ends up.</p>
+<h2>Cost per load, method by method</h2>
+{tbl}
+<p class="sources"><strong>How this is worked out:</strong> kWh &times; {_e2(KWH_RATE)} (day) or {_e2(N)} (smart-meter night
+rate), cross-checked against <a href="https://www.seai.ie/data-and-insights/seai-statistics/prices" rel="nofollow noopener"
+target="_blank">SEAI energy price statistics</a>, July 2026. Tumble dryer figures are the
+<a href="{DRYER_SRC}" rel="nofollow noopener" target="_blank">European Commission’s averages per cycle</a> for 2020.
+Dehumidifiers are the maker’s rated power for {DRY_HOURS} hours, and the {AIRER_W}&nbsp;W airer is an example for the same
+{DRY_HOURS} hours: our assumption, not a test. A small load finishes sooner; towels and jeans take longer.</p>
+<h2>Which one should you choose?</h2>
+<ul>
+<li><strong>You have an older vented or condenser dryer.</strong> A dehumidifier beside an airer saves at least {_e2(save)} a load
+on the day rate. At four loads a week that is about {_e2(save * 4 * 52 / 12)} a month, and it also deals with damp in the rest of the house.</li>
+<li><strong>You have a heat pump dryer.</strong> Use it. It costs about the same per load as a dehumidifier and takes less time.</li>
+<li><strong>The house is already damp or the windows stream.</strong> Choose the dehumidifier. A heated airer on its own adds
+the water in your washing to the room.</li>
+<li><strong>The house is dry and you only need to speed up an airer.</strong> A heated airer is the simplest option; see our
+<a href="../heated-airers/{airer['slug']}.html">heated clothes airer guide</a>, and keep a window open while it runs.</li>
+</ul>
+<h2>Why the water matters as much as the cost</h2>
+<p>Everything that evaporates from your washing goes into the air of the room. SEAI’s
+<a href="https://seai.ie/documents/Energy_Efficiency_in_Traditional_Buildings.pdf" rel="nofollow noopener" target="_blank">guidance
+on traditional buildings</a> (section 2.3.1) names clothes washing and drying as a source of indoor humidity, and says mould can
+start on a surface within three to five days at around 80% relative humidity. It usually shows first in cold corners and
+behind curtains and furniture. That is the case for collecting the water or ventilating it away, whichever method you use.
+If you have mould already, start with our <a href="best-dehumidifiers-mould-damp-ireland.html">guide to dehumidifiers for mould and damp</a>.</p>
+<h2>How to set up the room</h2>
+<ol class="method">
+<li><strong>Spin again.</strong> A second fast spin takes out water for very little electricity, and everything after it is quicker.</li>
+<li><strong>Use the smallest heated room with a door.</strong> Compressor dehumidifiers lose output in cold rooms, so avoid an unheated garage.</li>
+<li><strong>Leave gaps.</strong> Air has to move between the clothes. Two half-full airers beat one packed one.</li>
+<li><strong>Point the dehumidifier’s outlet at the airer</strong> and use laundry mode if it has one. Door and window shut.</li>
+<li><strong>Run it on the night rate</strong> if you have a smart meter, and empty the tank before you start.</li>
+</ol>
+<h2>Dehumidifiers that suit laundry</h2>
+<ul>{picks}</ul>
+<p>The full comparison, with pros, cons and links to Amazon.ie, is in our
+<a href="{guide['slug']}.html">guide to the best dehumidifiers for drying clothes</a>.</p>
+<h2>Frequently asked questions</h2>
+{faq_html(faqs)}
+<div class="related"><h2>Keep reading</h2><a href="{guide['slug']}.html">{esc(guide['h1'])} {ARROW}</a><a href="../heated-airers/{airer['slug']}.html">{esc(airer['h1'])} {ARROW}</a><a href="{ref['slug']}.html">{esc(ref['h1'])} {ARROW}</a><a href="../{CALC_SLUG}">Running cost calculator {ARROW}</a></div>
+"""
+    # precos ao vivo fora do hash: mudam todo dia sem a pagina ter mudado
+    key = f"{cfg['cat']}/{cfg['slug']}"
+    pub, mod = page_dates(key, [cfg["h1"], cfg["title"], cfg["desc"], inner.replace(picks, "|".join(p["asin"] for p in guide["products"]))])
+    body = f"""
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">{esc(cat['name'])}</a> › {esc(cfg['crumb'])}</nav>
+<h1>{esc(cfg['h1'])}</h1>
+<div class="updated"><span class="trust-chip">{SHIELD} Method published in full</span><span class="dot"></span><span>By <a href="../about.html" rel="author">{esc(AUTHOR['name'])}</a></span><span class="dot"></span><span>Updated <time datetime="{mod}">{datetime.date.fromisoformat(mod).strftime('%d %B %Y')}</time></span><span class="dot"></span><a href="../affiliate-disclosure.html">How we make money</a></div>
+{inner}{cross_links_html(cat['category'], CATS_BY_SLUG)}
+<p class="notice">{SITE_NAME} is reader-supported. When you buy through links on our site, we
+may earn an affiliate commission at no extra cost to you. Costs on this page are calculated from published
+power and energy figures and are indicative, not measured.</p>
+"""
+    canonical = f"{DOMAIN}/{key}.html"
+    base = {"@context": "https://schema.org", "inLanguage": "en-IE", "datePublished": pub, "dateModified": mod}
+    ld = [{**base, "@type": "Article", "@id": canonical + "#article", "headline": cfg["h1"], "description": cfg["desc"],
+           "mainEntityOfPage": {"@type": "WebPage", "@id": canonical}, "author": author_schema(),
+           "publisher": {"@id": DOMAIN + "/#organization"}, "image": cat_og_image(cfg["cat"]),
+           "citation": [DRYER_SRC, "https://seai.ie/documents/Energy_Efficiency_in_Traditional_Buildings.pdf"]},
+          {**base, "@type": "WebPage", "@id": canonical, "url": canonical, "name": cfg["title"], "description": cfg["desc"],
+           "speakable": {"@type": "SpeakableSpecification", "cssSelector": [".quick-answer", "h1"]}},
+          {"@context": "https://schema.org", "@type": "FAQPage", "@id": canonical + "#faq", "mainEntity": [
+              {"@type": "Question", "name": f["q"], "acceptedAnswer": {"@type": "Answer", "text": f["a"]}} for f in faqs]},
+          {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+              {"@type": "ListItem", "position": 1, "name": "Home", "item": DOMAIN + "/"},
+              {"@type": "ListItem", "position": 2, "name": cat["name"], "item": f"{DOMAIN}/{cfg['cat']}/"},
+              {"@type": "ListItem", "position": 3, "name": cfg["crumb"], "item": canonical}]}]
+    jsonld = "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in ld)
+    with open(os.path.join(OUT, cfg["cat"], cfg["slug"] + ".html"), "w", encoding="utf-8") as f:
+        f.write(page_shell(cfg["title"], cfg["desc"], canonical, body, depth=1, jsonld=jsonld, og_image=cat_og_image(cfg["cat"])))
+    all_pages.append(f"{key}.html")
+    print(f"  [drying] {canonical}")
+
+drying_page()
 
 # ---------------------------------------------------------------- artigo de regulamentacao
 # Semana 5 da fila (secao 7 do plano, 19/09/2026).
@@ -4569,6 +4724,8 @@ for cat in CATS:
     if _a:
         _refs.append(f"- [{_a['h1']}]({DOMAIN}/{cat['category']}/{_a['slug']}.html) — "
                      f"{_a['desc']}")
+    if cat["category"] == DRYING["cat"]:
+        _refs.append(f"- [{DRYING['h1']}]({DOMAIN}/{DRYING['cat']}/{DRYING['slug']}.html) — {DRYING['desc']}")
     if cat["category"] == "electric-heaters":
         for _t in HEATER_TOPICS:
             _refs.append(f"- [{_t['h1']}]({DOMAIN}/electric-heaters/{_t['slug']}.html) — {_t['desc']}")

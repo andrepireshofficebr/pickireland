@@ -61,7 +61,7 @@
       "title": "Best Air Purifiers in Ireland 2026 — HEPA Picks Compared",
       "desc": "Ireland's best air purifiers for mould spores, pollen and dust — true HEPA, CADR and filter costs compared. Compared for 2026.",
       "h1": "The Best Air Purifiers in Ireland (2026)",
-      "intro": "Between damp-loving mould spores, lengthening pollen seasons and winter smoke, Irish indoor air earns more attention than it gets. We compared true-HEPA purifiers on the numbers that matter — CADR per room size, five-year filter costs, and night-time noise — then picked five winners across budgets from €53 to €146.",
+      "intro": "Between damp-loving mould spores, lengthening pollen seasons and winter smoke, Irish indoor air earns more attention than it gets. We compared true-HEPA purifiers on the numbers that matter — CADR per room size, five-year filter costs, and night-time noise — then picked five winners across budgets from €53 to €138.",
       "faq_idx": [
         0,
         2,
@@ -121,7 +121,7 @@
           "asin": "B0CCF2KFHR",
           "name": "Philips 600 Series Air Purifier (App Control)",
           "brand": "Philips",
-          "price": 84,
+          "price": 120,
           "rating": 4.5,
           "badge": "Best Overall",
           "specs": {
@@ -147,7 +147,7 @@
           "asin": "B0FDWK7YL2",
           "name": "Levoit Core 300S Smart HEPA Air Purifier (CADR 258 m³/h)",
           "brand": "Levoit",
-          "price": 146,
+          "price": 138,
           "rating": 4.6,
           "badge": "Best Smart Large-Room",
           "specs": {
@@ -167,7 +167,7 @@
             "Dearer than the Philips and the bedroom Levoit",
             "Filter swap every 6–8 months"
           ],
-          "verdict": "Levoit's upgraded Core 300S is the pick for a living room or an open-plan space: a CADR of 258 m³/h is enough to clean 54 m² twice an hour, and Levoit rates it for rooms up to 108 m² at one change an hour. A laser PM2.5 sensor runs the auto mode, the VeSync app and Alexa handle schedules, and sleep mode drops to 24 dB with the lights off, so it can also sit in a bedroom. Over 600 owners rate it 4.6 stars, and it is sold and shipped by Amazon. At around €146 it costs about €62 more than the Philips above, and the filter needs replacing every 6–8 months, so budget for that. Best for buyers who want one smart purifier that covers a big room."
+          "verdict": "Levoit's upgraded Core 300S is the pick for a living room or an open-plan space: a CADR of 258 m³/h is enough to clean 54 m² twice an hour, and Levoit rates it for rooms up to 108 m² at one change an hour. A laser PM2.5 sensor runs the auto mode, the VeSync app and Alexa handle schedules, and sleep mode drops to 24 dB with the lights off, so it can also sit in a bedroom. Over 600 owners rate it 4.6 stars, and it is sold and shipped by Amazon. At around €138 it costs about €18 more than the Philips above, and the filter needs replacing every 6–8 months, so budget for that. Best for buyers who want one smart purifier that covers a big room."
         },
         {
           "id": "apr-003",
@@ -226,18 +226,18 @@
           "asin": "B07T8ZQHN2",
           "name": "MIKO HEPA Air Purifier for Home",
           "brand": "MIKO",
-          "price": 105,
+          "price": 103,
           "rating": 4.4,
           "badge": "Worth Considering",
           "specs": {},
           "pros": [
-            "€105 — 3rd-cheapest of the 5 picks here"
+            "€103 — 2nd-cheapest of the 5 picks here"
           ],
           "cons": [
             "2 of the 5 picks here are better rated by owners",
             "Post-purchase support varies by seller"
           ],
-          "verdict": "MIKO's HEPA purifier holds a 4.4-star owner rating on Amazon.ie at €105, below both the AZEUS and the Levoit large-room model, making it a reasonable middle-ground option if neither of those fits your budget. Buying through Amazon.ie means the usual full returns protection if the fit isn't right for your room. It's a newer addition to our comparison set than the Philips or Levoit models, so there's less accumulated owner history to draw on, and post-purchase support has been reported to vary depending on the specific seller fulfilling the order. Worth a look for buyers comparison-shopping on price who are comfortable with a less-established brand; those wanting maximum certainty should default to Philips or Levoit."
+          "verdict": "MIKO's HEPA purifier holds a 4.4-star owner rating on Amazon.ie at €103, below both the AZEUS and the Levoit large-room model, making it a reasonable middle-ground option if neither of those fits your budget. Buying through Amazon.ie means the usual full returns protection if the fit isn't right for your room. It's a newer addition to our comparison set than the Philips or Levoit models, so there's less accumulated owner history to draw on, and post-purchase support has been reported to vary depending on the specific seller fulfilling the order. Worth a look for buyers comparison-shopping on price who are comfortable with a less-established brand; those wanting maximum certainty should default to Philips or Levoit."
         }
       ]
     },
@@ -306,7 +306,7 @@
           "asin": "B0CCF2KFHR",
           "name": "Philips 600 Series Air Purifier (App Control)",
           "brand": "Philips",
-          "price": 84,
+          "price": 120,
           "rating": 4.5,
           "badge": "Best Allergy Pick",
           "specs": {
@@ -332,7 +332,7 @@
           "asin": "B0FDWK7YL2",
           "name": "Levoit Core 300S Smart HEPA Air Purifier (CADR 258 m³/h)",
           "brand": "Levoit",
-          "price": 146,
+          "price": 138,
           "rating": 4.6,
           "badge": "Best Whole-Room Allergy",
           "specs": {
@@ -385,7 +385,7 @@
           "asin": "B0DYHQW1NN",
           "name": "MELEDEN Small Air Purifier (HEPA13, Pet)",
           "brand": "MELEDEN",
-          "price": 31,
+          "price": 27,
           "rating": 4.1,
           "badge": "Best Pet Dander Budget",
           "specs": {
@@ -395,7 +395,7 @@
             "Noise": "Quiet"
           },
           "pros": [
-            "H13 filtration at €31",
+            "H13 filtration at €27",
             "Pet-focused filter",
             "Aroma pad bonus"
           ],
@@ -410,7 +410,7 @@
           "asin": "B0B24L2Y1T",
           "name": "AIRTOK H13 HEPA Air Purifier (AP0601)",
           "brand": "AIRTOK",
-          "price": 48,
+          "price": 50,
           "rating": 4.4,
           "badge": "Best H13 Value",
           "specs": {
@@ -428,7 +428,7 @@
             "Medium rooms only (35 m²)",
             "Aroma pads add nothing to filtration"
           ],
-          "verdict": "H13 filtration for a bedroom-sized room at €48 — the low-cost route to a lower-pollen night."
+          "verdict": "H13 filtration for a bedroom-sized room at €50 — the low-cost route to a lower-pollen night."
         }
       ]
     },
@@ -523,7 +523,7 @@
           "asin": "B0CCF2KFHR",
           "name": "Philips 600 Series Air Purifier (App Control)",
           "brand": "Philips",
-          "price": 84,
+          "price": 120,
           "rating": 4.5,
           "badge": "Best Quiet All-Rounder",
           "specs": {
@@ -549,7 +549,7 @@
           "asin": "B0DYHQW1NN",
           "name": "MELEDEN Small Air Purifier (HEPA13, Pet)",
           "brand": "MELEDEN",
-          "price": 31,
+          "price": 27,
           "rating": 4.1,
           "badge": "Best Quiet Budget",
           "specs": {
@@ -559,7 +559,7 @@
             "Noise": "Quiet"
           },
           "pros": [
-            "H13 filtration at €31",
+            "H13 filtration at €27",
             "Pet-focused filter",
             "Aroma pad bonus"
           ],
@@ -574,7 +574,7 @@
           "asin": "B0B24L2Y1T",
           "name": "AIRTOK H13 HEPA Air Purifier (AP0601)",
           "brand": "AIRTOK",
-          "price": 48,
+          "price": 50,
           "rating": 4.4,
           "badge": "Best Value H13",
           "specs": {
@@ -592,14 +592,14 @@
             "Medium rooms only (35 m²)",
             "Aroma pads add nothing to filtration"
           ],
-          "verdict": "Under 25 dB in sleep mode with the light off — H13 bedroom cleaning for €48."
+          "verdict": "Under 25 dB in sleep mode with the light off — H13 bedroom cleaning for €50."
         },
         {
           "id": "apr-015",
           "asin": "B0FDWK7YL2",
           "name": "Levoit Core 300S Smart HEPA Air Purifier (CADR 258 m³/h)",
           "brand": "Levoit",
-          "price": 146,
+          "price": 138,
           "rating": 4.6,
           "badge": "Best Quiet Large Room",
           "specs": {
@@ -713,7 +713,7 @@
           "asin": "B0D9FM7FMT",
           "name": "Philips Air Purifier 3200 Series (135 m²)",
           "brand": "Philips",
-          "price": 292,
+          "price": 283,
           "rating": 4.3,
           "badge": "Best Large-Room Overall",
           "specs": {
@@ -732,7 +732,7 @@
             "Dearest pick on this page",
             "Replacement filter pack (FY3200) is a Philips part"
           ],
-          "verdict": "The Philips 3200 is the one machine on this page that clears the 300 m³/h bar open-plan spaces need: Philips rates it at 520 m³/h CADR and up to 135 m² of coverage, with a 3-layer HEPA and active carbon filter. It runs from 15 dB(A) on its quietest setting, uses 36 W at full power, carries ECARF certification for allergy sufferers and is sold and shipped by Amazon.ie at around €292. If your kitchen-living space is genuinely large, start here; for one ordinary room, the cheaper units below are enough."
+          "verdict": "The Philips 3200 is the one machine on this page that clears the 300 m³/h bar open-plan spaces need: Philips rates it at 520 m³/h CADR and up to 135 m² of coverage, with a 3-layer HEPA and active carbon filter. It runs from 15 dB(A) on its quietest setting, uses 36 W at full power, carries ECARF certification for allergy sufferers and is sold and shipped by Amazon.ie at around €283. If your kitchen-living space is genuinely large, start here; for one ordinary room, the cheaper units below are enough."
         },
         {
           "id": "apr-017",
@@ -765,7 +765,7 @@
           "asin": "B0CCF2KFHR",
           "name": "Philips 600 Series Air Purifier (App Control)",
           "brand": "Philips",
-          "price": 84,
+          "price": 120,
           "rating": 4.5,
           "badge": "Best Efficient Large",
           "specs": {
@@ -791,7 +791,7 @@
           "asin": "B0B24L2Y1T",
           "name": "AIRTOK H13 HEPA Air Purifier (AP0601)",
           "brand": "AIRTOK",
-          "price": 48,
+          "price": 50,
           "rating": 4.4,
           "badge": "Best Mid-Room Support",
           "specs": {
@@ -809,7 +809,7 @@
             "Medium rooms only (35 m²)",
             "Aroma pads add nothing to filtration"
           ],
-          "verdict": "A quiet H13 unit for the smaller rooms off an open-plan space: 35 m² twice an hour for €48."
+          "verdict": "A quiet H13 unit for the smaller rooms off an open-plan space: 35 m² twice an hour for €50."
         }
       ]
     },
@@ -878,7 +878,7 @@
           "asin": "B0CCF2KFHR",
           "name": "Philips 600 Series Air Purifier (App Control)",
           "brand": "Philips",
-          "price": 84,
+          "price": 120,
           "rating": 4.5,
           "badge": "Best Under €150",
           "specs": {
@@ -930,7 +930,7 @@
           "asin": "B0B24L2Y1T",
           "name": "AIRTOK H13 HEPA Air Purifier (AP0601)",
           "brand": "AIRTOK",
-          "price": 48,
+          "price": 50,
           "rating": 4.4,
           "badge": "Best H13 Under €60",
           "specs": {
@@ -948,14 +948,14 @@
             "Medium rooms only (35 m²)",
             "Aroma pads add nothing to filtration"
           ],
-          "verdict": "H13 filtration and a 2/4/8-hour timer for under €50 — honest bedroom value."
+          "verdict": "H13 filtration and a 2/4/8-hour timer for about €50 — honest bedroom value."
         },
         {
           "id": "apr-024",
           "asin": "B0DYHQW1NN",
           "name": "MELEDEN Small Air Purifier (HEPA13, Pet)",
           "brand": "MELEDEN",
-          "price": 31,
+          "price": 27,
           "rating": 4.1,
           "badge": "Best Pet Budget",
           "specs": {
@@ -965,7 +965,7 @@
             "Noise": "Quiet"
           },
           "pros": [
-            "H13 filtration at €31",
+            "H13 filtration at €27",
             "Pet-focused filter",
             "Aroma pad bonus"
           ],

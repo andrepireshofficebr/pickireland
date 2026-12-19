@@ -10,7 +10,7 @@
   ],
   [
    "Heated airer, dehumidifier or tumble dryer?",
-   "A heated airer adds warmth to the clothes but the water still goes into the room air, which is a problem in a damp Irish home. Pairing an airer with a dehumidifier in the same closed room is the fastest non-tumble option and removes the moisture instead of spreading it. A tumble dryer is fastest of all but is the most expensive to run per load."
+   "A heated airer adds warmth to the clothes but the water still goes into the room air, which is a problem in a damp Irish home. Pairing an airer with a dehumidifier in the same closed room is the fastest non-tumble option and removes the moisture instead of spreading it. A tumble dryer is fastest of all. A vented or heated-element condenser model uses about 2.7 kWh a cycle (€1.03 at €0.38/kWh) and is the dearest way to dry a load; a heat pump model uses about 1 kWh (€0.38), which is close to what a heated airer costs."
   ],
   [
    "Covers speed things up",
@@ -28,7 +28,7 @@
   },
   {
    "q": "Is a heated airer cheaper than a tumble dryer?",
-   "a": "Per hour, yes by a wide margin: a heated airer draws around 220–230 W while a tumble dryer typically draws 2,000 W or more when heating. The airer is slower, so compare per load, not per hour — but for most households a heated airer is still much cheaper per load."
+   "a": "Compare per load, not per hour, and it depends on the dryer. A 230 W airer run for six hours costs about €0.52 at €0.38/kWh. The European Commission puts vented and heated-element condenser dryers at about 2.7 kWh a cycle, or €1.03, so the airer costs about half as much. A heat pump dryer uses about 1 kWh, or €0.38, so it costs the same or a little less than the airer, and it dries faster."
   },
   {
    "q": "Do heated airers cause damp and mould?",
@@ -110,7 +110,7 @@
      "asin": "B0CYC12J64",
      "name": "2-Tier Heated Clothes Dryer with Cover and Timer (1000W)",
      "brand": "Generic",
-     "price": 88,
+     "price": 75,
      "rating": 3.9,
      "badge": "Fastest (Costs More)",
      "specs": {
