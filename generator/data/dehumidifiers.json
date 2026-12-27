@@ -231,29 +231,28 @@
       "products": [
         {
           "id": "deh-006",
-          "asin": "B0G1Z1X96K",
-          "name": "MeacoDry Arete One 6L Dehumidifier & Air Purifier",
-          "brand": "Meaco",
-          "price": 160,
+          "asin": "B0F5PZ6M6X",
+          "name": "OKYUK 10L/Day Compressor Dehumidifier (30 m²)",
+          "brand": "OKYUK",
+          "price": 130,
           "rating": 4.4,
-          "badge": "Best Bedroom Choice",
           "specs": {
-            "Extraction": "6 L/day",
-            "Noise": "32 dB",
-            "Coverage": "Apartments/bedrooms",
-            "Modes": "Night, laundry",
-            "Power": "101 W"
+            "Extraction": "10 L/day",
+            "Room size": "Up to 30 m²",
+            "Tank": "2.5 L",
+            "Noise": "32 dB (sleep mode)"
           },
+          "badge": "Best Bedroom Choice",
           "pros": [
-            "32 dB — genuinely sleep-through quiet",
-            "Compact footprint",
-            "Meaco reliability and support"
+            "32 dB sleep mode",
+            "Sized for rooms up to 30 m²",
+            "24-hour timer and auto shut-off when the tank is full"
           ],
           "cons": [
-            "6 L/day suits smaller spaces",
-            "No app control"
+            "Lesser-known brand than Meaco",
+            "No HEPA filter listed, unlike the Meaco"
           ],
-          "verdict": "The bedroom and apartment pick: whisper-quiet condensation control from the most trusted brand."
+          "verdict": "OKYUK's 10-litre compressor unit has a 32 dB sleep mode, a 24-hour timer and a 2.5-litre tank that switches the machine off when full, and it is sized for rooms up to 30 m². At about €130 it costs €85 less than the Meaco Arete One 10L below, and owners rate it 4.4 stars. It is a lesser-known brand, so pick the Meaco if you want the proven name and the built-in HEPA filter."
         },
         {
           "id": "deh-010",
@@ -279,7 +278,7 @@
             "Premium price for a 10 L unit",
             "2.5 L tank fills fast in severe damp"
           ],
-          "verdict": "The bigger sibling of our top pick: the same quiet 35 dB Meaco design and built-in H13 HEPA filter, but with 10 litres a day of extraction for a damp bedroom that the 6-litre model can't keep up with. It costs more and the 2.5-litre tank still needs emptying daily in bad spells."
+          "verdict": "The premium choice: Meaco's quiet 35 dB design with a built-in H13 HEPA filter, a 6-hour laundry mode and 10 litres a day of extraction. It costs about €85 more than the OKYUK above, and the 2.5-litre tank still needs emptying daily in bad spells."
         }
       ],
       "guide": [
@@ -331,7 +330,7 @@
         }
       ],
       "stock_note": {
-        "text": "The EasyAcc mini and the Morphy Richards PureFresh we used to recommend here are out of stock on Amazon.ie, so this guide is down to two picks. For more choice:",
+        "text": "The EasyAcc mini, the Morphy Richards PureFresh and the Meaco Arete One 6L we used to recommend here are out of stock on Amazon.ie, so this guide is down to two picks. For more choice:",
         "href": "best-dehumidifiers-ireland.html",
         "label": "The best dehumidifiers in Ireland"
       }
@@ -484,7 +483,7 @@
       "title": "Best Dehumidifiers for Drying Clothes Indoors Ireland 2026",
       "desc": "The best dehumidifiers for drying clothes indoors in Ireland: laundry mode, noise, and the real cost per load against a tumble dryer at 2026 rates.",
       "h1": "Best Dehumidifiers for Drying Clothes in Ireland",
-      "intro": "Eight months a year, the Irish washing line is theoretical. A vented or older condenser tumble dryer uses about 2.7 kWh a cycle (European Commission figure), or roughly €1.03 at €0.38/kWh; a 151–165 W dehumidifier run for eight hours beside the airer costs at most about €0.50 on the day rate and €0.24 on a night rate — gentler on clothes, and the water ends up in the tank instead of on your walls. These four have the strongest dedicated laundry performance we compared.",
+      "intro": "Eight months a year, the Irish washing line is theoretical. A vented or older condenser tumble dryer uses about 2.7 kWh a cycle (European Commission figure), or roughly €1.03 at €0.38/kWh; a 151–165 W dehumidifier run for eight hours beside the airer costs at most about €0.50 on the day rate and €0.24 on a night rate — gentler on clothes, and the water ends up in the tank instead of on your walls. These four are the machines we would put beside an airer, from a budget 10-litre unit to a 20-litre one with a laundry mode.",
       "faq_idx": [
         3,
         1,
@@ -545,29 +544,28 @@
         },
         {
           "id": "deh-020",
-          "asin": "B0G1Z1X96K",
-          "name": "MeacoDry Arete One 6L Dehumidifier & Air Purifier",
-          "brand": "Meaco",
-          "price": 160,
+          "asin": "B0F5PZ6M6X",
+          "name": "OKYUK 10L/Day Compressor Dehumidifier (30 m²)",
+          "brand": "OKYUK",
+          "price": 130,
           "rating": 4.4,
-          "badge": "Best Small-Space Laundry",
           "specs": {
-            "Extraction": "6 L/day",
-            "Noise": "32 dB",
-            "Coverage": "Apartments/bedrooms",
-            "Modes": "Night, laundry",
-            "Power": "101 W"
+            "Extraction": "10 L/day",
+            "Room size": "Up to 30 m²",
+            "Tank": "2.5 L",
+            "Noise": "32 dB (sleep mode)"
           },
+          "badge": "Best Budget Small Room",
           "pros": [
-            "32 dB — genuinely sleep-through quiet",
-            "Compact footprint",
-            "Meaco reliability and support"
+            "About €130, the cheapest pick here",
+            "Sized for rooms up to 30 m²",
+            "24-hour timer and auto shut-off when the tank is full"
           ],
           "cons": [
-            "6 L/day suits smaller spaces",
-            "No app control"
+            "No dedicated laundry mode listed",
+            "Lesser-known brand than Meaco"
           ],
-          "verdict": "The bedroom and apartment pick: whisper-quiet condensation control from the most trusted brand."
+          "verdict": "For a small flat or box room: OKYUK's 10-litre compressor unit costs about €130, has a 2.5-litre tank that shuts the machine off when full and a 24-hour timer, and is sized for rooms up to 30 m². It does not list a dedicated laundry mode, unlike the Meaco Arete One 10L. Owners rate it 4.4 stars."
         },
         {
           "id": "deh-034",

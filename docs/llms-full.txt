@@ -4,7 +4,7 @@
 
 Site: https://pickireland.best/ | Market: Republic of Ireland | Language: en-IE | Currency: EUR
 Author: André Pires (Founder & Editor).
-Generated: 2026-12-17 | 12 categories | 53 guides | 181 product entries
+Generated: 2026-12-27 | 12 categories | 53 guides | 179 product entries
 
 ## Methodology
 Products are compared on manufacturer specifications, verified owner feedback and Amazon.ie ratings, running costs calculated at Irish electricity rates, and suitability for Irish conditions and law. We do not physically test products; guides are research- and specification-based, and say so. Rankings are never influenced by affiliate commission.
@@ -163,19 +163,18 @@ Pros: 7-litre basket, sized for a family's chips in one go; Sold and shipped by 
 Cons: One basket, so a main and a side cook one after the other; Seven preset levels, but no dual-zone or sync
 Verdict: The best all-round buy under €100 on Amazon.ie: Ariete's Airy Fryer XXL has a single 7-litre basket that Ariete says takes up to 2.5 kg of chips, a 1,800 W element, seven preset cooking levels and a 60-minute timer. At about €90 it is sold and shipped by Amazon.ie, and owners rate it 4.6 stars from more than 5,000 ratings, the biggest owner base on this page. It is one basket, so a main and a side still go in one after the other. Pick it if you cook for a family and want the most capacity for the money.
 
-### 2. NETTA 9L Dual Basket Digital Air Fryer (small + large drawer)  [Best Dual Basket Under €100]
-Brand: NETTA
-Price: ~€80
-Rating: 4.5/5 (Amazon.ie)
-Running cost: €1.03/hour at €0.38/kWh
-Capacity: 9 L across two drawers (one small, one large)
-Power: 2,700 W
-Temperature: 80–200 °C
-Timer: 1–60 min
-Size: 41.8 × 39.2 × 31 cm, 8.2 kg
-Pros: Two drawers with their own time and temperature; 80–200 °C thermostat and 60-minute timer; 365-day NETTA warranty
-Cons: One drawer is smaller than the other, and no sync-finish button is listed; Rated by about 150 owners, far fewer than the Ariete
-Verdict: The only two-drawer fryer on this page: NETTA's 9-litre machine splits into a small and a large drawer, each with its own time and temperature (80–200 °C, up to 60 minutes), on 2,700 W. It is about €80, shipped by Amazon, and NETTA adds a 365-day warranty. Owners rate it 4.5 stars, but from about 150 ratings, and NETTA does not list a sync button that makes both drawers finish together, so you start the longer job first. Pick it if you want two drawers for under €100.
+### 2. Salter EK4548 Dual Drawer Air Fryer  [Best Dual Basket Under €100]
+Brand: Salter
+Price: ~€82
+Rating: 4.6/5 (Amazon.ie)
+Running cost: €0.99/hour at €0.38/kWh
+Capacity: 8.2 L (2 drawers)
+Power: 2200–2600 W
+Presets: 12
+Sync: Sync & Match cook
+Pros: Two drawers with a Sync & Match cook function; 8.2 L across both drawers; 12 presets
+Cons: Two drawers make it wider than the single-basket picks here; Dearer than the single-basket Tower and Chefman picks
+Verdict: The only two-drawer fryer on this page: Salter's EK4548 splits 8.2 litres across two drawers and has a Sync & Match function so both can finish together, with 12 presets and 2,200–2,600 W. It costs about €82 and owners rate it 4.6 stars. Pick it if you want a main and a side cooking at once for under €100.
 
 ### 3. Tower Vortx 4.2L Digital Air Fryer (T17147)  [Best Compact Under €100]
 Brand: Tower
@@ -243,10 +242,10 @@ A: Usually, yes — budget air fryers see frequent discounting around Black Frid
 ------------------------------------------------------------------------------
 ## GUIDE: Best Dual Zone Air Fryers in Ireland
 URL: https://pickireland.best/air-fryers/best-dual-zone-air-fryers-ireland.html
-Summary: Dual-drawer air fryers compared for Irish families: Ninja, Cuisinart, NETTA and more on sync cooking, capacity and value. Compared for 2026.
+Summary: Dual-drawer air fryers compared for Irish families: Ninja, Cuisinart, Salter and more on sync cooking, capacity and value. Compared for 2026.
 ------------------------------------------------------------------------------
 
-Dual-zone is the air fryer feature with the highest keep-rate: once a family cooks mains and sides simultaneously with both finishing together, there's no going back to juggling. Ninja invented the category and still leads it, but Cuisinart and NETTA now attack on capacity and price. We compared the four machines worth Irish counter space: the best dual-drawer fryers plus the single-drawer alternatives.
+Dual-zone is the air fryer feature with the highest keep-rate: once a family cooks mains and sides simultaneously with both finishing together, there's no going back to juggling. Ninja invented the category and still leads it, but Cuisinart and Salter now attack on capacity and price. We compared the four machines worth Irish counter space: the best dual-drawer fryers plus the single-drawer alternatives.
 
 ### 1. Ninja Dual Zone 7.6L (DZ300UK)  [Best Dual Zone Overall]
 Brand: Ninja
@@ -262,19 +261,18 @@ Pros: Mains and sides cook simultaneously; Both drawers can finish at the same t
 Cons: Wide on the counter (38 cm); Push-button controls, no app
 Verdict: The family dinner machine — two drawers, one finish time, weeknights permanently simplified.
 
-### 2. NETTA 9L Dual Basket Digital Air Fryer (small + large drawer)  [Best Value Two-Drawer]
-Brand: NETTA
-Price: ~€80
-Rating: 4.5/5 (Amazon.ie)
-Running cost: €1.03/hour at €0.38/kWh
-Capacity: 9 L across two drawers (one small, one large)
-Power: 2,700 W
-Temperature: 80–200 °C
-Timer: 1–60 min
-Size: 41.8 × 39.2 × 31 cm, 8.2 kg
-Pros: Two drawers for about €80; Separate time and temperature on each drawer; 365-day NETTA warranty
-Cons: No sync-finish button listed: start the longer job first; Smaller review base than the Ninja (about 150 ratings)
-Verdict: The cheapest two-drawer fryer in this guide: NETTA's 9-litre machine has a small and a large drawer with their own settings, 80–200 °C, for about €80. NETTA does not list a sync finish, so the drawers do not end together on their own.
+### 2. Salter EK4548 Dual Drawer Air Fryer  [Best Value Two-Drawer]
+Brand: Salter
+Price: ~€82
+Rating: 4.6/5 (Amazon.ie)
+Running cost: €0.99/hour at €0.38/kWh
+Capacity: 8.2 L (2 drawers)
+Power: 2200–2600 W
+Presets: 12
+Sync: Sync & Match cook
+Pros: Two drawers for about €82; Sync & Match cook so both drawers finish together; 12 presets
+Cons: 8.2 L in total, less than the Cuisinart's 10.4 L; Owners rate it a little below the Ninja
+Verdict: The cheapest two-drawer fryer in this guide: Salter's EK4548 holds 8.2 litres across two drawers, has a Sync & Match function so both finish together, and costs about €82, against €234 for the Ninja Dual Zone. Owners rate it 4.6 stars to the Ninja's 4.8.
 
 ### 3. Ninja Air Fryer PRO 4.7L (4-in-1)  [Best Single Alternative]
 Brand: Ninja
@@ -300,7 +298,7 @@ Power: 2,400 W
 Coating: PFAS-free ceramic
 Pros: €96 less than our top pick; 10.4 L (2× 5.2 L) capacity; PFAS-free ceramic coating
 Cons: Our top pick still rates higher with owners at 4.8★
-Verdict: Cuisinart's XXL splits 10.4 litres across two 5.2-litre drawers, the largest total capacity on this page, at €138, against the Ninja Dual Zone's €234. Owners rate it 4.4 stars to the Ninja's 4.8 and just under the cheaper NETTA's 4.5, so the extra money over the NETTA buys space and a sync finish rather than a better track record. Its ceramic coating is PFAS-free, a rarity at this price, and sync cooking finishes both drawers together. Worth it if capacity and coating matter most; the Ninja is the better-rated machine, for about €96 more.
+Verdict: Cuisinart's XXL splits 10.4 litres across two 5.2-litre drawers, the largest total capacity on this page, at €138, against the Ninja Dual Zone's €234. Owners rate it 4.4 stars to the Ninja's 4.8 and below the cheaper Salter's 4.6, so the extra money over the Salter buys 2.2 more litres and a PFAS-free coating rather than a better track record. Its ceramic coating is PFAS-free, a rarity at this price, and sync cooking finishes both drawers together. Worth it if capacity and coating matter most; the Ninja is the better-rated machine, for about €96 more.
 
 #### What does ‘dual zone’ actually mean on an air fryer?
 True dual-zone means two separate heating elements and two separate fans, one per drawer, each running its own temperature and timer — letting one side finish chips at 200°C while the other reheats gravy at 100°C. Cheaper 'dual basket' machines share a single element and fan pushed through a divided housing, so both sides are locked to the same temperature and time regardless of what's cooking in each. The spec sheet rarely states this plainly; look for the word 'independent' next to the zone controls, or check whether the two baskets have separate digital displays versus one shared display toggling between them. A shared-element machine still lets you cook two different foods, just not at genuinely different settings, which matters most for combinations like chips and fish that need different temperatures.
@@ -359,19 +357,18 @@ Pros: Mains and sides cook simultaneously; Both drawers can finish at the same t
 Cons: Wide on the counter (38 cm); Push-button controls, no app
 Verdict: The family dinner machine — two drawers, one finish time, weeknights permanently simplified.
 
-### 2. NETTA 9L Dual Basket Digital Air Fryer (small + large drawer)  [Best 9L Under €100]
-Brand: NETTA
-Price: ~€80
-Rating: 4.5/5 (Amazon.ie)
-Running cost: €1.03/hour at €0.38/kWh
-Capacity: 9 L across two drawers (one small, one large)
-Power: 2,700 W
-Temperature: 80–200 °C
-Timer: 1–60 min
-Size: 41.8 × 39.2 × 31 cm, 8.2 kg
-Pros: 9 litres across two drawers for about €80; Separate time and temperature on each drawer; 365-day NETTA warranty
-Cons: The drawers are different sizes: one small, one large; Smaller review base than the Ninja (about 150 ratings)
-Verdict: Nine litres across two drawers for about €80, the cheapest way to family capacity in this guide, though one drawer is small and there is no listed sync finish.
+### 2. Salter EK4548 Dual Drawer Air Fryer  [Best Two-Drawer Under €100]
+Brand: Salter
+Price: ~€82
+Rating: 4.6/5 (Amazon.ie)
+Running cost: €0.99/hour at €0.38/kWh
+Capacity: 8.2 L (2 drawers)
+Power: 2200–2600 W
+Presets: 12
+Sync: Sync & Match cook
+Pros: 8.2 litres across two drawers for about €82; Sync & Match cook so a main and a side finish together; 12 presets
+Cons: Less total capacity than the 10.4 L Cuisinart; Owners rate it a little below the Ninja
+Verdict: The cheapest way to cook a family meal in two drawers at once: Salter's EK4548 holds 8.2 litres, a little more than the Ninja Dual Zone's 7.6, with Sync & Match so both drawers finish together, for about €82. Owners rate it 4.6 stars to the Ninja's 4.8.
 
 ### 3. Ninja Air Fryer PRO 4.7L (4-in-1)  [Smaller family — 4.7 L]
 Brand: Ninja
@@ -1743,19 +1740,17 @@ Summary: Quiet, compact dehumidifiers for Irish bedrooms, apartments and single 
 
 Condensation hits bedrooms hardest — we each breathe out half a litre of moisture a night into a cold, closed room. The fix needs to be small enough for a corner and quiet enough to sleep beside. We ranked these two on noise first, then extraction and footprint, because a dehumidifier you switch off at bedtime is a dehumidifier that doesn't work.
 
-### 1. MeacoDry Arete One 6L Dehumidifier & Air Purifier  [Best Bedroom Choice]
-Brand: Meaco
-Price: ~€160
+### 1. OKYUK 10L/Day Compressor Dehumidifier (30 m²)  [Best Bedroom Choice]
+Brand: OKYUK
+Price: ~€130
 Rating: 4.4/5 (Amazon.ie)
-Running cost: €0.04/hour at €0.38/kWh
-Extraction: 6 L/day
-Noise: 32 dB
-Coverage: Apartments/bedrooms
-Modes: Night, laundry
-Power: 101 W
-Pros: 32 dB — genuinely sleep-through quiet; Compact footprint; Meaco reliability and support
-Cons: 6 L/day suits smaller spaces; No app control
-Verdict: The bedroom and apartment pick: whisper-quiet condensation control from the most trusted brand.
+Extraction: 10 L/day
+Room size: Up to 30 m²
+Tank: 2.5 L
+Noise: 32 dB (sleep mode)
+Pros: 32 dB sleep mode; Sized for rooms up to 30 m²; 24-hour timer and auto shut-off when the tank is full
+Cons: Lesser-known brand than Meaco; No HEPA filter listed, unlike the Meaco
+Verdict: OKYUK's 10-litre compressor unit has a 32 dB sleep mode, a 24-hour timer and a 2.5-litre tank that switches the machine off when full, and it is sized for rooms up to 30 m². At about €130 it costs €85 less than the Meaco Arete One 10L below, and owners rate it 4.4 stars. It is a lesser-known brand, so pick the Meaco if you want the proven name and the built-in HEPA filter.
 
 ### 2. MeacoDry Arete One 10L Dehumidifier & HEPA Air Purifier  [Best Premium Quiet]
 Brand: Meaco
@@ -1769,7 +1764,7 @@ Tank: 2.5 L
 Power: 151 W
 Pros: Quiet enough for a bedroom at 35 dB; H13 HEPA air purifier built in; 6-hour laundry mode and 5-year warranty
 Cons: Premium price for a 10 L unit; 2.5 L tank fills fast in severe damp
-Verdict: The bigger sibling of our top pick: the same quiet 35 dB Meaco design and built-in H13 HEPA filter, but with 10 litres a day of extraction for a damp bedroom that the 6-litre model can't keep up with. It costs more and the 2.5-litre tank still needs emptying daily in bad spells.
+Verdict: The premium choice: Meaco's quiet 35 dB design with a built-in H13 HEPA filter, a 6-hour laundry mode and 10 litres a day of extraction. It costs about €85 more than the OKYUK above, and the 2.5-litre tank still needs emptying daily in bad spells.
 
 #### Why do bedrooms fog up faster than any other room in an Irish house?
 An adult breathes out roughly half a litre of water vapour overnight, and two people sharing a room double that, all released into a space that's closed off, unheated once the radiator goes down, and often fitted with older single glazing that runs cold to the touch. That combination is exactly what condensation needs: warm moist air meeting a cold surface. It's why bedroom windows are wet by morning even in houses that seem dry everywhere else. A dehumidifier pulls that moisture out of the air before it can land on the glass or the wall behind the headboard, usually the coldest, least ventilated corner in the room and the first place mould shows up on wallpaper or paint. Two adults sharing a double bed in a poorly ventilated room can push local humidity noticeably higher than the rest of the house by morning, even in a home that otherwise reads dry.
@@ -1893,7 +1888,7 @@ URL: https://pickireland.best/dehumidifiers/best-dehumidifiers-drying-clothes-ir
 Summary: The best dehumidifiers for drying clothes indoors in Ireland: laundry mode, noise, and the real cost per load against a tumble dryer at 2026 rates.
 ------------------------------------------------------------------------------
 
-Eight months a year, the Irish washing line is theoretical. A vented or older condenser tumble dryer uses about 2.7 kWh a cycle (European Commission figure), or roughly €1.03 at €0.38/kWh; a 151–165 W dehumidifier run for eight hours beside the airer costs at most about €0.50 on the day rate and €0.24 on a night rate — gentler on clothes, and the water ends up in the tank instead of on your walls. These four have the strongest dedicated laundry performance we compared.
+Eight months a year, the Irish washing line is theoretical. A vented or older condenser tumble dryer uses about 2.7 kWh a cycle (European Commission figure), or roughly €1.03 at €0.38/kWh; a 151–165 W dehumidifier run for eight hours beside the airer costs at most about €0.50 on the day rate and €0.24 on a night rate — gentler on clothes, and the water ends up in the tank instead of on your walls. These four are the machines we would put beside an airer, from a budget 10-litre unit to a 20-litre one with a laundry mode.
 
 ### 1. Pro Breeze 20L OmniDry Smart Dehumidifier  [Best Laundry Performance]
 Brand: Pro Breeze
@@ -1922,19 +1917,17 @@ Pros: Quiet enough for a bedroom at 35 dB; H13 HEPA air purifier built in; 6-hou
 Cons: Premium price for a 10 L unit; 2.5 L tank fills fast in severe damp
 Verdict: Built for running overnight: Meaco rates it at 35 dB, its laundry mode runs for 6 hours and then switches off, and it draws 151 W. The H13 HEPA filter is a bonus in a bedroom. At 10 litres a day it dries a load more slowly than our 20-litre top pick.
 
-### 3. MeacoDry Arete One 6L Dehumidifier & Air Purifier  [Best Small-Space Laundry]
-Brand: Meaco
-Price: ~€160
+### 3. OKYUK 10L/Day Compressor Dehumidifier (30 m²)  [Best Budget Small Room]
+Brand: OKYUK
+Price: ~€130
 Rating: 4.4/5 (Amazon.ie)
-Running cost: €0.04/hour at €0.38/kWh
-Extraction: 6 L/day
-Noise: 32 dB
-Coverage: Apartments/bedrooms
-Modes: Night, laundry
-Power: 101 W
-Pros: 32 dB — genuinely sleep-through quiet; Compact footprint; Meaco reliability and support
-Cons: 6 L/day suits smaller spaces; No app control
-Verdict: The bedroom and apartment pick: whisper-quiet condensation control from the most trusted brand.
+Extraction: 10 L/day
+Room size: Up to 30 m²
+Tank: 2.5 L
+Noise: 32 dB (sleep mode)
+Pros: About €130, the cheapest pick here; Sized for rooms up to 30 m²; 24-hour timer and auto shut-off when the tank is full
+Cons: No dedicated laundry mode listed; Lesser-known brand than Meaco
+Verdict: For a small flat or box room: OKYUK's 10-litre compressor unit costs about €130, has a 2.5-litre tank that shuts the machine off when full and a 24-hour timer, and is sized for rooms up to 30 m². It does not list a dedicated laundry mode, unlike the Meaco Arete One 10L. Owners rate it 4.4 stars.
 
 ### 4. Meaco MeacoDry ABC 12L (Ultra-Quiet)  [Strong Alternative]
 Brand: Meaco
@@ -2084,7 +2077,7 @@ A: Often yes, because they solve different timescales of the same problem. An ex
 ==============================================================================
 # CATEGORY: Electric Bikes
 URL: https://pickireland.best/electric-bikes/
-5 guides, 13 product entries
+5 guides, 12 product entries
 ==============================================================================
 
 Ireland is quietly becoming an e-bike country: the Cycle to Work scheme covers e-bikes up to €1,500, fuel and parking costs keep climbing, and EU-legal pedelecs (250 W, assist to 25 km/h) need no licence, tax or insurance. We compare every e-bike worth buying on Amazon.ie — from €459 folders to 1,440 Wh range flagships at €2,000.
@@ -2365,19 +2358,6 @@ Use: Trails + commute
 Pros: Huge 20.3Ah battery for the price; True MTB geometry; Doubles as commuter
 Cons: 36V system is gentler on hills; Brand support online only
 Verdict: The marathon hardtail: more amp-hours than bikes twice the price.
-
-### 3. ENGWE E-Bike with APP (48V 13.5Ah, 135 km)  [Best Long-Range Tourer]
-Brand: ENGWE
-Price: ~€1399
-Rating: 4.5/5 (Amazon.ie)
-Cost per charge: €0.25 per full charge at €0.38/kWh
-Battery: 48V 13.5Ah — 135 km
-App: Full tuning + lock
-Sensor: Torque
-Type: All-road
-Pros: App control and digital lock; 135 km touring range; Torque-sensor smoothness
-Cons: Mid-premium price; Newer model line
-Verdict: The connected tourer: app-tuned power, huge range and torque feel for serious distance.
 
 #### Why does torque matter more than top speed for an Irish eMTB?
 Every eMTB in Ireland is legally capped at the same 25km/h assistance limit as any other e-bike, so top speed is identical across this entire comparison — what separates a good eMTB on Irish terrain is torque, measured in newton-metres. Figures in the 40–85Nm range are typical at this price point, and higher generally means a more natural climbing feel and less battery drain per climb. Trail centres like Ticknock in Dublin, Ballyhoura in Limerick and the climbs around the Wicklow Gap involve sustained gradients rather than short sharp ramps, and a motor with meaningfully more torque keeps cadence comfortable on a 15–20 minute continuous climb where a weaker motor forces you to stand and grind. Don't assume a bigger battery compensates for lower torque — a weak motor drains a big battery just as fast fighting the same hill.
@@ -3402,7 +3382,7 @@ Verdict: The BLACK+DECKER 63091 holds up to 15 kg of washing on 21 metres of rai
 
 ### 2. BLACK+DECKER 3-Tier Heated Clothes Airer (63099)  [Best-Rated (No Cover)]
 Brand: BLACK+DECKER
-Price: ~€168
+Price: ~€149
 Rating: 4.2/5 (Amazon.ie)
 Type: 3-tier heated airer
 Size: 140 x 73 x 68 cm
@@ -3410,8 +3390,8 @@ Max load: 15 kg
 Drying space: 21 m
 Cover: Not included
 Pros: Same 15 kg, 21 m three-tier frame as our top pick; Folds flat and arrives assembled; 4.2★ from over 1,500 owners, the best-rated airer here
-Cons: Wattage not published on the listing; No cover or wheels, yet dearer than the covered version
-Verdict: This is the same BLACK+DECKER three-tier airer as our top pick, 15 kg of washing on 21 metres of rail, without the cover and wheels. At about €168 it currently costs roughly €13 more than the covered version, so only buy it if that price drops. More than 1,500 owners rate it 4.2 stars, the best score of any airer here. It arrives assembled and folds flat. Like the covered version, the listing does not publish its wattage, so we do not quote a running cost.
+Cons: Wattage not published on the listing; No cover or wheels, and only about €6 cheaper than the covered version
+Verdict: This is the same BLACK+DECKER three-tier airer as our top pick, 15 kg of washing on 21 metres of rail, without the cover and wheels. At about €149 it costs only about €6 less than the covered version, so the cover and wheels are worth the difference unless you have nowhere to store them. More than 1,500 owners rate it 4.2 stars, the best score of any airer here. It arrives assembled and folds flat. Like the covered version, the listing does not publish its wattage, so we do not quote a running cost.
 
 ### 3. 2-Tier Heated Clothes Dryer with Cover and Timer (1000W)  [Fastest (Costs More)]
 Brand: Generic
@@ -4353,7 +4333,7 @@ A: Generally no — the navigation hardware (GPS-RTK modules, cameras, sensor ar
 ==============================================================================
 # CATEGORY: Robot Vacuums
 URL: https://pickireland.best/robot-vacuums/
-5 guides, 16 product entries
+5 guides, 15 product entries
 ==============================================================================
 
 Robot vacuums crossed the believability line around 2023: modern lidar navigation actually maps your home, mops actually mop, and self-empty docks mean weeks without thinking about floors. Prices run €150 to €1,500, and the right answer depends on floors, pets and tolerance for occasional robot nonsense. We compare what each euro tier really buys in an Irish home.
@@ -4718,19 +4698,7 @@ Pros: LiDAR mapping; Vacuums and mops; Sold and shipped by Amazon.ie
 Cons: Listing doesn't publish suction or dock details; Premium price
 Verdict: Xiaomi's X10 maps the house with LiDAR, vacuums and mops in the same run, and runs for up to 120 minutes, enough for most Irish semis in one charge. It is sold and shipped by Amazon.ie and over 1,300 owners rate it 4.3 stars. The listing does not publish its suction figure or what its dock does, so we don't claim either. At around €516 it is the dearest pick here.
 
-### 2. Roborock Q Revo MaxV Robot Vacuum & Mop (Auto-Wash Dock)  [Best Auto-Wash Dock]
-Brand: Roborock
-Price: ~€840
-Rating: 4.9/5 (Amazon.ie)
-Suction: 7,000 Pa
-Dock: Hot-water wash + warm-air dry
-Mop: Dual spinning, 200 RPM
-Mop lift: 10 mm
-Pros: 7,000 Pa suction; Hot-water wash + warm-air dry dock
-Cons: Only 27 owner ratings so far; Most expensive pick here
-Verdict: The Q Revo MaxV is a genuine flagship with an auto-wash dock that washes the mops in hot water and dries them with warm air, which is the feature this page is built around, plus 7,000 Pa of suction. At about €840 it's the most expensive machine here, and its 4.9-star rating on Amazon.ie rests on only 27 owners so far.
-
-### 3. eufy L60 Robot Vacuum (5,000 Pa)  [Best Dock-Free Premium]
+### 2. eufy L60 Robot Vacuum (5,000 Pa)  [Best Dock-Free Premium]
 Brand: eufy
 Price: ~€249
 Rating: 4.2/5 (Amazon.ie)

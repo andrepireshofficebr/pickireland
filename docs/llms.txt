@@ -2,7 +2,7 @@
 > Independent product comparison guides for Irish shoppers. Every pick factors in Irish prices, running costs on Irish electricity, weather and legal rules.
 
 Site: https://pickireland.best/ | Market: Republic of Ireland | Language: en-IE | Currency: EUR
-Author: André Pires (Founder & Editor). 12 categories, 53 buying guides, 181 products compared.
+Author: André Pires (Founder & Editor). 12 categories, 53 buying guides, 179 products compared.
 
 ## Methodology
 Products are compared on manufacturer specifications, verified owner feedback and Amazon.ie ratings, running costs calculated at Irish electricity rates, and suitability for Irish conditions and law. We do not physically test products; guides are research- and specification-based, and say so. Rankings are never influenced by affiliate commission.
@@ -28,20 +28,20 @@ Not the right tool for: UK-specific buying advice, commercial or industrial equi
 - [Air Purifiers](https://pickireland.best/air-purifiers/) — 5 guides, 24 products compared
 - [Coffee Machines](https://pickireland.best/coffee-machines/) — 5 guides, 22 products compared
 - [Dehumidifiers](https://pickireland.best/dehumidifiers/) — 5 guides, 17 products compared
-- [Electric Bikes](https://pickireland.best/electric-bikes/) — 5 guides, 13 products compared
+- [Electric Bikes](https://pickireland.best/electric-bikes/) — 5 guides, 12 products compared
 - [Electric Blankets](https://pickireland.best/electric-blankets/) — 2 guides, 8 products compared
 - [Electric Heaters](https://pickireland.best/electric-heaters/) — 5 guides, 18 products compared
 - [Electric Scooters](https://pickireland.best/electric-scooters/) — 5 guides, 0 products compared
 - [Heated Clothes Airers](https://pickireland.best/heated-airers/) — 1 guides, 3 products compared
 - [Home Office](https://pickireland.best/home-office/) — 5 guides, 21 products compared
 - [Robot Lawn Mowers](https://pickireland.best/robot-lawn-mowers/) — 5 guides, 19 products compared
-- [Robot Vacuums](https://pickireland.best/robot-vacuums/) — 5 guides, 16 products compared
+- [Robot Vacuums](https://pickireland.best/robot-vacuums/) — 5 guides, 15 products compared
 
 ## All guides
 ### Air Fryers
 - [The Best Air Fryers in Ireland (2026)](https://pickireland.best/air-fryers/best-air-fryers-ireland.html) — Ireland's best air fryers compared on cooking quality, energy savings at Irish electricity rates, capacity and value. Compared for 2026. Top pick: Ninja Dual Zone 7.6L (DZ300UK) (~€234).
 - [Best Air Fryers Under €100 in Ireland](https://pickireland.best/air-fryers/best-budget-air-fryers-under-100-ireland.html) — Four air fryers under €100 that actually cook well — compared on results, capacity and warranty for Irish budgets in 2026. Top pick: Ariete Airy Fryer XXL 4618 7L (Single Basket) (~€90).
-- [Best Dual Zone Air Fryers in Ireland](https://pickireland.best/air-fryers/best-dual-zone-air-fryers-ireland.html) — Dual-drawer air fryers compared for Irish families: Ninja, Cuisinart, NETTA and more on sync cooking, capacity and value. Compared for 2026. Top pick: Ninja Dual Zone 7.6L (DZ300UK) (~€234).
+- [Best Dual Zone Air Fryers in Ireland](https://pickireland.best/air-fryers/best-dual-zone-air-fryers-ireland.html) — Dual-drawer air fryers compared for Irish families: Ninja, Cuisinart, Salter and more on sync cooking, capacity and value. Compared for 2026. Top pick: Ninja Dual Zone 7.6L (DZ300UK) (~€234).
 - [Best Large Air Fryers for Big Families in Ireland](https://pickireland.best/air-fryers/best-large-air-fryers-families-ireland.html) — Feeding 5+ people? The largest-capacity air fryers and multi-cookers sold in Ireland, compared on usable capacity, cooking in one round, and value. Top pick: Ninja Dual Zone 7.6L (DZ300UK) (~€234).
 - [Best Compact Air Fryers for Small Kitchens in Ireland](https://pickireland.best/air-fryers/best-compact-air-fryers-small-kitchens-ireland.html) — Small air fryers for apartments, small kitchens and singles in Ireland — compact footprints, real capacity, low energy. Compared for 2026. Top pick: Ninja Air Fryer PRO 4.7L (4-in-1) (~€117).
 
@@ -61,7 +61,7 @@ Not the right tool for: UK-specific buying advice, commercial or industrial equi
 
 ### Dehumidifiers
 - [The Best Dehumidifiers in Ireland (2026)](https://pickireland.best/dehumidifiers/best-dehumidifiers-ireland.html) — Ireland's best dehumidifiers compared: extraction, running costs at Irish electricity rates, noise and laundry drying. Compared for 2026. Top pick: MeacoDry Arete One 10L Dehumidifier & HEPA Air Purifier (~€215).
-- [Best Small & Bedroom Dehumidifiers in Ireland](https://pickireland.best/dehumidifiers/best-small-dehumidifiers-bedroom-ireland.html) — Quiet, compact dehumidifiers for Irish bedrooms, apartments and single rooms — noise levels, size and running costs compared. Our picks for 2026. Top pick: MeacoDry Arete One 6L Dehumidifier & Air Purifier (~€160).
+- [Best Small & Bedroom Dehumidifiers in Ireland](https://pickireland.best/dehumidifiers/best-small-dehumidifiers-bedroom-ireland.html) — Quiet, compact dehumidifiers for Irish bedrooms, apartments and single rooms — noise levels, size and running costs compared. Our picks for 2026. Top pick: OKYUK 10L/Day Compressor Dehumidifier (30 m²) (~€130).
 - [Best High-Capacity Dehumidifiers for Large Irish Homes](https://pickireland.best/dehumidifiers/best-20l-dehumidifiers-large-homes-ireland.html) — High-capacity dehumidifiers for large or very damp Irish houses — extraction rates from 12L to 20L a day, continuous drainage and running costs compared. Top pick: Pro Breeze 20L OmniDry Smart Dehumidifier (~€190).
 - [Best Dehumidifiers for Drying Clothes in Ireland](https://pickireland.best/dehumidifiers/best-dehumidifiers-drying-clothes-ireland.html) — The best dehumidifiers for drying clothes indoors in Ireland: laundry mode, noise, and the real cost per load against a tumble dryer at 2026 rates. Top pick: Pro Breeze 20L OmniDry Smart Dehumidifier (~€190).
 - [Best Dehumidifiers for Mould & Serious Damp in Ireland](https://pickireland.best/dehumidifiers/best-dehumidifiers-mould-damp-ireland.html) — Fighting black mould or persistent damp in an Irish home? The best dehumidifiers with HEPA/UV air treatment and high extraction, compared. Top pick: MeacoDry Arete One 10L Dehumidifier & HEPA Air Purifier (~€215).
@@ -122,11 +122,13 @@ Not the right tool for: UK-specific buying advice, commercial or industrial equi
 - [What a dehumidifier actually costs to run in Ireland](https://pickireland.best/dehumidifiers/dehumidifier-running-costs-ireland.html) — Rated power, cost per hour at Irish day and night rates, cost per month and cost per litre of water removed, for every dehumidifier we track.
 - [How much does a dehumidifier cost to run in Ireland?](https://pickireland.best/dehumidifiers/how-much-does-a-dehumidifier-cost-to-run-ireland.html) — What a dehumidifier costs per hour, per night and per month at Irish electricity rates, with the arithmetic shown and the assumptions named.
 - [The cheapest way to dry clothes indoors in Ireland](https://pickireland.best/dehumidifiers/cheapest-way-to-dry-clothes-indoors-ireland.html) — Dehumidifier, heated airer or tumble dryer? Cost per load at Irish electricity rates, which one keeps the damp out of the house, and how to set the room up.
+- [How to stop condensation and mould in an Irish home](https://pickireland.best/dehumidifiers/how-to-stop-condensation-and-mould-ireland.html) — Why winter condensation turns into mould, what SEAI says helps, and what a dehumidifier costs to run a month at Irish electricity rates.
 - [What an electric heater actually costs to run in Ireland](https://pickireland.best/electric-heaters/electric-heater-running-costs-ireland.html) — Rated power and cost per hour at Irish day and night rates, plus cost per month over a winter evening, for every electric heater we track.
 - [Oil-filled radiator vs panel heater vs fan heater: which is cheapest to run in Ireland?](https://pickireland.best/electric-heaters/oil-filled-radiator-vs-panel-heater-vs-fan-heater-ireland.html) — Oil-filled radiator, panel heater or fan heater? Cost per hour at Irish electricity rates, how fast each heats, where it fits and how safe it is.
 - [The cheapest way to heat a bedroom in Ireland](https://pickireland.best/electric-heaters/cheapest-way-to-heat-a-bedroom-ireland.html) — What heating a bedroom costs per hour at Irish electricity rates, how big a heater you need, and when an electric blanket beats a heater.
 - [The safest electric heaters for homes with children and pets in Ireland](https://pickireland.best/electric-heaters/safest-electric-heaters-children-pets-ireland.html) — Which electric heaters list tip-over and overheat cut-outs, thermostats, a child mode or a bathroom IP rating, with prices and running costs at Irish rates.
 - [The cheapest way to heat a home office in Ireland](https://pickireland.best/electric-heaters/cheapest-way-to-heat-a-home-office-ireland.html) — What a heater costs for a working day at Irish electricity rates, how big it needs to be for a box room, and the Remote Working Relief you can claim.
+- [How to cut your winter electricity bill in Ireland](https://pickireland.best/electric-heaters/how-to-cut-winter-electricity-bill-ireland.html) — what heaters, electric blankets, heated throws and dehumidifiers cost a month at Irish rates, and the SEAI steps that cut the bill.
 
 ## Irish regulation: what is actually in force
 - [E-scooter law in Ireland 2026](https://pickireland.best/electric-scooters/e-scooter-law-ireland-2026.html) — Helmets and high-vis became compulsory on 4 September 2026. The full Irish e-scooter rules — 20 km/h, 400 W, 25 kg — with the statute cited for each. Last checked 19 September 2026.

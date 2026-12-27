@@ -813,6 +813,16 @@ DRYING = {"cat": "dehumidifiers", "slug": "cheapest-way-to-dry-clothes-indoors-i
 DRYER_OLD_KWH, DRYER_HP_KWH = 2.7, 1.0   # kWh por ciclo, vented/resistencia vs bomba de calor (CE, dados de 2020)
 DRYER_SRC = "https://energy-efficient-products.ec.europa.eu/product-list/tumble-dryers_en"
 DRY_HOURS, AIRER_W = 8, 230              # suposicoes declaradas na pagina
+MOULD = {"cat": "dehumidifiers", "slug": "how-to-stop-condensation-and-mould-ireland",
+         "title": "How to Stop Condensation and Mould in an Irish Home (2026)",
+         "h1": "How to stop condensation and mould in an Irish home",
+         "desc": "Why winter condensation turns into mould, what SEAI says helps, and what a dehumidifier costs to "
+                 "run a month at Irish electricity rates.",
+         "crumb": "Condensation and mould",
+         "hub_text": "How to stop condensation and mould: steps and running costs"}
+MOULD_SRC = "https://seai.ie/documents/Energy_Efficiency_in_Traditional_Buildings.pdf"
+MOULD_HOURS, MOULD_DAYS = 8, 30          # suposicoes declaradas na pagina
+
 
 # ---- 06/11/2026: seguranca (criancas e animais), home office e resposta direta das 5 guias.
 # REGRA: recurso de seguranca so aparece se estiver nas specs ou nos pros do produto (o que a
@@ -2650,6 +2660,10 @@ for cat in CATS:
                     if cat["category"] == "electric-heaters" else "")
         if page["slug"] in ("best-dehumidifiers-drying-clothes-ireland", "best-dehumidifiers-ireland", "best-heated-clothes-airers-ireland"):
             heat_rel += f'<a href="../{DRYING["cat"]}/{DRYING["slug"]}.html">{esc(DRYING["hub_text"])} {ARROW}</a>'
+        if page["slug"] in ("best-dehumidifiers-mould-damp-ireland", "best-dehumidifiers-ireland", "best-small-dehumidifiers-bedroom-ireland"):
+            heat_rel += f'<a href="../{MOULD["cat"]}/{MOULD["slug"]}.html">{esc(MOULD["hub_text"])} {ARROW}</a>'
+        if cat["category"] in ("electric-heaters", "electric-blankets"):
+            heat_rel += f'<a href="../electric-heaters/how-to-cut-winter-electricity-bill-ireland.html">How to cut your winter electricity bill: monthly costs and SEAI tips {ARROW}</a>'
         heat_rel += "".join(f'<a href="{v["slug"]}.html">Compare: {esc(v["crumb"])} {ARROW}</a>'
                             for v in VS_BY_GUIDE.get((cat["category"], page["slug"]), []))
         body = f"""
@@ -2689,8 +2703,11 @@ for cat in CATS:
     hub_art = (f'<a href="{_ha["slug"]}.html">{esc(_ha["hub_text"])} {ARROW}</a>') if _ha else ""
     hub_heat = ("".join(f'<a href="{t["slug"]}.html">{esc(t["hub_text"])} {ARROW}</a>' for t in HEATER_TOPICS)
                 if cat["category"] == "electric-heaters" else "")
+    if cat["category"] == "electric-heaters":
+        hub_heat += f'<a href="how-to-cut-winter-electricity-bill-ireland.html">How to cut your winter electricity bill: monthly costs and SEAI tips {ARROW}</a>'
     if cat["category"] == DRYING["cat"]:
         hub_heat = f'<a href="{DRYING["slug"]}.html">{esc(DRYING["hub_text"])} {ARROW}</a>'
+        hub_heat += f'<a href="{MOULD["slug"]}.html">{esc(MOULD["hub_text"])} {ARROW}</a>'
     hub_ref = ('<div class="related"><h2>Running costs, in one table</h2>'
                f'<a href="{_hr["slug"]}.html">{esc(_hr["h1"])} {ARROW}</a>'
                f'{hub_art}{hub_heat}</div>') if _hr else ""
@@ -3731,6 +3748,258 @@ power and energy figures and are indicative, not measured.</p>
 
 drying_page()
 
+# ---------------------------------------------------------------- condensacao e mofo (19/12/2026)
+# Backlog de janeiro adiantado (pico de umidade no inverno). Fatos: SEAI, Energy Efficiency in
+# Traditional Buildings, secao 2.3.1 (lida em 19/12/2026). Custos: watts dos cards do guia de mofo x horas x tarifa.
+def mould_page():
+    cfg = MOULD
+    cat = CATS_BY_SLUG[cfg["cat"]]
+    ref = RC_REF_PAGES[cfg["cat"]]
+    guide = next(pg for pg in cat["pages"] if pg["slug"] == "best-dehumidifiers-mould-damp-ireland")
+    instock = [p for p in guide["products"] if not stock_state(p)]
+    ms = sorted(((w, p) for p, w in ((p, _watts(p.get("specs") or {})) for p in instock) if w), key=lambda t: t[0])
+    if not ms:
+        return
+    N = KWH_RATE_NIGHT
+    def month(w, r=KWH_RATE):
+        return w / 1000 * MOULD_HOURS * MOULD_DAYS * r
+    lo, hi = ms[0][0], ms[-1][0]
+    def rng(r):
+        a, b = f"€{month(lo, r):.2f}", f"€{month(hi, r):.2f}"
+        return a if a == b else f"{a}–{b}"
+    rows = "".join(f'<tr><td><b><a href="{guide["slug"]}.html#{p["id"]}">{esc(p["name"])}</a></b></td><td>{w_txt(w)}&nbsp;W</td>'
+                   f'<td>€{w / 1000 * MOULD_HOURS * KWH_RATE:.2f}</td><td>€{month(w):.2f}</td><td>€{month(w, N):.2f}</td></tr>'
+                   for w, p in ms)
+    tbl = ('<div class="tbl-scroll"><table class="cmp"><tr><th>Dehumidifier</th><th>Rated power</th>'
+           f'<th>{MOULD_HOURS} h, day rate</th><th>Month, day rate</th><th>Month, night rate</th></tr>' + rows + '</table></div>')
+    picks = "".join(f'<li><a href="{guide["slug"]}.html#{p["id"]}">{esc(p["name"])}</a>: {esc((p.get("specs") or {}).get("Extraction", ""))}, '
+                    f'about €{product_price(p)}, rated {p["rating"]}/5 by owners.</li>' for p in instock)
+    qa = (f'<p class="quick-answer" id="quick-answer"><strong>Quick answer:</strong> Condensation turns into mould when a '
+          f'surface stays damp. SEAI says mould can be expected within 3–5 days where a surface reaches 80% relative humidity, '
+          f'and that humidity can usually be kept down with adequate heating and appropriate ventilation. Where that is not '
+          f'enough, a dehumidifier collects the water: running one of our mould picks {MOULD_HOURS} hours a day costs about '
+          f'{rng(KWH_RATE)} a month at {_e2(KWH_RATE)}/kWh, or {rng(N)} on a night rate.</p>')
+    faqs = [
+        {"q": "What causes condensation and mould in Irish homes?",
+         "a": ("Moisture from everyday activities meeting cold surfaces. SEAI's guidance names cooking, showers and washing or "
+               "drying clothes as activities that raise indoor humidity, and says persistent high humidity can lead to condensation "
+               "and mould, especially in poorly ventilated or unheated parts of a building.")},
+        {"q": "How quickly does mould grow?",
+         "a": "SEAI says mould growth can be expected within 3 to 5 days where a surface reaches 80% relative humidity."},
+        {"q": "Does a dehumidifier stop mould?",
+         "a": ("It removes the moisture mould needs, which helps most in rooms you cannot heat or ventilate well. It does not "
+               "remove mould that is already there, and it does not fix a leak, a broken gutter or rising damp.")},
+        {"q": "How much does it cost to run a dehumidifier for damp?",
+         "a": (f"For the machines in our mould guide, {MOULD_HOURS} hours a day for a month costs about {rng(KWH_RATE)} at "
+               f"{_e2(KWH_RATE)}/kWh, or {rng(N)} on a smart-meter night rate. The figures use each maker's rated power.")},
+    ]
+    inner = f"""
+{qa}
+<p class="intro">Black spots in the corner of a bedroom ceiling, streaming windows in the morning, a musty smell
+behind the wardrobe: in an Irish winter these usually start with condensation. This page sets out why it happens,
+the steps that deal with it, and what a dehumidifier costs to run if you need one.</p>
+<h2>Why condensation becomes mould</h2>
+<p>SEAI’s <a href="{MOULD_SRC}" rel="nofollow noopener" target="_blank">guidance on traditional buildings</a>
+(section 2.3.1) says high relative humidity can come from any activity that produces moisture, naming cooking,
+showers and washing or drying clothes. Persistent high humidity can lead to condensation and mould, especially in
+poorly ventilated or unheated rooms, and mould can be expected within 3–5 days where a surface reaches 80% relative
+humidity. Condensation forms where a surface reaches 100%, which is why it shows first on cold glass, outside walls
+and corners behind furniture.</p>
+<h2>What to do, in order</h2>
+<ol class="method">
+<li><strong>Find a leak first.</strong> Damp from a leaking gutter, a cracked sill or defective render is not condensation, and no dehumidifier will fix it.</li>
+<li><strong>Ventilate at the source.</strong> Use the extractor or open a window while cooking, showering and drying clothes, and keep the door of that room shut.</li>
+<li><strong>Heat the cold rooms.</strong> SEAI notes that humidity can usually be regulated with adequate heating and appropriate ventilation; an unheated room stays damp.</li>
+<li><strong>Measure.</strong> SEAI says humidity detectors help identify rooms at risk. A cheap hygrometer tells you which room needs attention.</li>
+<li><strong>Collect the water where that is not enough.</strong> Run a dehumidifier in the worst room with the door and windows shut, ideally on the night rate.</li>
+</ol>
+<h2>What a dehumidifier costs to run for damp</h2>
+{tbl}
+<p class="sources"><strong>How this is worked out:</strong> the maker’s rated power &times; {MOULD_HOURS} hours a day &times;
+{MOULD_DAYS} days &times; {_e2(KWH_RATE)} (day) or {_e2(N)} (smart-meter night rate), cross-checked against
+<a href="https://www.seai.ie/data-and-insights/seai-statistics/prices" rel="nofollow noopener" target="_blank">SEAI energy
+price statistics</a>, July 2026. A machine with a humidistat switches its compressor off once the room is dry, so real use is
+usually lower. Our assumption, not a test.</p>
+<h2>Dehumidifiers for mould and damp</h2>
+<ul>{picks}</ul>
+<p>The full comparison, with pros, cons and links to Amazon.ie, is in our
+<a href="{guide['slug']}.html">guide to the best dehumidifiers for mould and damp</a>. If the damp comes from drying washing
+indoors, see <a href="{DRYING['slug']}.html">the cheapest way to dry clothes indoors</a>.</p>
+<h2>Frequently asked questions</h2>
+{faq_html(faqs)}
+<div class="related"><h2>Keep reading</h2><a href="{guide['slug']}.html">{esc(guide['h1'])} {ARROW}</a><a href="{DRYING['slug']}.html">{esc(DRYING['h1'])} {ARROW}</a><a href="{ref['slug']}.html">{esc(ref['h1'])} {ARROW}</a><a href="../{CALC_SLUG}">Running cost calculator {ARROW}</a></div>
+"""
+    key = f"{cfg['cat']}/{cfg['slug']}"
+    pub, mod = page_dates(key, [cfg["h1"], cfg["title"], cfg["desc"], inner.replace(picks, "|".join(p["asin"] for p in instock))])
+    body = f"""
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">{esc(cat['name'])}</a> › {esc(cfg['crumb'])}</nav>
+<h1>{esc(cfg['h1'])}</h1>
+<div class="updated"><span class="trust-chip">{SHIELD} Method published in full</span><span class="dot"></span><span>By <a href="../about.html" rel="author">{esc(AUTHOR['name'])}</a></span><span class="dot"></span><span>Updated <time datetime="{mod}">{datetime.date.fromisoformat(mod).strftime('%d %B %Y')}</time></span><span class="dot"></span><a href="../affiliate-disclosure.html">How we make money</a></div>
+{inner}{cross_links_html(cat['category'], CATS_BY_SLUG)}
+<p class="notice">{SITE_NAME} is reader-supported. When you buy through links on our site, we
+may earn an affiliate commission at no extra cost to you. Costs on this page are calculated from published
+power and energy figures and are indicative, not measured.</p>
+"""
+    canonical = f"{DOMAIN}/{key}.html"
+    base = {"@context": "https://schema.org", "inLanguage": "en-IE", "datePublished": pub, "dateModified": mod}
+    ld = [{**base, "@type": "Article", "@id": canonical + "#article", "headline": cfg["h1"], "description": cfg["desc"],
+           "mainEntityOfPage": {"@type": "WebPage", "@id": canonical}, "author": author_schema(),
+           "publisher": {"@id": DOMAIN + "/#organization"}, "image": cat_og_image(cfg["cat"]), "citation": [MOULD_SRC]},
+          {**base, "@type": "WebPage", "@id": canonical, "url": canonical, "name": cfg["title"], "description": cfg["desc"],
+           "speakable": {"@type": "SpeakableSpecification", "cssSelector": [".quick-answer", "h1"]}},
+          {"@context": "https://schema.org", "@type": "FAQPage", "@id": canonical + "#faq", "mainEntity": [
+              {"@type": "Question", "name": f["q"], "acceptedAnswer": {"@type": "Answer", "text": f["a"]}} for f in faqs]},
+          {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+              {"@type": "ListItem", "position": 1, "name": "Home", "item": DOMAIN + "/"},
+              {"@type": "ListItem", "position": 2, "name": cat["name"], "item": f"{DOMAIN}/{cfg['cat']}/"},
+              {"@type": "ListItem", "position": 3, "name": cfg["crumb"], "item": canonical}]}]
+    jsonld = "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in ld)
+    with open(os.path.join(OUT, cfg["cat"], cfg["slug"] + ".html"), "w", encoding="utf-8") as f:
+        f.write(page_shell(cfg["title"], cfg["desc"], canonical, body, depth=1, jsonld=jsonld, og_image=cat_og_image(cfg["cat"])))
+    all_pages.append(f"{key}.html")
+    print(f"  [mould] {canonical}")
+
+mould_page()
+
+# ---------------------------------------------------------------- conta de luz no inverno (21/12/2026)
+# Backlog de janeiro adiantado (ultimo item: "conta de luz no inverno"). Fatos: SEAI, Save Energy at Home
+# (lida em 21/12/2026): 19 °C nas salas, 15–18 °C em corredores e quartos, -10% por grau, ligar 30 min antes
+# e desligar 30 min antes, pico 7–9h e 17–19h, secadora o minimo. Custos: watts dos cards EM ESTOQUE x horas
+# declaradas x tarifa. Produto sem potencia publicada fica de fora (nunca chutar).
+WINTER = {"cat": "electric-heaters", "slug": "how-to-cut-winter-electricity-bill-ireland",
+          "title": "How to Cut Your Winter Electricity Bill in Ireland (2026)",
+          "h1": "How to cut your winter electricity bill in Ireland",
+          "desc": "What heaters, electric blankets, heated throws and dehumidifiers cost a month at Irish electricity "
+                  "rates, and the SEAI steps that cut the bill.",
+          "crumb": "Winter electricity bill",
+          "hub_text": "How to cut your winter electricity bill: monthly costs and SEAI tips"}
+WINTER_SRC = "https://www.seai.ie/take-climate-action/save-energy-at-home"
+WINTER_DAYS = 30
+# (categoria, guia, rotulo do tipo, horas por dia declaradas na pagina)
+WINTER_ROWS = [("electric-heaters", "cheapest-electric-heaters-to-run-ireland", "Portable heater", 4),
+               ("electric-heaters", "best-oil-filled-radiators-ireland", "Oil-filled radiator", 4),
+               ("electric-blankets", "best-electric-blankets-ireland", "Electric blanket", 1),
+               ("electric-blankets", "best-heated-throws-ireland", "Heated throw", 3),
+               ("dehumidifiers", "best-dehumidifiers-ireland", "Dehumidifier", 8),
+               ("heated-airers", "best-heated-clothes-airers-ireland", "Heated airer / dryer", 3)]
+
+def winter_page():
+    cfg = WINTER
+    cat = CATS_BY_SLUG[cfg["cat"]]
+    N = KWH_RATE_NIGHT
+    seen, rows = set(), []
+    for c, s, label, hrs in WINTER_ROWS:
+        cc = CATS_BY_SLUG.get(c)
+        pg = next((x for x in (cc or {}).get("pages", []) if x["slug"] == s), None)
+        if not pg:
+            continue
+        for p in pg["products"]:
+            w = _watts(p.get("specs") or {})
+            if not w or product_asin(p) in seen or stock_state(p):
+                continue
+            seen.add(product_asin(p))
+            lab = "Oil-filled radiator" if label == "Portable heater" and "oil" in p["name"].lower() else label
+            rows.append((lab, hrs, w, p, c, s))
+    if len(rows) < 4:
+        return
+    def month(w, h, r=KWH_RATE):
+        return w / 1000 * h * WINTER_DAYS * r
+    trs = "".join(f'<tr><td>{esc(label)}</td><td><b><a href="../{c}/{s}.html#{p["id"]}">{esc(p["name"])}</a></b></td>'
+                  f'<td>{w_txt(w)}&nbsp;W</td><td>{hrs} h</td><td>€{month(w, hrs):.2f}</td><td>€{month(w, hrs, N):.2f}</td></tr>'
+                  for label, hrs, w, p, c, s in rows)
+    tbl = ('<div class="tbl-scroll"><table class="cmp"><tr><th>Type</th><th>Product</th><th>Rated power</th>'
+           '<th>Hours a day (our assumption)</th><th>Month, day rate</th><th>Month, night rate</th></tr>' + trs + '</table></div>')
+    heat = [r for r in rows if r[0] in ("Portable heater", "Oil-filled radiator")]
+    bed = [r for r in rows if r[0] == "Electric blanket"]
+    hmax = max(heat, key=lambda r: r[2]) if heat else None
+    bmin = min(bed, key=lambda r: r[2]) if bed else None
+    cmp_txt = ""
+    if hmax and bmin:
+        cmp_txt = (f' A {w_txt(hmax[2])} W heater on full power for one hour costs €{hmax[2] / 1000 * KWH_RATE:.2f} at the day rate; '
+                   f'warming the bed for an hour with a {w_txt(bmin[2])} W electric blanket costs €{bmin[2] / 1000 * KWH_RATE:.2f}.')
+    qa = (f'<p class="quick-answer" id="quick-answer"><strong>Quick answer:</strong> SEAI’s advice is to set living areas to '
+          f'19&nbsp;°C and hallways and bedrooms to 15–18&nbsp;°C, and it says lowering the room temperature by one degree '
+          f'cuts the heating bill by 10%. Heat the person or the room you are in rather than the house, and move what you can '
+          f'out of the 7–9am and 5–7pm peak.{cmp_txt}</p>')
+    if not (heat and bed):
+        return
+    faqs = [
+        {"q": "What temperature should I set my heating to in winter?",
+         "a": "SEAI recommends 19 °C in living areas and 15–18 °C in hallways and bedrooms, and says each degree lower cuts the heating bill by 10%."},
+        {"q": "Is an electric blanket cheaper than a heater?",
+         "a": (f"Per hour, by a wide margin: the electric blankets in our guide are rated at {w_txt(min(r[2] for r in bed))}–{w_txt(max(r[2] for r in bed))} W "
+               f"and the heaters at {w_txt(min(r[2] for r in heat))}–{w_txt(max(r[2] for r in heat))} W. "
+               f"{cmp_txt.strip()} A blanket only warms the bed, so it replaces bedroom heating, not living-room heating.").strip()},
+        {"q": "When is electricity most expensive to use in Ireland?",
+         "a": ("SEAI says demand is highest between 7am and 9am and between 5pm and 7pm, and suggests using electricity outside those times. "
+               f"On a smart-meter tariff the night rate is typically around {_e2(N)}/kWh against about {_e2(KWH_RATE)} during the day (July 2026).")},
+        {"q": "How much does it cost to run a heater all winter?",
+         "a": (f"It depends on its power and hours. In our table, the heaters in our guides cost between €{min(month(r[2], r[1]) for r in heat):.2f} and "
+               f"€{max(month(r[2], r[1]) for r in heat):.2f} a month at {_e2(KWH_RATE)}/kWh for {heat[0][1]} hours a day on full power. "
+               "A thermostat cuts that once the room is warm.") if heat else "It depends on its power and how many hours a day it runs."},
+    ]
+    inner = f"""
+{qa}
+<p class="intro">Electric heaters, blankets, throws, dehumidifiers and heated airers all switch on at the same time of year.
+This page puts a monthly cost on each one in our guides at Irish electricity rates, and sets out the steps SEAI recommends to bring the winter bill down.</p>
+<h2>What SEAI recommends</h2>
+<ol class="method">
+<li><strong>Turn the thermostat down.</strong> SEAI’s <a href="{WINTER_SRC}" rel="nofollow noopener" target="_blank">Save Energy at Home</a> advice is 19&nbsp;°C in living areas and 15–18&nbsp;°C in hallways and bedrooms; one degree lower cuts the heating bill by 10%.</li>
+<li><strong>Heat only when you need it.</strong> Turn the heating on 30 minutes before you need it and off 30 minutes before you stop needing it, and turn radiators off or down in rooms you rarely use.</li>
+<li><strong>Avoid the peak.</strong> SEAI says electricity demand is highest from 7am to 9am and 5pm to 7pm; use delay-start timers to run appliances outside those hours.</li>
+<li><strong>Use the dryer as little as possible.</strong> SEAI says to minimise tumble dryer use; see <a href="../{DRYING['cat']}/{DRYING['slug']}.html">the cheapest way to dry clothes indoors</a> for the cost per load.</li>
+<li><strong>Put an immersion timer in.</strong> SEAI recommends a timer so water is heated only when you need it.</li>
+</ol>
+<h2>What winter appliances cost a month</h2>
+{tbl}
+<p class="sources"><strong>How this is worked out:</strong> the maker’s rated power (the highest setting) &times; the hours a day shown &times;
+{WINTER_DAYS} days &times; {_e2(KWH_RATE)} (day) or {_e2(N)} (smart-meter night rate), cross-checked against
+<a href="https://www.seai.ie/data-and-insights/seai-statistics/prices" rel="nofollow noopener" target="_blank">SEAI energy
+price statistics</a>, July 2026. Heaters with a thermostat and dehumidifiers with a humidistat cycle off once the room reaches its
+setting, so real use is usually lower. Hours are our assumption, not a test; products whose maker does not publish a power rating are left out.</p>
+<h2>Where the savings are</h2>
+<p><strong>Heat the person, not the house.</strong> A heated throw or electric blanket uses a fraction of the power of a room heater.
+See our <a href="../electric-blankets/best-electric-blankets-ireland.html">electric blanket guide</a> and
+<a href="../electric-blankets/best-heated-throws-ireland.html">heated throw guide</a>.</p>
+<p><strong>Heat one room well.</strong> For a single room, see <a href="cheapest-way-to-heat-a-bedroom-ireland.html">the cheapest way to heat a bedroom</a>
+and <a href="cheapest-electric-heaters-to-run-ireland.html">the cheapest electric heaters to run</a>.</p>
+<p><strong>Keep the damp down.</strong> Damp rooms feel colder; see <a href="../{MOULD['cat']}/{MOULD['slug']}.html">how to stop condensation and mould</a>.</p>
+<h2>Frequently asked questions</h2>
+{faq_html(faqs)}
+<div class="related"><h2>Keep reading</h2><a href="electric-heater-running-costs-ireland.html">Electric heater running costs in Ireland {ARROW}</a><a href="../{DRYING['cat']}/{DRYING['slug']}.html">{esc(DRYING['h1'])} {ARROW}</a><a href="../{MOULD['cat']}/{MOULD['slug']}.html">{esc(MOULD['h1'])} {ARROW}</a><a href="../{CALC_SLUG}">Running cost calculator {ARROW}</a></div>
+"""
+    key = f"{cfg['cat']}/{cfg['slug']}"
+    pub, mod = page_dates(key, [cfg["h1"], cfg["title"], cfg["desc"], inner])
+    body = f"""
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a> › <a href="index.html">{esc(cat['name'])}</a> › {esc(cfg['crumb'])}</nav>
+<h1>{esc(cfg['h1'])}</h1>
+<div class="updated"><span class="trust-chip">{SHIELD} Method published in full</span><span class="dot"></span><span>By <a href="../about.html" rel="author">{esc(AUTHOR['name'])}</a></span><span class="dot"></span><span>Updated <time datetime="{mod}">{datetime.date.fromisoformat(mod).strftime('%d %B %Y')}</time></span><span class="dot"></span><a href="../affiliate-disclosure.html">How we make money</a></div>
+{inner}{cross_links_html(cat['category'], CATS_BY_SLUG)}
+<p class="notice">{SITE_NAME} is reader-supported. When you buy through links on our site, we
+may earn an affiliate commission at no extra cost to you. Costs on this page are calculated from published
+power and energy figures and are indicative, not measured.</p>
+"""
+    canonical = f"{DOMAIN}/{key}.html"
+    base = {"@context": "https://schema.org", "inLanguage": "en-IE", "datePublished": pub, "dateModified": mod}
+    ld = [{**base, "@type": "Article", "@id": canonical + "#article", "headline": cfg["h1"], "description": cfg["desc"],
+           "mainEntityOfPage": {"@type": "WebPage", "@id": canonical}, "author": author_schema(),
+           "publisher": {"@id": DOMAIN + "/#organization"}, "image": cat_og_image(cfg["cat"]), "citation": [WINTER_SRC]},
+          {**base, "@type": "WebPage", "@id": canonical, "url": canonical, "name": cfg["title"], "description": cfg["desc"],
+           "speakable": {"@type": "SpeakableSpecification", "cssSelector": [".quick-answer", "h1"]}},
+          {"@context": "https://schema.org", "@type": "FAQPage", "@id": canonical + "#faq", "mainEntity": [
+              {"@type": "Question", "name": f["q"], "acceptedAnswer": {"@type": "Answer", "text": f["a"]}} for f in faqs]},
+          {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+              {"@type": "ListItem", "position": 1, "name": "Home", "item": DOMAIN + "/"},
+              {"@type": "ListItem", "position": 2, "name": cat["name"], "item": f"{DOMAIN}/{cfg['cat']}/"},
+              {"@type": "ListItem", "position": 3, "name": cfg["crumb"], "item": canonical}]}]
+    jsonld = "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in ld)
+    with open(os.path.join(OUT, cfg["cat"], cfg["slug"] + ".html"), "w", encoding="utf-8") as f:
+        f.write(page_shell(cfg["title"], cfg["desc"], canonical, body, depth=1, jsonld=jsonld, og_image=cat_og_image(cfg["cat"])))
+    all_pages.append(f"{key}.html")
+    print(f"  [winter] {canonical}")
+
+winter_page()
+
 # ---------------------------------------------------------------- artigo de regulamentacao
 # Semana 5 da fila (secao 7 do plano, 19/09/2026).
 #
@@ -4237,7 +4506,7 @@ GIFT_PAGES = [
         ("afr-006", "Ariete's 7-litre Airy Fryer XXL takes a family's chips in one go and is rated 4.6 stars by more than 5,000 owners: a gift that gets used several times a week."),
         ("cfm-003", "Nespresso's Vertuo Pop makes a mug or an espresso from a barcoded pod with one button. Easy for anyone, and it looks good on a counter."),
         ("cfm-033", "A Dolce Gusto pod machine that also does hot chocolate, tea and iced drinks, so it suits households where not everyone drinks coffee."),
-        ("afr-008", "NETTA's 9-litre fryer has two drawers with their own time and temperature, so a main and a side can cook at once, for under €100."),
+        ("afr-008", "Salter's 8.2-litre fryer has two drawers and a Sync & Match function, so a main and a side finish together, for under €100."),
         ("ebl-006", "A fully fitted double electric blanket with a control for each side, so two people can choose their own heat."),
         ("eht-001", "The best-rated heater in our guides: a 1,500 W ceramic heater with a digital thermostat for a bedroom or home office."),
         ("apr-003", "Levoit's compact HEPA purifier is quiet enough for a bedroom and draws little power, a thoughtful gift for an allergy sufferer."),
@@ -4460,6 +4729,15 @@ for si,(sk,slabel) in enumerate(spot_keys):
 </div></div>"""
 spot_html=f'<section class="spot" aria-label="Featured picks"><div class="spot-head"><h2>Editor&#39;s spotlight</h2><div class="spot-tabs">{spot_tabs}</div></div>{spot_panels}</section>'
 
+# link sazonal do topo da home (27/12/2026): na BF_WINDOW, a pagina de Black Friday; fora dela, as paginas de
+# inverno e umidade (a URL da BF continua no ar, so sai do topo da home)
+if BF_WINDOW:
+    HOME_SEASON_LINK = (f'<a href="{BF_SLUG}"><span style="display:flex;align-items:center;gap:10px"><b>Black Friday 2026:</b>&nbsp;'
+                        "what&#39;s worth buying" + (", with today&#39;s Amazon.ie prices" if LIVE else " on Amazon.ie") + f"</span> {ARROW}</a>")
+else:
+    HOME_SEASON_LINK = "".join(
+        f'<a href="{d["cat"]}/{d["slug"]}.html"><span style="display:flex;align-items:center;gap:10px"><b>Winter:</b>&nbsp;{d["hub_text"]}</span> {ARROW}</a>'
+        for d in (WINTER, MOULD, DRYING))
 body_home = f"""
 <div class="hero" style="margin:0 -22px"><div class="wrap">
 <h1>Buy right the first time, <em>Ireland</em></h1>
@@ -4470,7 +4748,7 @@ body_home = f"""
 <h2 id="categories">Browse by category</h2>
 <div class="grid">{tiles}</div>
 <h2>Featured guides</h2>
-<div class="related"><a href="{BF_SLUG}"><span style="display:flex;align-items:center;gap:10px"><b>Black Friday 2026:</b>&nbsp;what's worth buying{", with today's Amazon.ie prices" if LIVE else " on Amazon.ie"}</span> {ARROW}</a>{BF_HOME_LINKS}{GIFT_HOME_LINKS}{featured}<a href="{CALC_SLUG}"><span style="display:flex;align-items:center;gap:10px"><b>New:</b>&nbsp;What will a heater or dehumidifier cost you this winter? Free calculator</span> {ARROW}</a></div>
+<div class="related">{HOME_SEASON_LINK}{BF_HOME_LINKS}{GIFT_HOME_LINKS}{featured}<a href="{CALC_SLUG}"><span style="display:flex;align-items:center;gap:10px"><b>New:</b>&nbsp;What will a heater or dehumidifier cost you this winter? Free calculator</span> {ARROW}</a></div>
 <h2>How {SITE_NAME} works</h2>
 <p>Every guide compares five carefully selected products using manufacturer specifications, verified owner feedback and Irish-specific factors — electricity rates, weather, legal rules and local availability. When you buy through our links we may earn a commission from Amazon.ie or other retailers, at no cost to you. That's the entire business model: useful guides, honest picks. <a href="affiliate-disclosure.html">Full disclosure here</a>.</p>
 """
@@ -4726,9 +5004,12 @@ for cat in CATS:
                      f"{_a['desc']}")
     if cat["category"] == DRYING["cat"]:
         _refs.append(f"- [{DRYING['h1']}]({DOMAIN}/{DRYING['cat']}/{DRYING['slug']}.html) — {DRYING['desc']}")
+        _refs.append(f"- [{MOULD['h1']}]({DOMAIN}/{MOULD['cat']}/{MOULD['slug']}.html) — {MOULD['desc']}")
     if cat["category"] == "electric-heaters":
         for _t in HEATER_TOPICS:
             _refs.append(f"- [{_t['h1']}]({DOMAIN}/electric-heaters/{_t['slug']}.html) — {_t['desc']}")
+        _refs.append(f"- [How to cut your winter electricity bill in Ireland]({DOMAIN}/electric-heaters/how-to-cut-winter-electricity-bill-ireland.html) — "
+                     "what heaters, electric blankets, heated throws and dehumidifiers cost a month at Irish rates, and the SEAI steps that cut the bill.")
 _refs.insert(0, f"- [Heater & dehumidifier running cost calculator (Ireland)]({DOMAIN}/{CALC_SLUG}) — "
               "interactive: heater size for a room, winter electricity cost at Irish rates, and "
               "every model we compare ranked by total cost (heaters) or cost per litre removed (dehumidifiers).")

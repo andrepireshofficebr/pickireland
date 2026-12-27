@@ -10,8 +10,8 @@
   "published": "2026-08-15"
  },
  "air-fryers/air-fryer-running-costs-ireland": {
-  "hash": "4baddc4fd92c5856",
-  "modified": "2026-12-14",
+  "hash": "e88f2597ef96a4fd",
+  "modified": "2026-12-19",
   "published": "2026-09-01"
  },
  "air-fryers/best-air-fryers-ireland": {
@@ -20,8 +20,8 @@
   "published": "2026-07-28"
  },
  "air-fryers/best-budget-air-fryers-under-100-ireland": {
-  "hash": "e5fd99821fb9c581",
-  "modified": "2026-12-17",
+  "hash": "88be7e883c864ab2",
+  "modified": "2026-12-19",
   "published": "2026-07-31"
  },
  "air-fryers/best-compact-air-fryers-small-kitchens-ireland": {
@@ -30,23 +30,23 @@
   "published": "2026-07-31"
  },
  "air-fryers/best-dual-zone-air-fryers-ireland": {
-  "hash": "e2ebcb66beb91481",
-  "modified": "2026-12-17",
+  "hash": "8833be5741c24190",
+  "modified": "2026-12-19",
   "published": "2026-07-31"
  },
  "air-fryers/best-large-air-fryers-families-ireland": {
-  "hash": "d45565ea04a74e7f",
-  "modified": "2026-12-17",
+  "hash": "ac48f8e94cb9fc26",
+  "modified": "2026-12-19",
   "published": "2026-07-31"
  },
  "air-fryers/black-friday-air-fryers-ireland-2026": {
-  "hash": "4fc2adb5efe48df4",
-  "modified": "2026-12-14",
+  "hash": "7738a905d74f9933",
+  "modified": "2026-12-19",
   "published": "2026-11-08"
  },
  "air-fryers/index": {
-  "hash": "6e660e6b60e48548",
-  "modified": "2026-12-17",
+  "hash": "39c2bb286f54769f",
+  "modified": "2026-12-27",
   "published": "2026-06-01"
  },
  "air-purifiers/air-purifier-running-costs-ireland": {
@@ -85,8 +85,8 @@
   "published": "2026-11-08"
  },
  "air-purifiers/index": {
-  "hash": "60a6698ec007603b",
-  "modified": "2026-12-17",
+  "hash": "7863eb3a37d30b74",
+  "modified": "2026-12-27",
   "published": "2026-08-15"
  },
  "black-friday-ireland-2026": {
@@ -95,8 +95,8 @@
   "published": "2026-10-17"
  },
  "christmas-gifts-under-100-ireland-2026": {
-  "hash": "7245f99515860d47",
-  "modified": "2026-12-17",
+  "hash": "77f4c248fb442ec5",
+  "modified": "2026-12-19",
   "published": "2026-11-08"
  },
  "christmas-gifts-under-300-ireland-2026": {
@@ -140,8 +140,8 @@
   "published": "2026-11-08"
  },
  "coffee-machines/index": {
-  "hash": "6a50fc751937171e",
-  "modified": "2026-12-17",
+  "hash": "281bf80ddda8a212",
+  "modified": "2026-12-27",
   "published": "2026-08-15"
  },
  "contact": {
@@ -155,8 +155,8 @@
   "published": "2026-07-31"
  },
  "dehumidifiers/best-dehumidifiers-drying-clothes-ireland": {
-  "hash": "f4b821f1c53009a1",
-  "modified": "2026-12-17",
+  "hash": "b5c6f0125d4abb89",
+  "modified": "2026-12-19",
   "published": "2026-07-31"
  },
  "dehumidifiers/best-dehumidifiers-ireland": {
@@ -170,33 +170,38 @@
   "published": "2026-07-31"
  },
  "dehumidifiers/best-small-dehumidifiers-bedroom-ireland": {
-  "hash": "15688cb91775bf45",
-  "modified": "2026-12-17",
+  "hash": "cf44421fce672bbc",
+  "modified": "2026-12-19",
   "published": "2026-07-31"
  },
  "dehumidifiers/black-friday-dehumidifiers-ireland-2026": {
-  "hash": "a54623c212e78031",
-  "modified": "2026-12-14",
+  "hash": "89590d564ba483b8",
+  "modified": "2026-12-19",
   "published": "2026-11-08"
  },
  "dehumidifiers/cheapest-way-to-dry-clothes-indoors-ireland": {
-  "hash": "3a6d997ccf66ea96",
-  "modified": "2026-12-17",
+  "hash": "20559d58ce77143b",
+  "modified": "2026-12-19",
   "published": "2026-12-17"
  },
  "dehumidifiers/dehumidifier-running-costs-ireland": {
-  "hash": "845885e228884801",
-  "modified": "2026-12-14",
+  "hash": "4ae448767974a7df",
+  "modified": "2026-12-19",
   "published": "2026-08-29"
  },
  "dehumidifiers/how-much-does-a-dehumidifier-cost-to-run-ireland": {
-  "hash": "d46d18deb34d48e6",
-  "modified": "2026-12-13",
+  "hash": "7fe2be579109bfaf",
+  "modified": "2026-12-19",
   "published": "2026-09-05"
  },
+ "dehumidifiers/how-to-stop-condensation-and-mould-ireland": {
+  "hash": "122ac1ba895d1ed1",
+  "modified": "2026-12-19",
+  "published": "2026-12-19"
+ },
  "dehumidifiers/index": {
-  "hash": "2b0953277c3eec7e",
-  "modified": "2026-12-17",
+  "hash": "58f05a93c3bbbb46",
+  "modified": "2026-12-27",
   "published": "2026-08-15"
  },
  "dehumidifiers/meaco-arete-one-10l-vs-pro-breeze-20l-ireland": {
@@ -220,8 +225,8 @@
   "published": "2026-07-31"
  },
  "electric-bikes/best-electric-mountain-bikes-ireland": {
-  "hash": "6cad9d0880df8d94",
-  "modified": "2026-12-17",
+  "hash": "1a61371844e65e70",
+  "modified": "2026-12-19",
   "published": "2026-07-31"
  },
  "electric-bikes/best-folding-electric-bikes-ireland": {
@@ -230,8 +235,8 @@
   "published": "2026-07-31"
  },
  "electric-bikes/index": {
-  "hash": "2b375537b75ddd03",
-  "modified": "2026-12-17",
+  "hash": "026abd3b000a9f05",
+  "modified": "2026-12-27",
   "published": "2026-08-15"
  },
  "electric-blankets/best-electric-blankets-ireland": {
@@ -250,8 +255,8 @@
   "published": "2026-11-08"
  },
  "electric-blankets/index": {
-  "hash": "749b3461eb8eda0d",
-  "modified": "2026-12-14",
+  "hash": "ff83d46f90403c37",
+  "modified": "2026-12-27",
   "published": "2026-09-28"
  },
  "electric-heaters/best-bathroom-small-room-heaters-ireland": {
@@ -304,9 +309,14 @@
   "modified": "2026-12-03",
   "published": "2026-09-01"
  },
+ "electric-heaters/how-to-cut-winter-electricity-bill-ireland": {
+  "hash": "d584e01518beee13",
+  "modified": "2026-12-21",
+  "published": "2026-12-21"
+ },
  "electric-heaters/index": {
-  "hash": "134c8e506f4d3e36",
-  "modified": "2026-12-09",
+  "hash": "3b662bf7511dea97",
+  "modified": "2026-12-27",
   "published": "2026-08-15"
  },
  "electric-heaters/oil-filled-radiator-vs-panel-heater-vs-fan-heater-ireland": {
@@ -350,13 +360,13 @@
   "published": "2026-09-19"
  },
  "electric-scooters/index": {
-  "hash": "b323d65bcfaa1650",
-  "modified": "2026-12-03",
+  "hash": "a999c3e8de2f7150",
+  "modified": "2026-12-27",
   "published": "2026-08-15"
  },
  "heated-airers/best-heated-clothes-airers-ireland": {
-  "hash": "43d74879234d80d8",
-  "modified": "2026-12-17",
+  "hash": "e787022d3d7e3198",
+  "modified": "2026-12-19",
   "published": "2026-09-28"
  },
  "heated-airers/black-friday-heated-airers-ireland-2026": {
@@ -365,8 +375,8 @@
   "published": "2026-11-21"
  },
  "heated-airers/index": {
-  "hash": "bdccaca94e3874ab",
-  "modified": "2026-12-17",
+  "hash": "75308afb64c2539a",
+  "modified": "2026-12-27",
   "published": "2026-09-28"
  },
  "home-office/best-budget-office-chairs-under-200-ireland": {
@@ -400,8 +410,8 @@
   "published": "2026-11-21"
  },
  "home-office/index": {
-  "hash": "9beabd8e53562e7b",
-  "modified": "2026-12-17",
+  "hash": "9f82d627597db320",
+  "modified": "2026-12-27",
   "published": "2026-08-15"
  },
  "home-office/sihoo-m18-vs-sihoo-m57-ireland": {
@@ -410,8 +420,8 @@
   "published": "2026-12-03"
  },
  "index": {
-  "hash": "9abf58aeeb71fed0",
-  "modified": "2026-12-17",
+  "hash": "5188523921abf685",
+  "modified": "2026-12-27",
   "published": "2026-07-28"
  },
  "privacy": {
@@ -445,8 +455,8 @@
   "published": "2026-07-31"
  },
  "robot-lawn-mowers/index": {
-  "hash": "d3223a8b378dd453",
-  "modified": "2026-12-03",
+  "hash": "133438f2e8926abe",
+  "modified": "2026-12-27",
   "published": "2026-08-15"
  },
  "robot-vacuums/best-budget-robot-vacuums-under-300-ireland": {
@@ -455,8 +465,8 @@
   "published": "2026-07-31"
  },
  "robot-vacuums/best-premium-self-empty-robot-vacuums-ireland": {
-  "hash": "d185934b70909934",
-  "modified": "2026-12-17",
+  "hash": "e6807da13a95f00a",
+  "modified": "2026-12-19",
   "published": "2026-07-31"
  },
  "robot-vacuums/best-robot-vacuum-mop-combos-ireland": {
@@ -475,18 +485,18 @@
   "published": "2026-07-31"
  },
  "robot-vacuums/black-friday-robot-vacuums-ireland-2026": {
-  "hash": "60cffbadb106b853",
-  "modified": "2026-11-17",
+  "hash": "c7ba4c3f67d10711",
+  "modified": "2026-12-19",
   "published": "2026-11-08"
  },
  "robot-vacuums/index": {
-  "hash": "459fc975b5be3235",
-  "modified": "2026-12-03",
+  "hash": "106d116cf6075933",
+  "modified": "2026-12-27",
   "published": "2026-08-15"
  },
  "running-cost-calculator-ireland": {
-  "hash": "05968ec8e233d4ed",
-  "modified": "2026-12-17",
+  "hash": "b23439b710ad1119",
+  "modified": "2026-12-19",
   "published": "2026-09-28"
  }
 }
