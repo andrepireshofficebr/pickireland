@@ -2103,6 +2103,29 @@ for fn in sorted(os.listdir(DATA)):
 
 CATS_BY_SLUG = {c["category"]: c for c in CATS}
 
+# ---------------------------------------------------------------- ano nos titulos (02/01/2027)
+# Os textos foram escritos com "2026" fixo. Aqui title/h1/desc passam a usar o ano do build.
+# NAO troca: paginas cujo slug tem 2026 (Black Friday, Natal, lei de patinetes), datas
+# ("July 2026", "S.I. 455/2026") nem tarifas ("2026 rates").
+_MONTHS = "January|February|March|April|May|June|July|August|September|October|November|December"
+def _yr(s):
+    if not isinstance(s, str) or YEAR <= 2026:
+        return s
+    return re.sub(r"(?<![\d/])((?:%s) )?2026\b(?! rates)" % _MONTHS,
+                  lambda m: m.group(0) if m.group(1) else str(YEAR), s)
+def _year_cfg(d):
+    if "2026" not in str(d.get("slug", "")):
+        for k in ("title", "h1", "desc", "hub_title", "hub_text"):
+            if k in d:
+                d[k] = _yr(d[k])
+for _c in CATS:
+    _year_cfg(_c)
+    for _pg in _c["pages"]:
+        _year_cfg(_pg)
+for _d in [*RC_REF_PAGES.values(), *RC_ARTICLES.values(), *LAW_ARTICLES.values(), *VS_PAGES,
+           *HEATER_TOPICS, DRYING, MOULD]:
+    _year_cfg(_d)
+
 # ---------------------------------------------------------------- Black Friday por categoria (08/11/2026)
 # Uma pagina de Black Friday por categoria (URL permanente, nunca apagar). Os links da home e dos
 # hubs para elas so aparecem entre 18/11 e 01/12 (BF_WINDOW): fora da janela, a pagina continua no
@@ -2767,7 +2790,7 @@ for cat in CATS:
     if cat["category"] in HUB_REVIEW_TABLES and _hn:
         hub_desc = (f"Coffee machine reviews for Ireland: {_hn} pod, espresso and bean-to-cup machines compared on price, "
                     f"owner rating and cost per cup.")
-    out = page_shell(cat.get("hub_title") or f"Best {cat['name']} in Ireland 2026 | {SITE_NAME}",
+    out = page_shell(cat.get("hub_title") or f"Best {cat['name']} in Ireland {YEAR} | {SITE_NAME}",
                      hub_desc, f"{DOMAIN}/{cat['category']}/", body, depth=1,
                      jsonld=jsonld_hub(cat), og_type="website",
                      og_image=cat_og_image(cat["category"]))
@@ -3876,6 +3899,7 @@ WINTER = {"cat": "electric-heaters", "slug": "how-to-cut-winter-electricity-bill
 WINTER_SRC = "https://www.seai.ie/take-climate-action/save-energy-at-home"
 WINTER_DAYS = 30
 # (categoria, guia, rotulo do tipo, horas por dia declaradas na pagina)
+_year_cfg(WINTER)
 WINTER_ROWS = [("electric-heaters", "cheapest-electric-heaters-to-run-ireland", "Portable heater", 4),
                ("electric-heaters", "best-oil-filled-radiators-ireland", "Oil-filled radiator", 4),
                ("electric-blankets", "best-electric-blankets-ireland", "Electric blanket", 1),
@@ -4771,7 +4795,7 @@ _website = {"@context": "https://schema.org", "@type": "WebSite", "@id": DOMAIN 
 home_jsonld = ("".join('<script type="application/ld+json">' + json.dumps(d, ensure_ascii=False) + "</script>"
                        for d in (_org, _website)))
 with open(os.path.join(OUT, "index.html"), "w", encoding="utf-8") as f:
-    f.write(page_shell(f"{SITE_NAME} — Honest Product Comparison Guides Ireland 2026",
+    f.write(page_shell(f"{SITE_NAME} — Honest Product Comparison Guides Ireland {YEAR}",
                        "Independent buying guides for Irish shoppers: e-scooters, e-bikes, dehumidifiers, air fryers and heaters — compared for Irish prices, weather and rules.",
                        DOMAIN + "/", body_home, depth=0, jsonld=home_jsonld, og_type="website"))
 all_pages.append("index.html")
